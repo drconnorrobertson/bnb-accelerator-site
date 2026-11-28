@@ -161,6 +161,11 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
     priorities = scenario.priorities.rsplit(" and ", 1)[0].split(", ", 1) + [scenario.priorities.rsplit(" and ", 1)[-1]]
     checks = "".join(f"<li>{html.escape(item.capitalize())}</li>" for item in priorities)
     response, review = notes
+    if decision.slug == "acquisition-support":
+        response = {
+            "duplex": "Ask the acquisition team for a unit-by-unit cash forecast and a separate row for shared utilities and maintenance. If one unit cannot open with the other, ask your agent for the relevant records and assign someone to verify the date the second unit can operate. Require a forecast that carries the full shared costs while only one unit earns bookings.",
+            "penthouse": "Ask the acquisition team who will get written confirmation of freight-elevator hours and who will coordinate with the installer. If the building offers only one delivery slot before photography, ask the installer which items can fit through the approved route and what a second visit would cost. Put those dates and costs in the launch budget before agreeing to the purchase timeline.",
+        }.get(scenario.slug, response)
     e = html.escape
     breadcrumb = json.dumps({
         "@context": "https://schema.org",
