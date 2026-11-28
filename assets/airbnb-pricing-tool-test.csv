@@ -1,4 +1,4 @@
-Provider,Property label,Booking channel,Scenario,Arrival,Departure,Suggested nightly rate,Published room subtotal,Guest checkout total,Minimum stay,Bookable,Applied override,Reviewed by,Decision
-,,,Typical midweek,,,,,,,,,,
-,,,Event weekend,,,,,,,,,,
-,,,One-night gap,,,,,,,,,,
+Provider,Property label,Booking channel,Scenario,Arrival,Departure,Suggested nightly rate,Published room subtotal,Guest checkout total,Minimum stay,Bookable,Applied override,Reviewed by,Decision,Previous published nightly rate,Previous minimum stay,Previous manual override,Expected new nightly rate,Expected new minimum stay,Expected new manual override
+,,,Typical midweek,,,,,,,,,,,,,,,,
+,,,Event weekend,,,,,,,,,,,,,,,,
+,,,One-night gap,,,,,,,,,,,,,,,,
