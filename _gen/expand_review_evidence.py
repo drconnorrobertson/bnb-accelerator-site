@@ -86,7 +86,7 @@ def main():
   if node is None:node=ET.SubElement(root,'{'+ns+'}url');ET.SubElement(node,'{'+ns+'}loc').text=url
   last=node.find('{'+ns+'}lastmod')
   if last is None:last=ET.SubElement(node,'{'+ns+'}lastmod')
-  last.text=DATE
+  last.text='2026-11-28' if path == '/reviews/actual-results-vs-projections/' else DATE
  for node in list(root):
   if node.find('{'+ns+'}loc').text == tpl.SITE+'/deals/': root.remove(node)
  tree.write(site,encoding='utf-8',xml_declaration=True)
