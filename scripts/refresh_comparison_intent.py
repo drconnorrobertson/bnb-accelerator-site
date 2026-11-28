@@ -114,7 +114,7 @@ def metadata(text,title,description):
      if 'headline' in node:node['headline']=title
      if 'name' in node:node['name']=title
      if 'description' in node:node['description']=description
-     if 'dateModified' in node:node['dateModified']=DATE
+     if isinstance(node.get('dateModified'),str) and node['dateModified']<DATE:node['dateModified']=DATE
     if 'BreadcrumbList' in types and node.get('itemListElement'):
      node['itemListElement'][-1]['name']=title
     for v in node.values():walk(v)
