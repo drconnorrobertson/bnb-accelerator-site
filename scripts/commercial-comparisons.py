@@ -33,7 +33,7 @@ def update(route,title,description,body):
      if 'headline' in v:v['headline']=title
      if 'name' in v:v['name']=title
      v['description']=description
-     if 'dateModified' in v:v['dateModified']='2026-11-18'
+     if isinstance(v.get('dateModified'),str) and v['dateModified']<'2026-11-18':v['dateModified']='2026-11-18'
     for x in v.values():walk(x)
    elif isinstance(v,list):
     for x in v:walk(x)
