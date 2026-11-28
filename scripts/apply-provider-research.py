@@ -14,6 +14,25 @@ def apply(target):
   ('compare/index.html','provider-directory','<section class="section-sm"><div class="wrap"><h2>Research 100 STR providers</h2><p><a href="/compare/provider-directory/">Compare acquisition teams, education, managers, software and related services</a> with separate comparison, alternatives and pricing guides grounded in official sources.</p></div></section>'),
   ('blog/index.html','video-discovery','<section class="section-sm"><div class="wrap"><h2>Watch source videos and compare your options</h2><p><a href="/blog/video-library/">Browse every discovered BNB Accelerator YouTube video by topic</a> or <a href="/compare/provider-directory/">research 100 providers, alternatives and pricing questions</a>.</p></div></section>')]:
   p=target/path;s=p.read_text();pattern=r'<!-- '+marker+r':start -->.*?<!-- '+marker+r':end -->';s=re.sub(pattern,'',s,flags=re.S);s=s.replace('</main>','<!-- '+marker+':start -->'+body+'<!-- '+marker+':end --></main>');p.write_text(s)
+ comparisons = (
+  ('awning', 'awning', 'Awning management pricing'),
+  ('bnb-accelerator-vs-pacaso', 'pacaso', 'Pacaso share and ownership costs'),
+  ('ember', 'ember-flex', 'Ember Flex pricing and rental-week costs'),
+  ('bnb-accelerator-vs-robuilt', 'robuilt', 'Robuilt Host Camp tuition and enrollment'),
+  ('str-profit-academy', 'str-profit-academy', 'STR Profit Academy tuition and enrollment'),
+  ('str-university', 'str-university', 'STR University tuition and enrollment'),
+ )
+ for comparison, pricing, label in comparisons:
+  route = f'/compare/{pricing}-pricing/'
+  source = target / 'compare' / comparison / 'index.html'
+  destination = target / route.strip('/') / 'index.html'
+  assert destination.is_file(), route
+  html = source.read_text()
+  if f'href="{route}"' in html:
+   continue
+  assert '</main>' in html, source
+  section = f'<section class="section-sm"><div class="wrap wrap-narrow"><h2>Check the provider costs</h2><p><a href="{route}">{label}</a></p></div></section>'
+  source.write_text(html.replace('</main>', section + '</main>', 1))
  p=target/'sitemap.xml';s=p.read_text()
  if 'sitemap-providers.xml' not in s:
   close=re.search(r'</(?:\w+:)?sitemapindex>',s).group();prefix='ns0:' if 'ns0:sitemapindex' in s else '';s=s.replace(close,'<'+prefix+'sitemap><'+prefix+'loc>https://www.bnbaccelerator.com/sitemap-providers.xml</'+prefix+'loc></'+prefix+'sitemap>'+close);p.write_text(s)
