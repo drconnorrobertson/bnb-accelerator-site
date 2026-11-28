@@ -332,6 +332,13 @@
             <div class="faq-answer"><p>The minimum price floor, closely followed by the minimum stay strategy. A floor set too low lets the algorithm dump inventory in the shoulder season and drags your future pricing anchor down. A floor set too high leaves you empty. Set the floor from your actual carrying cost plus turnover cost, then use orphan-gap rules and last-minute discounts to fill rather than lowering the floor.</p></div>
           </div>
 
+<section aria-labelledby="pricing-tool-acceptance-tests"><h2 id="pricing-tool-acceptance-tests">Test what the tool publishes before rolling it out</h2>
+<ul>
+<li><a href="/blog/airbnb-pricing-stale-sync-alerts/">Set up a stale-sync check</a>. Compare the last successful update with the date and value shown on the booking channel.</li>
+<li><a href="/blog/airbnb-pricing-calendar-boundary-test/">Test the start and end of a calendar rule</a>. Sample the dates immediately before, inside, and after the window to identify a rule that applies on the wrong day.</li>
+<li><a href="/blog/airbnb-pricing-change-log/">Keep a pricing change log</a>. Record the previous setting, the owner of the change, and the conditions that would trigger a rollback.</li>
+</ul></section>
+
         <div class="author-box">
           <div>
             <h3>My BnB Accelerator, LLC</h3>
