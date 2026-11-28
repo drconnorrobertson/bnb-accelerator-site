@@ -73,6 +73,7 @@ reviewed_urls = {SITE + route for route in (
     '/compare/kleer-circle-vs-str-insights/',
     '/blog/airbnb-dynamic-pricing-tools/',
     '/blog/airbnb-pricing-tool-test/',
+    '/blog/airbnb-pricing-tool-rollback-plan/',
     '/blog/rate-buydown-str-investment/',
     '/tools/str-revenue-calculator/',
     '/compare/best-str-financing-options/',
