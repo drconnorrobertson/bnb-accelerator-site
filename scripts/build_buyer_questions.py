@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
+EDITORIAL = {
+    "is-buying-a-short-term-rental-a-good-investment": "buyer-investment-depth.fragment",
+}
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 TOPIC_LINKS = {
     "Investment fundamentals": "/buy-a-short-term-rental/",
@@ -260,6 +263,9 @@ def build(public):
         if market:
             related.append((path_for_topic(topic), f"Browse all {topic.lower()} questions"))
         content = section("What to check before you buy", checklist)
+        editorial = EDITORIAL.get(slug(question))
+        if editorial:
+            content += (ROOT / "content" / editorial).read_text(encoding="utf-8")
         content += section("Sources and tools", links(resource_links.items()))
         content += section("Related buyer questions", links(related))
         write_page(public, pages, path, row["label"], answer, [home, location], content, chrome)
