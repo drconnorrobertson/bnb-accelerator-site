@@ -391,4 +391,3 @@ def finance_answer(question, topic, root):
         if any(normalized == prefix or normalized.startswith(prefix + " ") for prefix in prefixes):
             return answer, checks, verified(links)
     return None
-

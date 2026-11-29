@@ -147,7 +147,7 @@
         "@id": "https://www.bnbaccelerator.com/data/str-occupancy-rates-2026/"
       },
       "datePublished": "2026-08-15",
-      "dateModified": "2026-08-15",
+      "dateModified": "2026-11-29",
       "image": "https://www.bnbaccelerator.com/assets/og-image.svg",
       "author": {
         "@id": "https://www.bnbaccelerator.com/#organization"
@@ -174,7 +174,7 @@
           "name": "What is a good occupancy rate for a short-term rental?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends entirely on the market's rate structure. A high-rate seasonal cabin market can be highly profitable at 55 to 60 percent, while a lower-rate urban market may need 70 percent or more to produce the same revenue. Judge occupancy against local comparables, never against a national average."
+            "text": "Use comparable properties with the same stay period and available-night definition. Check whether gross lodging at the associated rate covers the property's operating costs and cash commitments."
           }
         },
         {
@@ -182,7 +182,7 @@
           "name": "What is the average Airbnb occupancy rate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Across the markets we track, estimated annual occupancy centres on roughly 55 to 65 percent. Figures above 75 percent in a leisure market usually indicate underpricing rather than exceptional performance."
+            "text": "The table gives illustrative ranges for selected markets. It does not provide a national average or identify the denominator for every market. Verify both the cohort and the occupancy calculation before using an estimate."
           }
         },
         {
@@ -190,7 +190,7 @@
           "name": "Why is occupancy a misleading metric?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because it can be purchased by lowering price. A property can reach 85 percent occupancy at a rate that destroys revenue. RevPAR, which multiplies rate by occupancy, is the better single measure of performance."
+            "text": "Compare occupancy with rates, costs and sellable nights. Revenue per sellable night uses the same sellable-night denominator as occupancy and does not measure profit."
           }
         },
         {
@@ -198,7 +198,7 @@
           "name": "Which markets have the most stable occupancy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Theme-park and urban markets. Kissimmee and Nashville show the flattest calendars on this list because their demand does not have a genuine off season, which makes cash flow more predictable even though peak rate is lower than a premium leisure market."
+            "text": "Compare matched monthly records for the property type and address. Use the full calendar, with documented closures, to see whether booked nights or rates cluster in a few months."
           }
         }
       ]
@@ -279,7 +279,7 @@
               <tr><th scope="row"><a href="/markets/cape-coral/">Cape Coral</a></th><td>54% - 63%</td><td>January through April, driven by winter visitors from the Midwest and Canada</td></tr>
               <tr><th scope="row"><a href="/markets/gulf-shores/">Gulf Shores</a></th><td>54% - 63%</td><td>March through August, mirroring the Florida panhandle</td></tr>
               <tr><th scope="row"><a href="/markets/poconos/">Poconos</a></th><td>52% - 62%</td><td>Summer weekends and the winter ski season, with a soft shoulder in spring</td></tr>
-              <tr><th scope="row"><a href="/markets/park-city/">Park City</a></th><td>52% - 62%</td><td>December through March, with Sundance and the ski season carrying the year</td></tr>
+              <tr><th scope="row"><a href="/markets/park-city/">Park City</a></th><td>52% - 62%</td><td>Winter ski season. Sundance moves to Boulder in January 2027, so prior Park City festival demand should be treated as historical.</td></tr>
               <tr><th scope="row"><a href="/markets/big-bear/">Big Bear Lake</a></th><td>50% - 60%</td><td>Winter ski season and summer lake season, with two soft shoulders</td></tr>
               <tr><th scope="row"><a href="/markets/joshua-tree/">Joshua Tree</a></th><td>48% - 58%</td><td>October through May, with summer heat suppressing demand</td></tr>
               <tr><th scope="row"><a href="/markets/lake-tahoe/">Lake Tahoe</a></th><td>48% - 58%</td><td>Winter ski season and July through August, with deep spring and fall troughs</td></tr>
@@ -289,30 +289,37 @@
 
         <p class="small text-muted">Figures are estimates assembled from our own closings and active-listing comparables, offered for illustration. They are not projections for any specific property, and actual performance varies with location, condition, amenities, management, and season.</p>
 
-        <h2 id="misleading">Why occupancy is the most misread number in this business</h2>
-
-        <p>Occupancy can be bought. Drop your rate far enough and you will fill every night, and you will earn less doing it. A property at 85% occupancy in a market where comparables run 60% is usually underpriced rather than outperforming.</p>
-
-        <p>The number that resolves this is RevPAR, average daily rate multiplied by occupancy, which spreads revenue across every available night and cannot be gamed by discounting. See <a href="/answers/what-is-revpar/">what is RevPAR</a>.</p>
-
-        <h2 id="shape">Occupancy shape matters more than the annual figure</h2>
-
-        <p>Two markets at 58% annual occupancy can present completely different risk. Kissimmee earns close to that rate every month of the year. Park City earns most of its nights across four winter months and very few in April and May.</p>
-
-        <p>The consequence is financial rather than cosmetic. Fixed costs, debt service, insurance, property tax, and base utilities, do not pause in the shoulder season. Model the worst three consecutive months against those costs, and size the reserve to the gap. A property grossing $95,000 a year can still be $4,000 short in May. See <a href="/blog/str-cash-reserves-seasonality/">cash reserves and seasonality</a>.</p>
-
-        <div class="callout warn">
-          <p>A common error in listing data: owner-blocked nights. Many tools cannot distinguish a night blocked for personal use from a night that booked, which inflates apparent occupancy on properties whose owners use them. Treat any single-source occupancy figure as directional.</p>
-        </div>
-
-        <h2 id="improve">What actually moves occupancy</h2>
-
-        <ul>
-          <li><strong>Review velocity in the first 90 days.</strong> New listings carry no ranking signal, which is why most operators price 15 to 25 percent below target for the first several bookings.</li>
-          <li><strong>Minimum stay settings.</strong> A two-night minimum in a weekend market fills; a four-night minimum in the same market leaves gaps that never sell.</li>
-          <li><strong>Filter amenities.</strong> Missing a filter that guests apply removes you from the results entirely, which reads as an occupancy problem and is really a visibility problem.</li>
-          <li><strong>Response time and instant book.</strong> Both feed placement, and placement feeds occupancy.</li>
-        </ul>
+        <section id="occupancy-benchmark-denominators">
+<p>The 2026 ranges on this page run from 48 to 72 percent across twenty market entries. The table describes estimates drawn from BNB Accelerator’s closings and active-listing comparables, and the results are intended for illustration. Use them to identify places and months to research, then calculate occupancy for properties comparable to the home you would actually buy. The underlying listing records and the precise night denominator for each market row are unavailable on this page. Treat the ranges as broad market context until you can verify the assumptions behind a specific deal.</p>
+<p>A practical first step is to turn each percentage into a question about the calendar. How many nights will the property actually be offered for guest stays? How many must sell at the modeled rate? Which months will supply those bookings, and how much cash is needed if they slide or arrive well after closing? These answers are more useful for an offer than a target occupancy percentage by itself. Keep the market table next to your property analysis so you can see where you are using a broad benchmark and where you have independent evidence.</p>
+<h2 id="misleading">Define what counts as a night before you compare</h2>
+<p>Begin with an inventory of each night for the period you want to measure. For a single listing the full-year calendar contains 365 nights in a normal year. Assign every night to one reconciled category: stayed by a paying guest, available but unsold, excluded for owner use, unavailable for maintenance, or unavailable for another documented reason. If a cancellation occurs, use the final outcome for the night and record any cancellation payment separately under the applicable accounting convention. This approach lets you compare one operated dwelling across different periods and explain material changes.</p>
+<p>Calculate occupancy on two bases where the records support both. Calendar-night occupancy divides stayed guest nights by all nights in the period. Sellable-night occupancy divides stayed guest nights by stayed nights plus nights the operator offered but did not sell. If a channel displays a date as unavailable, its public calendar alone may not explain why. Airbnb’s host instructions describe manual blocking and distinguish some other causes, including synced calendars and regulatory blocks. A reservation or credible manager record is better evidence of a booked night, and the owner’s calendar can help verify the other categories. <a href="https://www.airbnb.com/help/article/447">Airbnb host calendar instructions</a></p>
+<p>Consider a home with 180 stayed nights, 120 nights offered but unsold, and 65 excluded nights in a 365-night year. Its sellable-night occupancy is 60 percent, calculated on 300 nights. Its calendar-night occupancy is approximately 49.3 percent. Both describe the same booking record. If next year the owner leaves 30 previously blocked nights open and all of those nights go unsold, sellable occupancy drops to about 54.5 percent on 330 nights. Calendar occupancy and booked nights stay the same. Add a column for nights excluded when comparing operators, so a change like this is visible.</p>
+<p>Distinguish exclusions that can change after the purchase from those that are likely to continue. A seller’s vacation block might leave the calendar when they move out. A required period of inactivity, a seasonal access limitation, or an unresolved building repair may continue under the new owner. If you expect to make additional nights sellable, estimate the demand for those specific dates separately. Fifty newly opened winter weekdays do not automatically book at the same pace as the previously open summer weekends.</p>
+<h2>Use rate, booking volume, and availability together</h2>
+<p>For a property comparison, compute realized average daily rate by dividing gross lodging for the period by the associated booked nights. Define lodging consistently and account for cancellation credits, refunds, cleaning charges and tax separately so buyers can see how you arrived at the numerator. Revenue per sellable night divides the same lodging by sellable nights. On matched dates and records, average daily rate times sellable-night occupancy equals revenue per sellable night. The hotel industry uses a related occupancy and RevPAR convention based on rooms sold and available, but a whole-rental model needs to spell out which nights it treats as available. <a href="https://www.costar.com/products/str-benchmark/resources/glossary">CoStar STR Benchmark glossary</a></p>
+<p>Suppose the 180-night property earned $36,000 in gross lodging. Its realized average daily rate was $200 and gross lodging per sellable night was $120. Gross lodging per calendar night was about $98.63. An apparently higher rate per sellable night can result from a shorter calendar. Comparing both per-night measures alongside annual lodging helps make that clear. For a rental buyer it also matters whether the shorter calendar represents owner preference, unavailable inventory, or limits that would remain after a sale.</p>
+<p>Test discounts using distinct booking and cost assumptions. In a hypothetical 30-night month, 15 booked nights at $240 bring in $3,600, or $120 per sellable night. A lower average rate of $200 with 18 booked nights also brings in $3,600. If the second case has three additional turns at an assumed unreimbursed cost of $95 each, it produces $285 less at that step despite higher occupancy. If the extra nights were all extensions of existing stays, the number of turns could remain unchanged. A threshold stated only as an annual occupancy percentage would miss the distinction.</p>
+<p>Use a rate and occupancy worksheet that records three outcomes. Write down guest nights, gross lodging, and estimated contribution after costs that change with the booking. Where channel fees apply to different amounts, use the actual fee base from the contract rather than applying one percentage across everything guests paid. Include any cost of preparing the unit between stays. If two strategies generate similar contribution, compare staffing availability and the variation in cash receipts. Occupancy helps explain the result, while the booking terms and costs determine how much the owner keeps.</p>
+<h2>Record booking constraints as part of market demand</h2>
+<p>A calendar can show open dates that are hard to sell. A two-night hole between reservations will not accommodate a three-night minimum unless you change the setting or open adjacent dates. A weekday might be visible but unavailable for guest check-in due to an arrival rule. Prepare a short list of rules that can affect your buyers' searches, including minimum stays, advance notice, and preparation time between reservations. Airbnb offers host controls in several of these areas. In your spreadsheet, make the treatment of constrained dates visible and apply the same rule to any two properties you are comparing. <a href="https://www.airbnb.com/resources/hosting-homes/a/control-when-and-how-you-host-290">Airbnb availability and booking settings</a></p>
+<p>When verifying your first month after closing, reconstruct several plausible guest itineraries against the operating calendar. See which dates form a real two- or three-night stay given the entry rules, unit and manager availability, and the market’s normal trip lengths. Try both a short weekday trip and a weekend stretch. If an operating constraint routinely splits demand across unusable gaps, estimate those nights in the downside and support any planned changes with confirmed staffing and written operating rules.</p>
+<p>Check the rental authorization at the address before modeling every calendar night as inventory. Ask whether the buyer can obtain a new permission, whether there is a cap on rented days, and whether particular types of stays or units are handled differently. Also review any association or private restrictions and the timing for inspection or renewal. If a prior host used an approval unavailable to the new buyer, its full booking history can indicate past demand while still requiring a different future calendar. A delayed opening and a permanent use limit belong in separate fields.</p>
+<h2 id="shape">Underwrite seasonal months from actual dates</h2>
+<p>Use the market table’s season column to make a research calendar. Enter important events from the organizer’s own site, active venue or attraction schedules, school holidays where relevant, and records of bookings by stay month. Verify that each recurring event will operate in the same place and time next year before assigning it a premium. Compare the expected length of stay and the part of town guests favor with the home you are evaluating. A large event can draw visitors to a region without making the subject property competitive for those travelers.</p>
+<p>Park City is a useful example of why dates matter. The 2026 table identifies Sundance as part of its winter context, and the Sundance Institute confirms that the 2027 festival debuts in Boulder, Colorado, January 21–31. Build a future Park City case around dates for which you have relevant current evidence, and remove any unverified festival premium from that case. If a seller’s January lodging includes bookings documented as festival-related, mark them as historical exposure and quantify how much revenue and contribution your model would lose if replacement bookings come at ordinary winter rates. <a href="https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/">Sundance Institute’s 2027 festival announcement</a></p>
+<p>Weather can influence the timing of stays, road access, or whether amenities are usable. NOAA’s U.S. Climate Normals give station-based summaries of conditions such as temperature, precipitation, and snowfall for an averaging period. Look for a station representative of the location and elevation, then compare climate context with the property evidence. An average snowfall statistic cannot tell you whether winter bookings will occur next season or at what rate. Keep climate records as context, and show what happens if a short high-rate period falls behind expectations. <a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals">NOAA U.S. Climate Normals</a></p>
+<p>Start a 12-month operating calendar with the first lawful date the property could take a stay. Fill in sellable nights, expected booked nights, and a justified rate for each month. Use completed stay records where available. For incomplete records, mark which months were unavailable, which measures cannot be verified, and where you are using a scenario. Compare two full years if you have them. A single unusually busy month or a summer closure can skew the annual occupancy number. Month-by-month evidence shows where that distortion sits.</p>
+<h2>Work out how much carrying cash three lean months need</h2>
+<p>Imagine a purchase with monthly cash costs of $3,200 before booking-related charges. In three shoulder months you estimate lodging of $2,100, $2,700, and $3,650. Assume for this exercise that booking-related cash expenses equal 20 percent of lodging and that receipts and expenses occur in the same month. After those booking-related costs, the three months leave $1,680, $2,160, and $2,920 to cover the base costs. The monthly cash gaps are $1,520, $1,040, and $280. The three months require $2,840 in operating cash under the stated assumptions.</p>
+<p>Run a downside against the same cost convention. If lodging comes in 25 percent below the scenario in each month, preserved contribution becomes $1,260, $1,620, and $2,190. The gaps rise to $1,940, $1,580, and $1,010, or $4,530 total over the three months. At purchase, also allow for timing differences if the first platform payout arrives after the mortgage and other obligations are due. Estimate opening costs and any property repair reserve separately. An annual picture can show viable operations while an opening date before a weak quarter still demands significant cash.</p>
+<p>A seller might point to a peak-season month that brings in enough to cover the weak quarter. Test when you will see those receipts and whether a delayed opening can miss that peak. If the purchase closes after the season’s typical booking lead time, the standard year’s bookings could already be committed elsewhere. Ask for the dates reservations were booked as well as their stay dates. This helps you distinguish one market with reliably short booking windows from another in which guests reserve peak weekends many months ahead.</p>
+<h2 id="improve">Verify the seller’s calendar and your comparison group</h2>
+<p>Ask for a reservation export, manager statements and channel payout records for the same set of consecutive months. Reconcile stayed nights by date and unit. Pick representative weeks and trace which nights were blocked, booked, cancelled, or simply open. Check bank deposits or manager statements for the bookings you sampled and document booking fees or amounts collected on behalf of tax authorities. Capture the opening period for a recently launched property. If older months are missing because a listing was dormant or operated under another manager, note the coverage rather than treating missing data as zero.</p>
+<p>For outside comparables, use rentals with the same bedroom count or explain why a close substitute is useful. Check permitted capacity, location, parking, access, and the amenities that change who books. Keep resort units and stand-alone homes separate if their guest choices are materially different. If you only have a public calendar and advertised rates, use that evidence to describe positioning and available options at the time of observation. Get stronger records before using it as proof of booked occupancy. Keep a separate note for broader markets that include a submarket already listed separately, since adding both rows can count some of the same inventory twice.</p>
+<p>Finish the buy-side worksheet with four items. Show the booked nights you can reconcile, the base and downside rates, the main limits on sellable dates, and the largest cash gap in your first year. Include the source and date next to any event or authorization supporting the model. Where the answer depends on a manager or agency, record the specific question and who can clear it. Use the <a href="/data/average-str-revenue-by-market/">market revenue table</a> to compare broad lodging estimates and the <a href="/data/">market data hub</a> for the benchmark context. The occupancy model should leave you with an address-specific explanation of which nights can sell and what it costs to carry the property when they do not.</p>
+</section>
 
         <div class="inline-cta">
           <h2>Underwrite the trough, not the average</h2>
@@ -335,19 +342,19 @@
         <h2 id="faq">Frequently asked questions</h2>
           <div class="faq-group">
             <h3>What is a good occupancy rate for a short-term rental?</h3>
-            <div class="faq-answer"><p>It depends entirely on the market's rate structure. A high-rate seasonal cabin market can be highly profitable at 55 to 60 percent, while a lower-rate urban market may need 70 percent or more to produce the same revenue. Judge occupancy against local comparables, never against a national average.</p></div>
+            <div class="faq-answer"><p>Use comparable properties with the same stay period and available-night definition. Check whether gross lodging at the associated rate covers the property's operating costs and cash commitments.</p></div>
           </div>
           <div class="faq-group">
             <h3>What is the average Airbnb occupancy rate?</h3>
-            <div class="faq-answer"><p>Across the markets we track, estimated annual occupancy centres on roughly 55 to 65 percent. Figures above 75 percent in a leisure market usually indicate underpricing rather than exceptional performance.</p></div>
+            <div class="faq-answer"><p>The table gives illustrative ranges for selected markets. It does not provide a national average or identify the denominator for every market. Verify both the cohort and the occupancy calculation before using an estimate.</p></div>
           </div>
           <div class="faq-group">
             <h3>Why is occupancy a misleading metric?</h3>
-            <div class="faq-answer"><p>Because it can be purchased by lowering price. A property can reach 85 percent occupancy at a rate that destroys revenue. RevPAR, which multiplies rate by occupancy, is the better single measure of performance.</p></div>
+            <div class="faq-answer"><p>Compare occupancy with rates, costs and sellable nights. Revenue per sellable night uses the same sellable-night denominator as occupancy and does not measure profit.</p></div>
           </div>
           <div class="faq-group">
             <h3>Which markets have the most stable occupancy?</h3>
-            <div class="faq-answer"><p>Theme-park and urban markets. Kissimmee and Nashville show the flattest calendars on this list because their demand does not have a genuine off season, which makes cash flow more predictable even though peak rate is lower than a premium leisure market.</p></div>
+            <div class="faq-answer"><p>Compare matched monthly records for the property type and address. Use the full calendar, with documented closures, to see whether booked nights or rates cluster in a few months.</p></div>
           </div>
 
         <div class="author-box">
