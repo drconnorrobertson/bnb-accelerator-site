@@ -238,5 +238,8 @@
   "/compare/airroi-pricing/": "compare-airroi-pricing-depth.fragment",
   "/compare/properly-pricing/": "compare-properly-pricing-depth.fragment",
   "/compare/grand-welcome-pricing/": "compare-grand-welcome-pricing-depth.fragment",
-  "/compare/dwellwell-pricing/": "compare-dwellwell-pricing-depth.fragment"
+  "/compare/dwellwell-pricing/": "compare-dwellwell-pricing-depth.fragment",
+  "/compare/cleanster-pricing/": "compare-cleanster-pricing-depth.fragment",
+  "/compare/bookerville-pricing/": "compare-bookerville-pricing-depth.fragment",
+  "/compare/rentalwise-pricing/": "compare-rentalwise-pricing-depth.fragment"
 }
