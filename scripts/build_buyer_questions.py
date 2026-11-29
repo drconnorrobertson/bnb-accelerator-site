@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-a-ski-in-ski-out-condo-a-good-airbnb-investment/": "2026-11-29",
+    BASE + "what-should-i-inspect-before-buying-a-ski-in-ski-out-condo-for-short-term-rentals/": "2026-11-29",
+    BASE + "is-buying-a-beach-house-a-good-investment/": "2026-11-29",
     BASE + "can-i-use-a-dscr-loan-to-buy-a-ski-in-ski-out-condo-as-a-short-term-rental/": "2026-11-29",
     BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-ski-in-ski-out-condo-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-operating-expenses-should-i-budget-for-when-buying-a-ski-in-ski-out-condo-for-airbnb/": "2026-11-29",

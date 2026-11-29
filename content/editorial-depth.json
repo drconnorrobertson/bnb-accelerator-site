@@ -395,5 +395,8 @@
   "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-ski-in-ski-out-condo/": "buyer-ski-condo-revenue-depth.fragment",
   "/short-term-rental-questions/buying/can-i-use-a-dscr-loan-to-buy-a-ski-in-ski-out-condo-as-a-short-term-rental/": "buyer-ski-condo-dscr-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-find-reliable-revenue-comps-before-buying-a-ski-in-ski-out-condo-as-a-vacation-rental/": "buyer-ski-condo-revenue-comps-depth.fragment",
-  "/short-term-rental-questions/buying/what-operating-expenses-should-i-budget-for-when-buying-a-ski-in-ski-out-condo-for-airbnb/": "buyer-ski-condo-operating-expenses-depth.fragment"
+  "/short-term-rental-questions/buying/what-operating-expenses-should-i-budget-for-when-buying-a-ski-in-ski-out-condo-for-airbnb/": "buyer-ski-condo-operating-expenses-depth.fragment",
+  "/short-term-rental-questions/buying/is-a-ski-in-ski-out-condo-a-good-airbnb-investment/": "buyer-ski-condo-investment-depth.fragment",
+  "/short-term-rental-questions/buying/what-should-i-inspect-before-buying-a-ski-in-ski-out-condo-for-short-term-rentals/": "buyer-ski-condo-inspection-depth.fragment",
+  "/short-term-rental-questions/buying/is-buying-a-beach-house-a-good-investment/": "buyer-beach-house-investment-depth.fragment"
 }
