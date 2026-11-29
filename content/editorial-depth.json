@@ -277,5 +277,8 @@
   "/compare/remotelock-pricing/": "compare-remotelock-pricing-depth.fragment",
   "/compare/skyrun-pricing/": "compare-skyrun-pricing-depth.fragment",
   "/compare/stayfi-pricing/": "compare-stayfi-pricing-depth.fragment",
-  "/compare/uplisting-pricing/": "compare-uplisting-pricing-depth.fragment"
+  "/compare/uplisting-pricing/": "compare-uplisting-pricing-depth.fragment",
+  "/compare/vacayhome-connect-pricing/": "compare-vacayhome-connect-pricing-depth.fragment",
+  "/compare/ownerrez-pricing/": "compare-ownerrez-pricing-depth.fragment",
+  "/compare/zeevou-pricing/": "compare-zeevou-pricing-depth.fragment"
 }
