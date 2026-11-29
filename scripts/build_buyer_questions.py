@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-should-i-inspect-before-buying-a-beachfront-condo-for-short-term-rentals/": "2026-11-29",
+    BASE + "what-should-i-inspect-before-buying-a-tiny-home-for-short-term-rentals/": "2026-11-29",
+    BASE + "what-should-i-inspect-before-buying-a-desert-casita-for-short-term-rentals/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-duplex-for-short-term-rentals/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-farmhouse-for-short-term-rentals/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-lake-house-for-short-term-rentals/": "2026-11-29",
