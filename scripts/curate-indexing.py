@@ -85,6 +85,12 @@ reviewed_urls = {SITE + route for route in (
     '/blog/short-term-rental-financing/',
     '/blog/airbnb-vs-long-term-rentals/',
 )}
+furnishing_revisions = {SITE + route for route in (
+    '/design/',
+    '/buy-a-short-term-rental/',
+    '/buy-a-short-term-rental/vendor-quote-comparison/',
+    '/blog/furnishing-budget-by-bedroom-count/',
+)}
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     if not tree.getroot().tag.endswith('urlset'):
@@ -92,12 +98,13 @@ for file in OUT.glob('sitemap*.xml'):
     changed = False
     for row in list(tree.getroot()):
         loc = row.find('{*}loc')
-        if loc is not None and loc.text in reviewed_urls:
+        if loc is not None and loc.text in reviewed_urls | furnishing_revisions:
+            revision = '2026-11-29' if loc.text in furnishing_revisions else '2026-11-28'
             lastmod = row.find('{*}lastmod')
             if lastmod is None:
                 lastmod = ET.SubElement(row, '{'+NS+'}lastmod')
-            if (lastmod.text or '') < '2026-11-28':
-                lastmod.text = '2026-11-28'
+            if (lastmod.text or '') < revision:
+                lastmod.text = revision
                 changed = True
         if loc is not None and loc.text.startswith(SITE + '/proformas/'):
             if loc.text == SITE + '/proformas/':
