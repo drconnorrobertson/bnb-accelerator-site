@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from editorial_word_count import count_editorial_words
+
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- editorial-depth:start -->"
 END = "<!-- editorial-depth:end -->"
@@ -39,6 +41,9 @@ def enrich(public):
         if insertion == -1:
             raise ValueError(f"No main content region at {route}")
         html = html[:insertion] + START + fragment + END + html[insertion:]
+        words = count_editorial_words(html)
+        if words < 2000:
+            raise ValueError(f"Editorial depth is below 2,000 words at {route} ({words})")
         destination.write_text(html, encoding="utf-8")
     print(f"Editorial depth sections applied to {len(articles)} canonical routes.")
 
