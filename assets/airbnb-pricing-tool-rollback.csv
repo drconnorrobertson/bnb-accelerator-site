@@ -1,0 +1,5 @@
+Listing,Channel,Scenario,Arrival,Departure,Baseline availability,Restored availability,Baseline nightly rate,Restored nightly rate,Baseline minimum stay,Restored minimum stay,Baseline manual override,Restored manual override,Expected guest quote,Observed guest quote,Last successful sync,Verified by,Pass or hold,Notes
+,,Confirmed reservation,,,,,,,,,,,,,,,,
+,,Owner hold,,,,,,,,,,,,,,,,
+,,Ordinary open date,,,,,,,,,,,,,,,,
+,,Event date with manual override,,,,,,,,,,,,,,,,
