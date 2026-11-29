@@ -283,5 +283,8 @@
   "/compare/zeevou-pricing/": "compare-zeevou-pricing-depth.fragment",
   "/compare/rentalready-pricing/": "compare-rentalready-pricing-depth.fragment",
   "/compare/str-search-pricing/": "compare-str-search-pricing-depth.fragment",
-  "/compare/tokeet-pricing/": "compare-tokeet-pricing-depth.fragment"
+  "/compare/tokeet-pricing/": "compare-tokeet-pricing-depth.fragment",
+  "/compare/hostaway-pricing/": "compare-hostaway-pricing-depth.fragment",
+  "/compare/airbtics-pricing/": "compare-airbtics-pricing-depth.fragment",
+  "/compare/lodgix-pricing/": "compare-lodgix-pricing-depth.fragment"
 }
