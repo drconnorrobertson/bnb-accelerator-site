@@ -34,7 +34,10 @@ def main():
                     date = max(published[1], revision)
                     return block[:published.start(1)] + date + block[published.end(1):]
                 return block.replace('</loc>', f'</loc><lastmod>{revision}</lastmod>', 1)
-            return re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{REVIEWED}</lastmod>', block) if route in PAGES else block
+            if route in PAGES:
+                reviewed = PAGES[route].get('modified', REVIEWED)
+                return re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{reviewed}</lastmod>', block)
+            return block
         path.write_text(re.sub(r'<url>.*?</url>', stamp, path.read_text(), flags=re.S))
     print(f'Buyer-intent cohort: {len(PAGES)} existing routes refreshed; no new routes.')
 

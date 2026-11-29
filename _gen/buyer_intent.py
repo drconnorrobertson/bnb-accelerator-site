@@ -215,7 +215,7 @@ PAGES = {
         title='Arizona STR Investing: Address-Level Buyer Checks | BNB Accelerator',
         h1='How do you compare Arizona STR investments before choosing an address?',
         description='Build an Arizona STR purchase file by jurisdiction, guest trip, seasonal cash and operating scope. Separate educational coverage from current service and returns.',
-        eyebrow='Arizona purchase evidence', published='2026-08-11',
+        eyebrow='Arizona purchase evidence', published='2026-08-11', modified='2026-11-29',
         lead='An Arizona label does not supply a permit, a comparable nightly rate or a viable cash budget. Compare the exact jurisdiction, guest trip, stay pattern and monthly costs for each address. This guide covers research; current acquisition-service availability and historical company transactions are separate evidence.',
         sections=[
             ('State law is a starting point for the local file', [
@@ -372,6 +372,8 @@ def curated_payload(path):
     data = PAGES.get(path)
     if data is None:
         return None
+    modified = data.get('modified', REVIEWED)
+    modified_label = date.fromisoformat(modified).strftime('%B %d, %Y').replace(' 0', ' ')
     import tpl
     from pillars import sections_html
     trail = [('Home', '/')]
@@ -386,22 +388,22 @@ def curated_payload(path):
     trail.append((data['eyebrow'], path))
     webpage = json.dumps({'@type': 'WebPage', '@id': tpl.SITE + path + '#webpage',
                          'url': tpl.SITE + path, 'name': data['h1'],
-                         'description': data['description'], 'dateModified': REVIEWED})
+                         'description': data['description'], 'dateModified': modified})
     schema = tpl.graph(tpl.breadcrumb_schema(trail), webpage, tpl.ORG_SCHEMA) + '\n' + tpl.faq_schema(data['faqs'])
     if data.get('published'):
         schema += '\n' + tpl.article_schema(data['h1'], data['description'], tpl.SITE + path,
-                                           data['published'], REVIEWED, section=data['eyebrow'])
+                                           data['published'], modified, section=data['eyebrow'])
     published = ('<span>Published ' + date.fromisoformat(data['published']).strftime('%B %d, %Y').replace(' 0', ' ') + '</span><span>&middot;</span>') if data.get('published') else ''
     sections = '\n'.join(sections_html([(heading, blocks)]).replace(
         '<div class="table-scroll">', '<div class="table-scroll" role="region" tabindex="0" aria-label="' + tpl.esc(heading) + ' table">')
         for heading, blocks in data['sections'])
-    body = f'''<!-- buyer-intent-reviewed:2026-10-06 -->
+    body = f'''<!-- buyer-intent-reviewed:{modified} -->
   <section class="hero hero-page"><div class="wrap">
     {tpl.breadcrumb_html(trail)}
     <div class="hero-inner"><span class="eyebrow">{data['eyebrow']}</span>
       <h1>{data['h1']}</h1>
       <p class="hero-sub">{tpl.esc(data['description'])}</p>
-      <div class="article-meta">{published}<span>Updated October 6, 2026</span></div>
+      <div class="article-meta">{published}<span>Updated {modified_label}</span></div>
     </div></div></section>
   <section><div class="wrap"><article class="article">
     <p class="lead">{data['lead']}</p>
@@ -414,6 +416,9 @@ def curated_payload(path):
              ('/apply/', 'Discuss My STR Purchase'), ('/underwriting/', 'Review the Purchase File'))}'''
     from pathlib import Path
     authored = Path(__file__).resolve().parent
+    if path == ARIZONA:
+        evidence = (authored / 'arizona-purchase-evidence.html').read_text()
+        body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
     if path == REVPAR:
         worksheet = (authored / 'revpar-worksheet.html').read_text()
         body = body.replace('</article>', worksheet + '</article>', 1)
