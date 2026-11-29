@@ -66,6 +66,22 @@ def apply(target):
   1,
  )
  directory.write_text(directory_html)
+ matchup = '/compare/kleer-circle-vs-str-insights/'
+ kleer = '/compare/kleer-circle-pricing/'
+ insights = '/compare/str-insights-pricing/'
+ buyer_paths = {
+  matchup: f'<p>Before comparing proposals, review <a href="{kleer}">Kleer Circle pricing and terms</a> and <a href="{insights}">STR Insights pricing and terms</a>.</p>',
+  kleer: f'<p>Comparing buyer support? See <a href="{matchup}">Kleer Circle vs STR Insights</a> for differences in scope and questions to ask each team.</p>',
+  insights: f'<p>Comparing buyer support? See <a href="{matchup}">Kleer Circle vs STR Insights</a> for differences in scope and questions to ask each team.</p>',
+ }
+ for route, paragraph in buyer_paths.items():
+  page = target / route.strip('/') / 'index.html'
+  html = page.read_text()
+  before, end, after = html.partition('</main>')
+  assert end, route
+  if paragraph not in before:
+   section = f'<section class="section-sm"><div class="wrap wrap-narrow">{paragraph}</div></section>'
+   page.write_text(before + section + end + after)
  p=target/'sitemap.xml';s=p.read_text()
  if 'sitemap-providers.xml' not in s:
   close=re.search(r'</(?:\w+:)?sitemapindex>',s).group();prefix='ns0:' if 'ns0:sitemapindex' in s else '';s=s.replace(close,'<'+prefix+'sitemap><'+prefix+'loc>https://www.bnbaccelerator.com/sitemap-providers.xml</'+prefix+'loc></'+prefix+'sitemap>'+close);p.write_text(s)
