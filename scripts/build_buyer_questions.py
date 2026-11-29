@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-use-a-dscr-loan-to-buy-a-lake-house-as-a-short-term-rental/": "2026-11-29",
+    BASE + "is-a-lake-house-a-good-airbnb-investment/": "2026-11-29",
+    BASE + "how-do-i-estimate-airbnb-revenue-for-a-lake-house/": "2026-11-29",
     BASE + "what-rental-restrictions-should-i-check-before-buying-a-lake-house-for-airbnb/": "2026-11-29",
     BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-lake-house-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-operating-expenses-should-i-budget-for-when-buying-a-lake-house-for-airbnb/": "2026-11-29",
