@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-does-airbnb-insurance-cost/": "2026-11-29",
+    BASE + "how-do-i-compare-short-term-rental-insurance-quotes-before-buying/": "2026-11-29",
+    BASE + "can-i-get-short-term-rental-insurance-before-closing/": "2026-11-29",
     BASE + "how-do-i-estimate-insurance-costs-for-a-coastal-airbnb/": "2026-11-29",
     BASE + "do-i-need-separate-flood-insurance-for-a-vacation-rental/": "2026-11-29",
     BASE + "does-vacation-rental-insurance-cover-loss-of-rental-income-after-storm-damage/": "2026-11-29",
