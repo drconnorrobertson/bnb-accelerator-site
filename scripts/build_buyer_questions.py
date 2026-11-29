@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-a-beachfront-condo-a-good-airbnb-investment/": "2026-11-29",
+    BASE + "what-rental-restrictions-should-i-check-before-buying-a-downtown-condo-for-airbnb/": "2026-11-29",
+    BASE + "how-do-i-estimate-airbnb-revenue-for-a-downtown-condo/": "2026-11-29",
     BASE + "can-i-use-a-dscr-loan-to-buy-a-beachfront-condo-as-a-short-term-rental/": "2026-11-29",
     BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-beachfront-condo-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-operating-expenses-should-i-budget-for-when-buying-a-beachfront-condo-for-airbnb/": "2026-11-29",
