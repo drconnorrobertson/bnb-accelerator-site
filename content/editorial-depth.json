@@ -280,5 +280,8 @@
   "/compare/uplisting-pricing/": "compare-uplisting-pricing-depth.fragment",
   "/compare/vacayhome-connect-pricing/": "compare-vacayhome-connect-pricing-depth.fragment",
   "/compare/ownerrez-pricing/": "compare-ownerrez-pricing-depth.fragment",
-  "/compare/zeevou-pricing/": "compare-zeevou-pricing-depth.fragment"
+  "/compare/zeevou-pricing/": "compare-zeevou-pricing-depth.fragment",
+  "/compare/rentalready-pricing/": "compare-rentalready-pricing-depth.fragment",
+  "/compare/str-search-pricing/": "compare-str-search-pricing-depth.fragment",
+  "/compare/tokeet-pricing/": "compare-tokeet-pricing-depth.fragment"
 }
