@@ -158,6 +158,11 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         link(route(decision, next_scenario), title(decision, next_scenario)),
         link(reference, decision.title + " guide"),
     ]
+    if decision.slug == "acquisition-support":
+        other.append(link(
+            "/compare/provider-directory/",
+            "Compare acquisition providers, fee terms and alternatives",
+        ))
     if decision.slug == "acquisition-support" and scenario.slug == "lake-house":
         other.append(link(
             "/guides/str-investment/lake-house/offer-contingencies/",
