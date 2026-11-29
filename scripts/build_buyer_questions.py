@@ -24,7 +24,8 @@ EDITORIAL = {
     "is-buying-a-short-term-rental-a-good-investment": "buyer-investment-depth.fragment",
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
-TOPIC_REVISIONS = {
+EDITORIAL_REVISIONS = {
+    BASE: "2026-11-29",
     BASE + "topics/due-diligence-and-closing/": "2026-11-29",
     BASE + "topics/financing/": "2026-11-29",
     BASE + "topics/finding-properties/": "2026-11-29",
@@ -156,8 +157,8 @@ def sitemap(public, pages):
     for path in sorted(pages):
         entry = ET.SubElement(document, f"{{{NS}}}url")
         ET.SubElement(entry, f"{{{NS}}}loc").text = HOST + path
-        if path in TOPIC_REVISIONS:
-            ET.SubElement(entry, f"{{{NS}}}lastmod").text = TOPIC_REVISIONS[path]
+        if path in EDITORIAL_REVISIONS:
+            ET.SubElement(entry, f"{{{NS}}}lastmod").text = EDITORIAL_REVISIONS[path]
     ET.indent(document)
     ET.ElementTree(document).write(public / SITEMAP, encoding="utf-8", xml_declaration=True)
     index_file = public / "sitemap.xml"
