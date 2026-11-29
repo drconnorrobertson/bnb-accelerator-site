@@ -305,5 +305,9 @@
   "/short-term-rental-questions/buying/are-vacation-homes-good-investments/": "buyer-vacation-investment-depth.fragment",
   "/short-term-rental-questions/buying/is-buying-a-vacation-home-worth-it/": "buyer-vacation-home-worth-it-depth.fragment",
   "/short-term-rental-questions/buying/how-does-converting-a-second-home-to-a-short-term-rental-affect-depreciation/": "buyer-second-home-conversion-depreciation-depth.fragment",
-  "/blog/second-home-loan-rental-intent/": "blog-second-home-loan-rental-intent-depth.fragment"
+  "/blog/second-home-loan-rental-intent/": "blog-second-home-loan-rental-intent-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-verify-a-sellers-short-term-rental-permit-number/": "buyer-seller-permit-number-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-check-whether-all-advertised-bedrooms-are-permitted/": "buyer-advertised-bedroom-permits-depth.fragment",
+  "/short-term-rental-questions/buying/what-happens-if-my-purchase-closes-before-my-vacation-rental-permit-is-approved/": "buyer-permit-closes-before-approval-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-protect-my-deposit-if-a-vacation-rental-permit-cannot-transfer/": "buyer-permit-deposit-protection-depth.fragment"
 }
