@@ -210,5 +210,9 @@
   "/compare/rent-to-retirement-pricing/": "compare-rent-to-retirement-pricing-depth.fragment",
   "/compare/superhog-pricing/": "compare-superhog-pricing-depth.fragment",
   "/compare/arrived-pricing/": "compare-arrived-pricing-depth.fragment",
-  "/compare/seneca-cost-segregation-review/": "compare-seneca-cost-segregation-review-depth.fragment"
+  "/compare/seneca-cost-segregation-review/": "compare-seneca-cost-segregation-review-depth.fragment",
+  "/compare/str-like-the-best-pricing/": "compare-str-like-the-best-pricing-depth.fragment",
+  "/compare/kleer-circle-pricing/": "compare-kleer-circle-pricing-depth.fragment",
+  "/compare/bnb-investor-academy-pricing/": "compare-bnb-investor-academy-pricing-depth.fragment",
+  "/compare/the-short-term-shop-pricing/": "compare-the-short-term-shop-pricing-depth.fragment"
 }
