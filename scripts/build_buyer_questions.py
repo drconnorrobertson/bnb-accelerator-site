@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-rental-restrictions-should-i-check-before-buying-a-lake-house-for-airbnb/": "2026-11-29",
+    BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-lake-house-as-a-vacation-rental/": "2026-11-29",
+    BASE + "what-operating-expenses-should-i-budget-for-when-buying-a-lake-house-for-airbnb/": "2026-11-29",
     BASE + "can-i-use-a-dscr-loan-to-buy-a-mountain-cabin-as-a-short-term-rental/": "2026-11-29",
     BASE + "is-a-mountain-cabin-a-good-airbnb-investment/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-mountain-cabin-for-short-term-rentals/": "2026-11-29",
