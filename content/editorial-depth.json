@@ -362,5 +362,8 @@
   "/short-term-rental-questions/buying/what-rental-restrictions-should-i-check-before-buying-a-farmhouse-for-airbnb/": "buyer-farmhouse-rental-restrictions-depth.fragment",
   "/short-term-rental-questions/buying/what-operating-expenses-should-i-budget-for-when-buying-a-farmhouse-for-airbnb/": "buyer-farmhouse-operating-expenses-depth.fragment",
   "/compare/alternatives/": "alternatives-buying-guide.fragment",
-  "/proformas/": "proforma-deal-screening.fragment"
+  "/proformas/": "proforma-deal-screening.fragment",
+  "/short-term-rental-questions/buying/can-i-use-a-dscr-loan-to-buy-a-farmhouse-as-a-short-term-rental/": "buyer-farmhouse-dscr-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-find-reliable-revenue-comps-before-buying-a-farmhouse-as-a-vacation-rental/": "buyer-farmhouse-revenue-comps-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-farmhouse/": "buyer-farmhouse-revenue-depth.fragment"
 }
