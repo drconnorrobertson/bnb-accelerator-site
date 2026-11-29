@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-estimate-insurance-costs-for-a-coastal-airbnb/": "2026-11-29",
+    BASE + "do-i-need-separate-flood-insurance-for-a-vacation-rental/": "2026-11-29",
+    BASE + "does-vacation-rental-insurance-cover-loss-of-rental-income-after-storm-damage/": "2026-11-29",
     BASE + "is-a-ski-in-ski-out-condo-a-good-airbnb-investment/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-ski-in-ski-out-condo-for-short-term-rentals/": "2026-11-29",
     BASE + "is-buying-a-beach-house-a-good-investment/": "2026-11-29",
