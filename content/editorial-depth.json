@@ -401,5 +401,8 @@
   "/short-term-rental-questions/buying/is-buying-a-beach-house-a-good-investment/": "buyer-beach-house-investment-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-estimate-insurance-costs-for-a-coastal-airbnb/": "buyer-coastal-insurance-costs-depth.fragment",
   "/short-term-rental-questions/buying/do-i-need-separate-flood-insurance-for-a-vacation-rental/": "buyer-flood-insurance-depth.fragment",
-  "/short-term-rental-questions/buying/does-vacation-rental-insurance-cover-loss-of-rental-income-after-storm-damage/": "buyer-storm-rental-income-depth.fragment"
+  "/short-term-rental-questions/buying/does-vacation-rental-insurance-cover-loss-of-rental-income-after-storm-damage/": "buyer-storm-rental-income-depth.fragment",
+  "/short-term-rental-questions/buying/how-much-does-airbnb-insurance-cost/": "buyer-airbnb-insurance-cost-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-compare-short-term-rental-insurance-quotes-before-buying/": "buyer-compare-str-insurance-quotes-depth.fragment",
+  "/short-term-rental-questions/buying/can-i-get-short-term-rental-insurance-before-closing/": "buyer-str-insurance-before-closing-depth.fragment"
 }
