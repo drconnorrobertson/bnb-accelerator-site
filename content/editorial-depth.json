@@ -234,5 +234,9 @@
   "/compare/roofstock-pricing/": "compare-roofstock-pricing-depth.fragment",
   "/compare/vtrips-pricing/": "compare-vtrips-pricing-depth.fragment",
   "/compare/breezeway-pricing/": "compare-breezeway-pricing-depth.fragment",
-  "/compare/coach-carson-pricing/": "compare-coach-carson-pricing-depth.fragment"
+  "/compare/coach-carson-pricing/": "compare-coach-carson-pricing-depth.fragment",
+  "/compare/airroi-pricing/": "compare-airroi-pricing-depth.fragment",
+  "/compare/properly-pricing/": "compare-properly-pricing-depth.fragment",
+  "/compare/grand-welcome-pricing/": "compare-grand-welcome-pricing-depth.fragment",
+  "/compare/dwellwell-pricing/": "compare-dwellwell-pricing-depth.fragment"
 }
