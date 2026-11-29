@@ -295,5 +295,8 @@
   "/compare/pacaso-pricing/": "compare-pacaso-pricing-depth.fragment",
   "/compare/ember-flex-pricing/": "compare-ember-flex-pricing-depth.fragment",
   "/compare/awning-pricing/": "compare-awning-pricing-depth.fragment",
-  "/compare/str-university-pricing/": "compare-str-university-pricing-depth.fragment"
+  "/compare/str-university-pricing/": "compare-str-university-pricing-depth.fragment",
+  "/compare/str-profit-academy-pricing/": "compare-str-profit-academy-pricing-depth.fragment",
+  "/compare/robuilt-pricing/": "compare-robuilt-pricing-depth.fragment",
+  "/short-term-rental-questions/buying/how-much-down-payment-for-investment-property/": "buyer-question-investment-property-down-payment-depth.fragment"
 }
