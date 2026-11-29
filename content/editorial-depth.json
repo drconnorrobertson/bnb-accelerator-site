@@ -222,5 +222,9 @@
   "/compare/avantstay-pricing/": "compare-avantstay-pricing-depth.fragment",
   "/compare/vacation-rental-formula-pricing/": "compare-vacation-rental-formula-pricing-depth.fragment",
   "/compare/rabbu-pricing/": "compare-rabbu-pricing-depth.fragment",
-  "/compare/wealth-without-wall-street-pricing/": "compare-wealth-without-wall-street-pricing-depth.fragment"
+  "/compare/wealth-without-wall-street-pricing/": "compare-wealth-without-wall-street-pricing-depth.fragment",
+  "/compare/bnbcalc-pricing/": "compare-bnbcalc-pricing-depth.fragment",
+  "/compare/pmi-pricing/": "compare-pmi-pricing-depth.fragment",
+  "/compare/casago-pricing/": "compare-casago-pricing-depth.fragment",
+  "/compare/safely-pricing/": "compare-safely-pricing-depth.fragment"
 }
