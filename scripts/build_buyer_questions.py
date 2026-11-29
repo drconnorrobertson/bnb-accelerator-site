@@ -26,7 +26,14 @@ EDITORIAL = {
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 TOPIC_REVISIONS = {
     BASE + "topics/due-diligence-and-closing/": "2026-11-29",
+    BASE + "topics/financing/": "2026-11-29",
+    BASE + "topics/finding-properties/": "2026-11-29",
     BASE + "topics/insurance-and-risk/": "2026-11-29",
+    BASE + "topics/insurance/": "2026-11-29",
+    BASE + "topics/investment-fundamentals/": "2026-11-29",
+    BASE + "topics/market-selection/": "2026-11-29",
+    BASE + "topics/ownership-and-taxes/": "2026-11-29",
+    BASE + "topics/property-type/": "2026-11-29",
     BASE + "topics/revenue-and-expenses/": "2026-11-29",
     BASE + "topics/rules-and-permits/": "2026-11-29",
 }
