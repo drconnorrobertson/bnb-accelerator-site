@@ -241,5 +241,9 @@
   "/compare/dwellwell-pricing/": "compare-dwellwell-pricing-depth.fragment",
   "/compare/cleanster-pricing/": "compare-cleanster-pricing-depth.fragment",
   "/compare/bookerville-pricing/": "compare-bookerville-pricing-depth.fragment",
-  "/compare/rentalwise-pricing/": "compare-rentalwise-pricing-depth.fragment"
+  "/compare/rentalwise-pricing/": "compare-rentalwise-pricing-depth.fragment",
+  "/compare/houfy-pricing/": "compare-houfy-pricing-depth.fragment",
+  "/compare/steadily-pricing/": "compare-steadily-pricing-depth.fragment",
+  "/compare/holidu-pricing/": "compare-holidu-pricing-depth.fragment",
+  "/compare/host-tools-pricing/": "compare-host-tools-pricing-depth.fragment"
 }
