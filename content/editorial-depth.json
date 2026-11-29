@@ -245,5 +245,9 @@
   "/compare/houfy-pricing/": "compare-houfy-pricing-depth.fragment",
   "/compare/steadily-pricing/": "compare-steadily-pricing-depth.fragment",
   "/compare/holidu-pricing/": "compare-holidu-pricing-depth.fragment",
-  "/compare/host-tools-pricing/": "compare-host-tools-pricing-depth.fragment"
+  "/compare/host-tools-pricing/": "compare-host-tools-pricing-depth.fragment",
+  "/compare/airdna-pricing/": "compare-airdna-pricing-depth.fragment",
+  "/compare/whimstay-pricing/": "compare-whimstay-pricing-depth.fragment",
+  "/compare/techvestor-pricing/": "compare-techvestor-pricing-depth.fragment",
+  "/compare/akia-pricing/": "compare-akia-pricing-depth.fragment"
 }
