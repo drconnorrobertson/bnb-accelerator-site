@@ -289,5 +289,8 @@
   "/compare/lodgix-pricing/": "compare-lodgix-pricing-depth.fragment",
   "/compare/guesty-pricing/": "compare-guesty-pricing-depth.fragment",
   "/compare/stayrnr-pricing/": "compare-stayrnr-pricing-depth.fragment",
-  "/compare/evolve-pricing/": "compare-evolve-pricing-depth.fragment"
+  "/compare/evolve-pricing/": "compare-evolve-pricing-depth.fragment",
+  "/compare/hostify-pricing/": "compare-hostify-pricing-depth.fragment",
+  "/compare/houst-pricing/": "compare-houst-pricing-depth.fragment",
+  "/compare/pacaso-pricing/": "compare-pacaso-pricing-depth.fragment"
 }
