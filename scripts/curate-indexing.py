@@ -85,7 +85,8 @@ reviewed_urls = {SITE + route for route in (
     '/blog/short-term-rental-financing/',
     '/blog/airbnb-vs-long-term-rentals/',
 )}
-furnishing_revisions = {SITE + route for route in (
+november_29_revisions = {SITE + route for route in (
+    '/blog/handling-a-damage-claim/',
     '/design/',
     '/buy-a-short-term-rental/',
     '/buy-a-short-term-rental/vendor-quote-comparison/',
@@ -98,8 +99,8 @@ for file in OUT.glob('sitemap*.xml'):
     changed = False
     for row in list(tree.getroot()):
         loc = row.find('{*}loc')
-        if loc is not None and loc.text in reviewed_urls | furnishing_revisions:
-            revision = '2026-11-29' if loc.text in furnishing_revisions else '2026-11-28'
+        if loc is not None and loc.text in reviewed_urls | november_29_revisions:
+            revision = '2026-11-29' if loc.text in november_29_revisions else '2026-11-28'
             lastmod = row.find('{*}lastmod')
             if lastmod is None:
                 lastmod = ET.SubElement(row, '{'+NS+'}lastmod')
