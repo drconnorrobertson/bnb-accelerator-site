@@ -24,6 +24,12 @@ EDITORIAL = {
     "is-buying-a-short-term-rental-a-good-investment": "buyer-investment-depth.fragment",
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+TOPIC_REVISIONS = {
+    BASE + "topics/due-diligence-and-closing/": "2026-11-29",
+    BASE + "topics/insurance-and-risk/": "2026-11-29",
+    BASE + "topics/revenue-and-expenses/": "2026-11-29",
+    BASE + "topics/rules-and-permits/": "2026-11-29",
+}
 TOPIC_LINKS = {
     "Investment fundamentals": "/buy-a-short-term-rental/",
     "Finding properties": "/buy-a-short-term-rental/",
@@ -143,6 +149,8 @@ def sitemap(public, pages):
     for path in sorted(pages):
         entry = ET.SubElement(document, f"{{{NS}}}url")
         ET.SubElement(entry, f"{{{NS}}}loc").text = HOST + path
+        if path in TOPIC_REVISIONS:
+            ET.SubElement(entry, f"{{{NS}}}lastmod").text = TOPIC_REVISIONS[path]
     ET.indent(document)
     ET.ElementTree(document).write(public / SITEMAP, encoding="utf-8", xml_declaration=True)
     index_file = public / "sitemap.xml"
