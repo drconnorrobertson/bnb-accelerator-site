@@ -268,5 +268,8 @@
   "/compare/mashvisor-pricing/": "compare-mashvisor-pricing-depth.fragment",
   "/compare/operto-pricing/": "compare-operto-pricing-depth.fragment",
   "/compare/resortcleaning-pricing/": "compare-resortcleaning-pricing-depth.fragment",
-  "/compare/smoobu-pricing/": "compare-smoobu-pricing-depth.fragment"
+  "/compare/smoobu-pricing/": "compare-smoobu-pricing-depth.fragment",
+  "/compare/lodgify-pricing/": "compare-lodgify-pricing-depth.fragment",
+  "/compare/streamline-pricing/": "compare-streamline-pricing-depth.fragment",
+  "/compare/autohost-pricing/": "compare-autohost-pricing-depth.fragment"
 }
