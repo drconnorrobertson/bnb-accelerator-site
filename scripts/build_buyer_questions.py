@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-use-a-dscr-loan-to-buy-a-farmhouse-as-a-short-term-rental/": "2026-11-29",
+    BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-farmhouse-as-a-vacation-rental/": "2026-11-29",
+    BASE + "how-do-i-estimate-airbnb-revenue-for-a-farmhouse/": "2026-11-29",
     BASE + "is-a-lake-house-a-good-investment/": "2026-11-29",
     BASE + "what-rental-restrictions-should-i-check-before-buying-a-farmhouse-for-airbnb/": "2026-11-29",
     BASE + "what-operating-expenses-should-i-budget-for-when-buying-a-farmhouse-for-airbnb/": "2026-11-29",
