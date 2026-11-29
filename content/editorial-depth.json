@@ -206,5 +206,9 @@
   "/compare/vrbo-pricing/": "compare-vrbo-pricing-depth.fragment",
   "/compare/bookingsync-pricing/": "compare-bookingsync-pricing-depth.fragment",
   "/compare/plum-guide-pricing/": "compare-plum-guide-pricing-depth.fragment",
-  "/compare/homes-villas-by-marriott-bonvoy-pricing/": "compare-homes-villas-by-marriott-bonvoy-pricing-depth.fragment"
+  "/compare/homes-villas-by-marriott-bonvoy-pricing/": "compare-homes-villas-by-marriott-bonvoy-pricing-depth.fragment",
+  "/compare/rent-to-retirement-pricing/": "compare-rent-to-retirement-pricing-depth.fragment",
+  "/compare/superhog-pricing/": "compare-superhog-pricing-depth.fragment",
+  "/compare/arrived-pricing/": "compare-arrived-pricing-depth.fragment",
+  "/compare/seneca-cost-segregation-review/": "compare-seneca-cost-segregation-review-depth.fragment"
 }
