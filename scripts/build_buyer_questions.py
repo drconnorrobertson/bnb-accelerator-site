@@ -1,0 +1,299 @@
+"""Build crawlable buyer question pages, topic and market directories, and discovery links."""
+
+import json
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from html import escape
+from pathlib import Path
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as ET
+
+from buyer_closing_answers import closing_answer
+from buyer_finance_answers import finance_answer
+from buyer_general_answers import general_answer
+from buyer_market_answers import MARKET_SLUGS, market_answer
+
+
+ROOT = Path(__file__).resolve().parent.parent
+HOST = "https://www.bnbaccelerator.com"
+BASE = "/short-term-rental-questions/buying/"
+SITEMAP = "sitemap-buyer-questions.xml"
+NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+TOPIC_LINKS = {
+    "Investment fundamentals": "/buy-a-short-term-rental/",
+    "Finding properties": "/buy-a-short-term-rental/",
+    "Market selection": "/markets/",
+    "Property type": "/markets/",
+    "Financing": "/financing/",
+    "Revenue and expenses": "/tools/str-revenue-calculator/",
+    "Rules and permits": "/underwriting/permit-transfer/",
+    "Due diligence and closing": "/underwriting/",
+    "Insurance": "/underwriting/insurance-quote/",
+    "Insurance and risk": "/underwriting/insurance-quote/",
+    "Ownership and taxes": "/tax-strategy/",
+}
+
+
+def slug(value):
+    plain = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
+
+
+def route_file(public, path):
+    return public / path.strip("/") / "index.html"
+
+
+def terms(question):
+    stop_words = {"airbnb", "buy", "buying", "can", "do", "for", "how", "in", "is",
+                  "rental", "rentals", "short", "term", "the", "to", "what", "where", "you"}
+    return set(slug(question).split("-")) - stop_words
+
+
+def links(items):
+    return "<ul>" + "".join(
+        f'<li><a href="{escape(url, quote=True)}">{escape(label)}</a></li>'
+        for url, label in items
+    ) + "</ul>"
+
+
+def section(title, content):
+    return f'<section class="container"><h2>{escape(title)}</h2>{content}</section>'
+
+
+def layout(path, title, description, navigation, content, header, footer):
+    trail = [("/", "Home"), ("/short-term-rental-questions/", "STR questions"),
+             *navigation, (path, title)]
+    schema = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": index, "name": label, "item": HOST + url}
+            for index, (url, label) in enumerate(trail, 1)
+        ],
+    }, ensure_ascii=False).replace("<", "\\u003c")
+    crumbs = " / ".join(
+        f'<a href="{escape(url)}">{escape(label)}</a>' for url, label in trail[:-1]
+    )
+    metadata = description
+    if len(metadata) > 160:
+        metadata = metadata[:156].rsplit(" ", 1)[0] + "…"
+    summary = escape(metadata, quote=True)
+    return f"""<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)} | BNB Accelerator</title>
+<meta name="description" content="{summary}">
+<link rel="canonical" href="{HOST}{path}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{escape(title, quote=True)}">
+<meta property="og:description" content="{summary}">
+<meta property="og:url" content="{HOST}{path}">
+<link rel="stylesheet" href="/assets/style.min.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+.buyer-library{{max-width:76rem;margin:auto;padding:2rem 0 4rem}}
+.buyer-library section{{padding-block:1rem}}
+.buyer-library h1{{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;margin-block:1.1rem}}
+.buyer-library p{{max-width:76ch}}
+.buyer-library li{{margin-block:.5rem}}
+.buyer-library a{{text-decoration:underline;text-underline-offset:.18em}}
+</style>
+<script type="application/ld+json">{schema}</script>
+</head><body>{header}
+<main class="buyer-library" id="main">
+<section class="container"><nav aria-label="Breadcrumb">{crumbs}</nav>
+<h1>{escape(title)}</h1><p>{escape(description)}</p></section>
+{content}</main>{footer}<script src="/assets/main.js" defer></script></body></html>
+"""
+
+
+def write_page(public, pages, path, title, desc, nav, content, chrome):
+    file = route_file(public, path)
+    if path in pages:
+        raise ValueError(f"Duplicate buyer route: {path}")
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(layout(path, title, desc, nav, content, *chrome), encoding="utf-8")
+    pages.add(path)
+
+
+def add_discovery(public, path, text, entries):
+    file = route_file(public, path)
+    html = file.read_text(encoding="utf-8")
+    replacement = section(text, links(entries))
+    pattern = r'\s*<!-- buyer-question-links -->.*?<!-- /buyer-question-links -->'
+    html = re.sub(pattern, "", html, flags=re.S)
+    if "</main>" in html:
+        html = html.replace("</main>", f"<!-- buyer-question-links -->{replacement}<!-- /buyer-question-links --></main>", 1)
+    elif "</body>" in html:
+        html = html.replace("</body>", f"<!-- buyer-question-links -->{replacement}<!-- /buyer-question-links --></body>", 1)
+    else:
+        raise ValueError(f"Missing content insertion point: {path}")
+    file.write_text(html, encoding="utf-8")
+
+
+def sitemap(public, pages):
+    ET.register_namespace("", NS)
+    document = ET.Element(f"{{{NS}}}urlset")
+    for path in sorted(pages):
+        entry = ET.SubElement(document, f"{{{NS}}}url")
+        ET.SubElement(entry, f"{{{NS}}}loc").text = HOST + path
+    ET.indent(document)
+    ET.ElementTree(document).write(public / SITEMAP, encoding="utf-8", xml_declaration=True)
+    index_file = public / "sitemap.xml"
+    tree = ET.parse(index_file)
+    index = tree.getroot()
+    location = HOST + "/" + SITEMAP
+    if not any(entry.text == location for entry in index.iter(f"{{{NS}}}loc")):
+        entry = ET.SubElement(index, f"{{{NS}}}sitemap")
+        ET.SubElement(entry, f"{{{NS}}}loc").text = location
+        ET.indent(index)
+        tree.write(index_file, encoding="utf-8", xml_declaration=True)
+
+
+def build(public):
+    inventory_path = ROOT / "content/buyer-question-inventory.json"
+    inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    parent = "/short-term-rental-questions/"
+    template = route_file(public, parent).read_text(encoding="utf-8")
+    chrome = tuple(re.search(fr"<{tag}\b.*?</{tag}>", template, re.S).group() for tag in ("header", "footer"))
+    groups, markets, existing = defaultdict(list), defaultdict(list), defaultdict(list)
+    pages = set()
+    home = (BASE, "Buyer question library")
+    path_for_topic = lambda topic: BASE + "topics/" + slug(topic) + "/"
+    path_for_market = lambda market: BASE + "markets/" + slug(market) + "/"
+    indexed = {
+        urlsplit(node.text).path
+        for file in public.glob("sitemap-*.xml") if file.name != SITEMAP
+        for node in ET.parse(file).iter(f"{{{NS}}}loc")
+        if node.text
+    }
+    for row in inventory:
+        anchor = row.get("existing")
+        if anchor in indexed and route_file(public, anchor).is_file():
+            row["path"] = anchor
+            existing[anchor].append(row)
+        else:
+            row["path"] = BASE + slug(row["question"]) + "/"
+        label = re.sub(r"\bairbnb\b", "Airbnb", row["question"], flags=re.I)
+        label = re.sub(r"\b(hoa|dscr|llc|roi|adu|heloc|fha|va)\b", lambda m: m.group().upper(), label, flags=re.I)
+        row["label"] = label[:1].upper() + label[1:]
+        row["terms"] = terms(row["question"])
+        groups[row["topic"]].append(row)
+        if row["market"]:
+            markets[row["market"]].append(row)
+
+    def row_links(rows):
+        return [(row["path"], row["label"]) for row in rows]
+
+    topic_links = [(path_for_topic(topic), topic) for topic in sorted(groups)]
+    market_links = [(path_for_market(market), market) for market in sorted(markets)]
+    write_page(public, pages, BASE, "Questions to ask before buying a short-term rental",
+               "Find practical answers about choosing a market, financing a purchase, estimating income, checking permits and closing on a short-term rental.",
+               [], section("Browse by topic", links(topic_links)) + section("Browse by market", links(market_links)), chrome)
+    for topic, rows in sorted(groups.items()):
+        national = [row for row in rows if not row["market"]]
+        market_names = sorted({row["market"] for row in rows if row["market"]})
+        content = ""
+        if national:
+            content += section("Buyer questions", links(row_links(national)))
+        for market in market_names:
+            content += section(market, links(row_links(
+                [row for row in markets[market] if row["topic"] == topic]
+            )))
+        write_page(public, pages, path_for_topic(topic), f"{topic} questions for short-term rental buyers",
+                   f"Browse buyer questions about {topic.lower()} for short-term rental purchases.",
+                   [home], content, chrome)
+    for market, rows in sorted(markets.items()):
+        market_path = path_for_market(market)
+        write_page(public, pages, market_path, f"Buying a short-term rental in {market}",
+                   f"Questions to ask before buying in {market}, from checking the address and comparing rentals to estimating costs and financing the purchase.",
+                   [home], section("Buyer questions", links(row_links(rows))), chrome)
+        city = market.rsplit(", ", 1)[0]
+        local_route = f"/markets/{MARKET_SLUGS.get(city, slug(city))}/"
+        if route_file(public, local_route).is_file():
+            add_discovery(public, local_route, "Short-term rental buyer questions", [(market_path, f"Buying questions for {market}")])
+
+    for row in inventory:
+        question, topic, market, path = (row[key] for key in ("question", "topic", "market", "path"))
+        location = (path_for_market(market), market) if market else (path_for_topic(topic), topic)
+        if path in existing:
+            continue
+        if market:
+            answer, checks, sources = market_answer(question, market, topic, ROOT)
+            candidates = markets[market]
+        else:
+            entry = (closing_answer(question, topic, ROOT) or finance_answer(question, topic, ROOT)
+                     or general_answer(question, topic, ROOT))
+            if entry is None:
+                raise ValueError(f"Missing buyer answer: {question}")
+            answer, checks, sources = entry
+            candidates = [candidate for candidate in groups[topic] if not candidate["market"]]
+        assert answer.strip() and checks, f"Missing substantive answer for {question}"
+        options = sorted(
+            (candidate for candidate in candidates if candidate["path"] != path),
+            key=lambda candidate: (
+                -len(candidate["terms"] & row["terms"]),
+                candidate["topic"] != topic,
+                -(candidate["volume"] or 0),
+                candidate["question"],
+            ),
+        )
+        related_questions = {}
+        for candidate in options:
+            related_questions.setdefault(candidate["path"], candidate)
+        options = list(related_questions.values())[:4]
+        general_path = TOPIC_LINKS.get(topic, "/buy-a-short-term-rental/")
+        sources = [*sources, (general_path, f"BNB Accelerator resources on {topic.lower()}")]
+        resource_links = {}
+        for url, label in sources:
+            address = urlsplit(url)
+            if not address.netloc or address.netloc == urlsplit(HOST).netloc:
+                if not route_file(public, address.path).is_file():
+                    continue
+                url = address.path + ("#" + address.fragment if address.fragment else "")
+            resource_links.setdefault(url, label)
+        checklist = "<ol>" + "".join(f"<li>{escape(check)}</li>" for check in checks) + "</ol>"
+        related = row_links(options) + [location]
+        if market:
+            related.append((path_for_topic(topic), f"Browse all {topic.lower()} questions"))
+        content = section("What to check before you buy", checklist)
+        content += section("Sources and tools", links(resource_links.items()))
+        content += section("Related buyer questions", links(related))
+        write_page(public, pages, path, row["label"], answer, [home, location], content, chrome)
+    for anchor, rows in existing.items():
+        if anchor not in (parent, "/buy-a-short-term-rental/", "/markets/"):
+            related = [
+                candidate
+                for topic in dict.fromkeys(row["topic"] for row in rows)
+                for candidate in groups[topic]
+                if not candidate["market"] and candidate["path"] != anchor
+            ]
+            add_discovery(public, anchor, "Related buyer questions", [home, *row_links(related[:4])])
+    for anchor in (parent, "/buy-a-short-term-rental/", "/markets/"):
+        add_discovery(public, anchor, "Short-term rental buyer questions", [home])
+    sitemap(public, pages)
+    outbound = {}
+    for path in pages:
+        html = route_file(public, path).read_text(encoding="utf-8")
+        outbound[path] = {urlsplit(link).path for link in re.findall(r'href="([^"]+)"', html)
+                          if link.startswith(BASE)}
+        if outbound[path] - pages:
+            raise ValueError(f"{path} links to missing buyer pages: {outbound[path] - pages}")
+    visited, pending = set(), [BASE]
+    while pending:
+        path = pending.pop()
+        if path not in visited:
+            visited.add(path)
+            pending.extend(outbound[path] - visited)
+    if pages - visited:
+        raise ValueError(f"Buyer question pages missing from library navigation: {pages - visited}")
+    covered = sum(len(rows) for rows in existing.values())
+    print(f"Buyer question library: {len(inventory) - covered} new question pages, {covered} queries "
+          f"covered by {len(existing)} existing pages, {len(pages)} new sitemap entries.")
+
+
+if __name__ == "__main__":
+    build(Path(sys.argv[1] if len(sys.argv) > 1 else "public"))
