@@ -286,5 +286,8 @@
   "/compare/tokeet-pricing/": "compare-tokeet-pricing-depth.fragment",
   "/compare/hostaway-pricing/": "compare-hostaway-pricing-depth.fragment",
   "/compare/airbtics-pricing/": "compare-airbtics-pricing-depth.fragment",
-  "/compare/lodgix-pricing/": "compare-lodgix-pricing-depth.fragment"
+  "/compare/lodgix-pricing/": "compare-lodgix-pricing-depth.fragment",
+  "/compare/guesty-pricing/": "compare-guesty-pricing-depth.fragment",
+  "/compare/stayrnr-pricing/": "compare-stayrnr-pricing-depth.fragment",
+  "/compare/evolve-pricing/": "compare-evolve-pricing-depth.fragment"
 }
