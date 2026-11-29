@@ -271,5 +271,8 @@
   "/compare/smoobu-pricing/": "compare-smoobu-pricing-depth.fragment",
   "/compare/lodgify-pricing/": "compare-lodgify-pricing-depth.fragment",
   "/compare/streamline-pricing/": "compare-streamline-pricing-depth.fragment",
-  "/compare/autohost-pricing/": "compare-autohost-pricing-depth.fragment"
+  "/compare/autohost-pricing/": "compare-autohost-pricing-depth.fragment",
+  "/compare/hostfully-pricing/": "compare-hostfully-pricing-depth.fragment",
+  "/compare/igms-pricing/": "compare-igms-pricing-depth.fragment",
+  "/compare/remotelock-pricing/": "compare-remotelock-pricing-depth.fragment"
 }
