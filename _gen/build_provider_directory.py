@@ -41,7 +41,7 @@ notes={
 'Wheelhouse':'The reviewed pricing page lists Pro Flat at $19.99 per listing per month and describes other plan and volume options. Confirm the selected plan and any taxes or additional products.',
 'Minut':'The reviewed pricing page lists Starter at $5 per month billed as $60 per year, and Standard at $10 per month per home billed as $120 per year. The sensor is a separate one-time cost. Verify the features and quantity in your order.',
 'Turno':'The reviewed pricing page shows a $10 per-property monthly option and a $96 per-property annual option within its plan comparison. Marketplace-cleaner arrangements and non-Turno teammates have different conditions, and cleaning labor is separate. Confirm which conditions apply.',
-'HostGPO':'The reviewed pricing page displays a HostGPO membership at $149 per year. Product purchases, delivery and installation remain separate budget items. Confirm the selected membership and current terms.',
+'HostGPO':'Confirm the current annual fee for your selected membership at checkout or in a written quote. Product purchases, delivery and installation remain separate budget items.',
 'Houst':'The reviewed homepage advertises full-service management from 12%. The current address-specific proposal must identify the fee base, local coverage and all separately charged work.'}
 for v in rows:
  name=v['name'];slug=v['slug'];existing=by_slug.get(alias.get(name,'')) or old.get(name.lower())
