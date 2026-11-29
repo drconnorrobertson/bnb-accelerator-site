@@ -82,6 +82,20 @@ def apply(target):
   if paragraph not in before:
    section = f'<section class="section-sm"><div class="wrap wrap-narrow">{paragraph}</div></section>'
    page.write_text(before + section + end + after)
+ pricing_example = '/blog/airbnb-dynamic-pricing-tools/#pricing-tool-fees'
+ for provider in ('pricelabs', 'beyond', 'wheelhouse'):
+  page = target / 'compare' / f'{provider}-pricing' / 'index.html'
+  html = page.read_text()
+  if f'href="{pricing_example}"' in html:
+   continue
+  before, end, after = html.partition('</main>')
+  assert end, page
+  section = (
+   '<section class="section-sm"><div class="wrap wrap-narrow"><p>Use the '
+   f'<a href="{pricing_example}">flat versus percentage fee example</a> '
+   'to compare costs in a slow month and a busy month using the terms quoted for your listings.</p></div></section>'
+  )
+  page.write_text(before + section + end + after)
  p=target/'sitemap.xml';s=p.read_text()
  if 'sitemap-providers.xml' not in s:
   close=re.search(r'</(?:\w+:)?sitemapindex>',s).group();prefix='ns0:' if 'ns0:sitemapindex' in s else '';s=s.replace(close,'<'+prefix+'sitemap><'+prefix+'loc>https://www.bnbaccelerator.com/sitemap-providers.xml</'+prefix+'loc></'+prefix+'sitemap>'+close);p.write_text(s)
