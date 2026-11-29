@@ -287,7 +287,7 @@ PAGES = {
         title='Airbnb Occupancy Rates: Calculate and Underwrite | BNB Accelerator',
         h1='How do you calculate Airbnb occupancy rates before buying?',
         description='Reconcile paid, available and calendar nights before buying an Airbnb. See owner-block and seasonal examples, then compare occupancy with a cash threshold.',
-        eyebrow='Availability and seasonal evidence', published='2026-08-10',
+        eyebrow='Availability and seasonal evidence', published='2026-08-10', modified='2026-11-29',
         lead='Airbnb occupancy is meaningful only with a stated period and availability policy. Calculate paid guest nights divided by available nights, and also show paid nights divided by calendar nights. A blocked date may be owner use, maintenance or a reservation; an unavailable listing calendar does not prove earned revenue.',
         sections=[
             ('Worked hypothetical: 80% occupied, 53.3% calendar utilization', [
@@ -418,6 +418,9 @@ def curated_payload(path):
     authored = Path(__file__).resolve().parent
     if path == ARIZONA:
         evidence = (authored / 'arizona-purchase-evidence.html').read_text()
+        body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
+    if path == OCCUPANCY:
+        evidence = (authored / 'occupancy-purchase-evidence.html').read_text()
         body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
     if path == REVPAR:
         worksheet = (authored / 'revpar-worksheet.html').read_text()
