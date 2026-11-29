@@ -14,7 +14,8 @@ export const specs={
  linen:{beds:[0,true],guests:[0,true],laundry:[0,true],spare:[0,true],sheets:[0,true],towels:[0,true]},
  reorder:{use:[0],nights:[0],lead:[0],safety:[0],onHand:[0],onOrder:[0],targetWeeks:[0],pack:[1,true]},
  quote:{calloutA:[0],rateA:[0],hoursA:[0],materialsA:[0],markupA:[0],taxA:[0],calloutB:[0],rateB:[0],hoursB:[0],materialsB:[0],markupB:[0],taxB:[0]},
- fx:{source:[null],rate:[0,false,true],fee:[0],received:[null]}
+ fx:{source:[null],rate:[0,false,true],fee:[0],received:[null]},
+ nightlyfloor:{fixed:[0],booked:[1,true],variable:[0],turnover:[0],stay:[1,true],discount:[0],hostFee:[0],proposed:[0]}
 };
 export function calculate(kind,input){
  const spec=specs[kind];if(!spec)throw new Error('Unknown calculator.');
@@ -41,6 +42,17 @@ export function calculate(kind,input){
  if(kind==='reorder'){const weekly=v.use*v.nights,point=weekly*v.lead+v.safety,target=weekly*v.targetWeeks+v.safety,position=v.onHand+v.onOrder;result={weekly,reorderPoint:point,inventoryPosition:position,reorderGap:Math.max(0,point-position),packs:Math.ceil(Math.max(0,target-position)/v.pack),coverageWeeks:weekly===0?null:v.onHand/weekly};}
  if(kind==='quote'){const totalA=v.calloutA+v.rateA*v.hoursA+v.materialsA*(1+v.markupA/100)+v.taxA,totalB=v.calloutB+v.rateB*v.hoursB+v.materialsB*(1+v.markupB/100)+v.taxB;result={totalA,totalB,difference:totalA-totalB};}
  if(kind==='fx'){const converted=v.source*v.rate,expected=converted-v.fee;result={converted,expected,difference:v.received-expected};}
+ if(kind==='nightlyfloor'){
+  if(v.booked>31)throw new Error('Expected booked nights must be between 1 and 31.');
+  if(v.discount>=100||v.hostFee>=100)throw new Error('Discount and host fee must each be less than 100%.');
+  const cost=v.fixed/v.booked+v.variable+v.turnover/v.stay;
+  const retention=(1-v.discount/100)*(1-v.hostFee/100);
+  const rawCents=cost/retention*100;
+  if(rawCents>Number.MAX_SAFE_INTEGER)throw new Error('These inputs exceed the calculator range.');
+  const minimum=Math.ceil(rawCents-Number.EPSILON*rawCents)/100;
+  const retained=v.proposed*retention;
+  result={cost,minimum,retained,margin:retained-cost};
+ }
  if(Object.values(result).some(x=>x!==null&&!Number.isFinite(x)))throw new Error('These inputs exceed the calculator range.');
  return result;
 }

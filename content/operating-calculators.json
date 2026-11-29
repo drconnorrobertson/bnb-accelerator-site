@@ -1357,5 +1357,104 @@
       "/field-guides/vrbo-edited-quote-payment-schedule/"
     ],
     "published": "2026-11-21"
+  },
+  {
+    "slug": "airbnb-minimum-nightly-rate-calculator",
+    "kind": "nightlyfloor",
+    "title": "Airbnb Minimum Nightly Rate Calculator",
+    "description": "Estimate the Airbnb nightly rate needed to cover costs after a discount and a host fee. Check the payout at a proposed rate.",
+    "intro": "Use this calculator for a first pass at a minimum nightly rate. Spread monthly fixed costs across the nights you expect to book, allocate turnover across the expected stay, and test how a discount and host fee affect the retained nightly revenue.",
+    "fields": [
+      {
+        "key": "fixed",
+        "label": "Monthly fixed costs",
+        "value": 1800
+      },
+      {
+        "key": "booked",
+        "label": "Expected booked nights per month (whole nights)",
+        "value": 20
+      },
+      {
+        "key": "variable",
+        "label": "Variable cost per booked night",
+        "value": 12
+      },
+      {
+        "key": "turnover",
+        "label": "Turnover cost per stay",
+        "value": 60
+      },
+      {
+        "key": "stay",
+        "label": "Average stay length (whole nights)",
+        "value": 3
+      },
+      {
+        "key": "discount",
+        "label": "Guest discount (%)",
+        "value": 10
+      },
+      {
+        "key": "hostFee",
+        "label": "Host fee on discounted nightly rent (%)",
+        "value": 15
+      },
+      {
+        "key": "proposed",
+        "label": "Proposed undiscounted nightly rate",
+        "value": 160
+      }
+    ],
+    "outputs": {
+      "cost": [
+        "Modeled cost per booked night",
+        "money",
+        "currency units"
+      ],
+      "minimum": [
+        "Minimum listed rate rounded up to cents",
+        "money",
+        "currency units"
+      ],
+      "retained": [
+        "Retained nightly revenue at proposed rate",
+        "money",
+        "currency units"
+      ],
+      "margin": [
+        "Retained nightly revenue less modeled cost",
+        "money",
+        "currency units"
+      ]
+    },
+    "sections": [
+      {
+        "title": "Calculate the cost per booked night",
+        "text": "Divide recurring costs by expected booked nights. Include the share of recurring costs you need the property to cover, then add costs incurred each occupied night and turnover cost divided by average stay length. Keep an expense in one category. If you collect a separate cleaning fee, handle that fee and its costs outside this single-rate model or use the cleaning cost remaining after the fee proceeds."
+      },
+      {
+        "title": "Back out the discount and host fee",
+        "text": "Divide the cost per booked night by the fraction of listed rent that you retain after both deductions. A 10% guest discount and a 15% fee on discounted rent leave 0.90 × 0.85, or 76.5%, of the listed rent. The formula applies those deductions in sequence."
+      },
+      {
+        "title": "Worked example",
+        "text": "With 1,800 in monthly fixed costs and 20 expected booked nights, fixed cost is 90 per night. Add 12 per night and 60 of turnover spread across a three-night stay for a total of 122. At 76.5% retention, the minimum listed rate is 159.48 when rounded up to cents. A rate of 160 leaves 122.40 before any items excluded from the model."
+      },
+      {
+        "title": "Check a lower-occupancy scenario before setting a floor",
+        "text": "Keep the same property and costs and change expected bookings to 15 nights. Fixed cost rises to 120 per booked night, total modeled cost rises to 152 and the listed rate needed to cover it rises to 198.70. Run a second scenario with a shorter stay if that is common in your low season."
+      },
+      {
+        "title": "Verify what your guests see and what you retain",
+        "text": "Airbnb says discounts can take the final nightly rate below a Smart Pricing minimum. Check the actual date range and applicable discounts in the listing, then compare the modeled result with the payout breakdown. Use your own host fee and fee basis. If a fee applies to other charges, reconcile those separately."
+      }
+    ],
+    "note": "This estimate models one discount, one percentage fee on discounted nightly rent and two-decimal currency rounding. It excludes taxes, other fees and promotion stacking.",
+    "related": [
+      "/blog/airbnb-price-floor-after-discounts/",
+      "/blog/airbnb-dynamic-pricing-tools/"
+    ],
+    "published": "2026-11-29"
   }
 ]
