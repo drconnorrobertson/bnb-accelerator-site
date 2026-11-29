@@ -7,10 +7,14 @@ from buyer_intent import PAGES, REVIEWED
 from refresh_buyer_evidence import save
 
 ROOT = Path(__file__).resolve().parents[1]
-PRICING_GUIDE_REVISIONS = {
+RECENT_GUIDE_REVISIONS = {
     '/blog/airbnb-dynamic-pricing-tools/': '2026-11-29',
     '/blog/airbnb-pricing-tool-test/': '2026-11-29',
     '/blog/airbnb-pricing-tool-rollback-plan/': '2026-11-29',
+    '/design/': '2026-11-29',
+    '/buy-a-short-term-rental/': '2026-11-29',
+    '/buy-a-short-term-rental/vendor-quote-comparison/': '2026-11-29',
+    '/blog/furnishing-budget-by-bedroom-count/': '2026-11-29',
 }
 
 
@@ -23,7 +27,7 @@ def main():
             block = match.group()
             location = re.search(r'<loc>(.*?)</loc>', block).group(1)
             route = location.removeprefix(tpl.SITE)
-            revision = PRICING_GUIDE_REVISIONS.get(route)
+            revision = RECENT_GUIDE_REVISIONS.get(route)
             if revision:
                 published = re.search(r'<lastmod>(.*?)</lastmod>', block)
                 if published:
