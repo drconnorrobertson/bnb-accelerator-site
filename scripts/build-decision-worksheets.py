@@ -158,6 +158,11 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         link(route(decision, next_scenario), title(decision, next_scenario)),
         link(reference, decision.title + " guide"),
     ]
+    if decision.slug == "acquisition-support" and scenario.slug == "lake-house":
+        other.append(link(
+            "/guides/str-investment/lake-house/offer-contingencies/",
+            "Lake-house offer contingencies for dock records, access, and repairs",
+        ))
     priorities = scenario.priorities.rsplit(" and ", 1)[0].split(", ", 1) + [scenario.priorities.rsplit(" and ", 1)[-1]]
     checks = "".join(f"<li>{html.escape(item.capitalize())}</li>" for item in priorities)
     response, review = notes
