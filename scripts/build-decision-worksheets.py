@@ -236,6 +236,7 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
       </tbody>
     </table>
     <p>{worksheet_download(decision, scenario, priorities)}</p>
+    {financing_quote_links(decision)}
     <p class="action">{link(CTA, CTA_LABEL)}</p>
     <h2>Related guides and worksheets</h2>
     <ul>{"".join(f"<li>{item}</li>" for item in other)}</ul>
@@ -273,6 +274,15 @@ def add_hub(output, decisions, scenarios):
             raise ValueError(f"No main element in {target}")
         updated = existing[:close_main] + block + existing[close_main:]
     target.write_text(updated)
+
+
+def financing_quote_links(decision):
+    if decision.slug != 'financing':
+        return ''
+    comparison = '/compare/best-str-financing-options/'
+    brief = link(comparison + '#loan-quote-brief', 'STR lender quote request checklist')
+    worksheet = link(comparison + '#choose', 'side-by-side loan quote worksheet')
+    return f'<p>Use the {brief} to request terms on the same property assumptions. Record the written responses in the {worksheet}.</p>'
 
 
 def add_reference_links(output, decision, scenarios, reference):
