@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.bnbaccelerator.com'
-DATE = '2026-11-21'
+DATE = '2026-11-29'
 
 
 def esc(value):
@@ -23,7 +23,8 @@ def main():
             ('str-revenue-calculator', 'STR revenue and cash flow', 'Model nightly rate, occupancy, operating costs and financing together.'),
             ('str-downside-calculator', 'Downside and break-even', 'Test lower occupancy and nightly rates before committing to a property.'),
         ]),
-        ('payments', 'Reconcile bookings and payouts', 'Match the booking, platform statement and bank deposit for the same period.', [
+        ('payments', 'Price stays and reconcile payouts', 'Check rate assumptions, then match the booking, platform statement and bank deposit for the same period.', [
+            ('airbnb-minimum-nightly-rate-calculator', 'Airbnb minimum nightly rate', 'Test a nightly rate against occupancy, turnover, discounts and host fees.'),
             ('payout-reconciliation-bridge', 'Payout reconciliation', 'Bridge gross charges, deductions and adjustments to the bank deposit.'),
             ('reservation-change-cash-difference', 'Reservation changes', 'Compare the original and revised reservation cash amounts.'),
             ('booking-channel-net-proceeds', 'Booking-channel net proceeds', 'Compare channel charges and expected proceeds on a consistent basis.'),
