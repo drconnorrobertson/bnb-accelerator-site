@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-inspect-a-cabin-i-plan-to-rent-on-airbnb/": "2026-11-29",
+    BASE + "should-i-get-a-separate-inspection-for-a-vacation-rentals-pool-or-hot-tub/": "2026-11-29",
+    BASE + "what-should-i-inspect-before-buying-a-downtown-condo-for-short-term-rentals/": "2026-11-29",
     BASE + "how-to-get-a-short-term-rental-permit/": "2026-11-29",
     BASE + "what-should-i-do-if-a-vacation-rental-permit-is-waitlisted/": "2026-11-29",
     BASE + "do-i-need-a-local-manager-to-qualify-for-a-vacation-rental-permit/": "2026-11-29",

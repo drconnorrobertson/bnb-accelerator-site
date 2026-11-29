@@ -312,5 +312,8 @@
   "/short-term-rental-questions/buying/how-do-i-protect-my-deposit-if-a-vacation-rental-permit-cannot-transfer/": "buyer-permit-deposit-protection-depth.fragment",
   "/short-term-rental-questions/buying/how-to-get-a-short-term-rental-permit/": "buyer-get-str-permit-depth.fragment",
   "/short-term-rental-questions/buying/what-should-i-do-if-a-vacation-rental-permit-is-waitlisted/": "buyer-permit-waitlist-depth.fragment",
-  "/short-term-rental-questions/buying/do-i-need-a-local-manager-to-qualify-for-a-vacation-rental-permit/": "buyer-local-manager-permit-depth.fragment"
+  "/short-term-rental-questions/buying/do-i-need-a-local-manager-to-qualify-for-a-vacation-rental-permit/": "buyer-local-manager-permit-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-inspect-a-cabin-i-plan-to-rent-on-airbnb/": "buyer-cabin-inspection-depth.fragment",
+  "/short-term-rental-questions/buying/should-i-get-a-separate-inspection-for-a-vacation-rentals-pool-or-hot-tub/": "buyer-pool-hot-tub-inspection-depth.fragment",
+  "/short-term-rental-questions/buying/what-should-i-inspect-before-buying-a-downtown-condo-for-short-term-rentals/": "buyer-downtown-condo-inspection-depth.fragment"
 }
