@@ -265,5 +265,8 @@
   "/compare/proper-insurance-pricing/": "compare-proper-insurance-pricing-depth.fragment",
   "/compare/duve-pricing/": "compare-duve-pricing-depth.fragment",
   "/compare/escapia-pricing/": "compare-escapia-pricing-depth.fragment",
-  "/compare/mashvisor-pricing/": "compare-mashvisor-pricing-depth.fragment"
+  "/compare/mashvisor-pricing/": "compare-mashvisor-pricing-depth.fragment",
+  "/compare/operto-pricing/": "compare-operto-pricing-depth.fragment",
+  "/compare/resortcleaning-pricing/": "compare-resortcleaning-pricing-depth.fragment",
+  "/compare/smoobu-pricing/": "compare-smoobu-pricing-depth.fragment"
 }
