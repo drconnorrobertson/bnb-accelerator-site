@@ -259,5 +259,8 @@
   "/compare/itrip-pricing/": "compare-itrip-pricing-depth.fragment",
   "/compare/pointcentral-pricing/": "compare-pointcentral-pricing-depth.fragment",
   "/compare/ruebarue-pricing/": "compare-ruebarue-pricing-depth.fragment",
-  "/compare/minut-pricing/": "compare-minut-pricing-depth.fragment"
+  "/compare/minut-pricing/": "compare-minut-pricing-depth.fragment",
+  "/compare/turno-pricing/": "compare-turno-pricing-depth.fragment",
+  "/compare/guestready-pricing/": "compare-guestready-pricing-depth.fragment",
+  "/compare/proper-insurance-pricing/": "compare-proper-insurance-pricing-depth.fragment"
 }
