@@ -330,5 +330,8 @@
   "/short-term-rental-questions/buying/what-insurance-do-i-need-before-buying-a-lake-house-as-a-vacation-rental/": "buyer-lake-house-insurance-depth.fragment",
   "/short-term-rental-questions/buying/what-insurance-do-i-need-before-buying-a-beachfront-condo-as-a-vacation-rental/": "buyer-beachfront-condo-insurance-depth.fragment",
   "/short-term-rental-questions/buying/what-insurance-do-i-need-before-buying-a-downtown-condo-as-a-vacation-rental/": "buyer-downtown-condo-insurance-depth.fragment",
-  "/short-term-rental-questions/buying/what-insurance-do-i-need-before-buying-a-desert-casita-as-a-vacation-rental/": "buyer-desert-casita-insurance-depth.fragment"
+  "/short-term-rental-questions/buying/what-insurance-do-i-need-before-buying-a-desert-casita-as-a-vacation-rental/": "buyer-desert-casita-insurance-depth.fragment",
+  "/short-term-rental-questions/buying/what-insurance-do-i-need-before-buying-a-tiny-home-as-a-vacation-rental/": "buyer-tiny-home-insurance-depth.fragment",
+  "/short-term-rental-questions/buying/what-rental-restrictions-should-i-check-before-buying-a-tiny-home-for-airbnb/": "buyer-tiny-home-rental-restrictions-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-tiny-home/": "buyer-tiny-home-revenue-depth.fragment"
 }
