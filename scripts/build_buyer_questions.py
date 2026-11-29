@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-a-farmhouse-a-good-airbnb-investment/": "2026-11-29",
+    BASE + "what-rental-restrictions-should-i-check-before-buying-a-duplex-for-airbnb/": "2026-11-29",
+    BASE + "how-do-i-estimate-airbnb-revenue-for-a-duplex/": "2026-11-29",
     BASE + "can-i-use-a-dscr-loan-to-buy-a-farmhouse-as-a-short-term-rental/": "2026-11-29",
     BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-farmhouse-as-a-vacation-rental/": "2026-11-29",
     BASE + "how-do-i-estimate-airbnb-revenue-for-a-farmhouse/": "2026-11-29",

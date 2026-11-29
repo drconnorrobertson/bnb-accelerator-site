@@ -365,5 +365,8 @@
   "/proformas/": "proforma-deal-screening.fragment",
   "/short-term-rental-questions/buying/can-i-use-a-dscr-loan-to-buy-a-farmhouse-as-a-short-term-rental/": "buyer-farmhouse-dscr-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-find-reliable-revenue-comps-before-buying-a-farmhouse-as-a-vacation-rental/": "buyer-farmhouse-revenue-comps-depth.fragment",
-  "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-farmhouse/": "buyer-farmhouse-revenue-depth.fragment"
+  "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-farmhouse/": "buyer-farmhouse-revenue-depth.fragment",
+  "/short-term-rental-questions/buying/is-a-farmhouse-a-good-airbnb-investment/": "buyer-farmhouse-investment-depth.fragment",
+  "/short-term-rental-questions/buying/what-rental-restrictions-should-i-check-before-buying-a-duplex-for-airbnb/": "buyer-duplex-rental-restrictions-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-duplex/": "buyer-duplex-revenue-depth.fragment"
 }
