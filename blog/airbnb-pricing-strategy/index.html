@@ -29,8 +29,7 @@
 <link rel="stylesheet" href="/assets/style.min.css?v=27a25aec">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -87,7 +86,7 @@
           "name": "What metric should short-term rental pricing target?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Revenue per available night, calculated as gross revenue divided by available nights. It combines rate and occupancy and cannot be inflated by discounting, unlike occupancy alone, which any property can raise by pricing low enough."
+            "text": "Compare revenue per available night with contribution after booking costs. Use both measures and document how owner blocks and closures affect the denominator."
           }
         },
         {
@@ -95,7 +94,7 @@
           "name": "How should I price a brand new Airbnb listing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Below market for the first six to eight bookings, deliberately. A new listing has no reviews or ranking, and pricing at target produces slow bookings, a discount anyway, and often two or three mediocre early reviews. Launch pricing buys reviews and ranking with rate."
+            "text": "Compare bookable stays with the same dates, minimum stays, capacity and guest charges. Test the rate against your costs, then check the actual listing quote before publishing."
           }
         },
         {
@@ -103,7 +102,7 @@
           "name": "Is last minute discounting a good idea?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually, since an empty night earns nothing. Two constraints apply: aggressive discounting trains repeat guests to wait, which matters in markets with returning visitors, and dropping below a threshold changes who books. Use a gentle curve inside the final two weeks with a floor."
+            "text": "Use a discount when the expected booking adds contribution after booking fees, turnover and other marginal expenses, and the change fits the calendar. Preview the combined guest price before activating it."
           }
         },
         {
@@ -111,14 +110,13 @@
           "name": "Can pricing settings affect short-term rental taxes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Minimum stay settings and length of stay discounts both shift your average period of customer use, which must be seven days or less for the short-term rental tax position. Review those settings against the running average rather than setting them once."
+            "text": "Minimum stays and discounts can change the stays you actually accept. Track reservation dates and consult your tax adviser about how those facts affect your individual reporting."
           }
         }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -254,86 +252,67 @@
   <section>
     <div class="wrap">
       <article class="article">
+<p>An Airbnb pricing strategy starts with the reservations you can afford to accept and the dates you can legally and operationally sell. Set an opening rate against comparable stays guests can actually book, translate that rate into cash after each reservation’s costs, and review the result against a seasonal purchase model. A nightly rate that looks attractive in search can produce a loss when combined with a short stay, a promotion, platform fees and a paid turnover. Test these combinations before making an offer that depends on a specific rental income.</p>
 
-        <p class="lead">Pricing is the highest leverage operational decision in a short-term rental, and most owners make it once and then delegate it to a tool's defaults. The tool handles the baseline well. The decisions it cannot make are where the money is.</p>
+<h2 id="layers">Set a base price with a comparable stay</h2>
 
-        <h2 id="metric">Price against RevPAR, not occupancy</h2>
+<p>Compare the full price for the same set of dates, length of stay, guest count and cancellation terms. Start with a small group of homes that serve a similar trip from the same part of the market. Record the sleeping capacity, proximity to the common trip destination, parking, privacy and amenities that are available on those dates. A four-bedroom home with one shared bath may compete differently from another with several private baths, especially for mixed groups. A downtown apartment with paid off-site parking may have a different total trip cost from a house with several parking spaces.</p>
 
-        <p>Any property can hit ninety percent occupancy if priced low enough. The measure that matters is revenue per available night, gross revenue divided by available nights, which combines rate and occupancy and cannot be gamed by discounting.</p>
+<p>Choose ordinary weekdays, regular weekends, peak dates with specific demand evidence and a quieter period. Compare the same check-in and checkout dates across homes. Save when you ran the search and any booking condition that limited the result. An observed price is the price offered when you looked. It does not tell you that guests paid that amount or that they will pay it for your home. Cross-check the rate range against seller records if you have permission and a repeatable comparison of similar properties. If a comparable house has several listings with different configurations, document which configuration you used so the same accommodation cannot dominate the evidence.</p>
 
-        <p>Two properties in the same submarket: one at 82 percent occupancy and $310 a night, one at 61 percent and $520. The first produces roughly $254 per available night, the second roughly $317, with fewer turnovers and less wear. Occupancy told you the opposite. See <a href="/blog/airbnb-occupancy-rates-explained/">occupancy rates explained</a>.</p>
+<p>Write down why the base rate belongs within the observed range. For a new listing, the buyer may have evidence of similar parking and rooms but an unfinished outdoor amenity. Build a case for operating without that amenity, then add it only when the installation and approval are funded. Use a separate scenario for school holidays or events when the timing and trip drivers match the address. A major event many miles away cannot lift every date in the same way. Review transport and the realistic travel time before letting the event set the purchase price.</p>
 
-        <h2 id="layers">The four layers of a rate strategy</h2>
-        <p>Before comparing tools, use the <a href="/blog/airbnb-dynamic-pricing-tools/#what-airbnb-dynamic-pricing-does">weekday and weekend rate example</a> to see how a minimum rate or discount can change the price a guest actually sees.</p>
+<h2 id="metric">Calculate what the owner keeps from a reservation</h2>
 
-        <ol>
-          <li><strong>Base rate,</strong> set from comparable performance rather than from what you hope to earn.</li>
-          <li><strong>Seasonal profile,</strong> which should reflect your market's actual curve. Peak, shoulder, and trough rates that differ by a factor of two or three are normal in seasonal markets.</li>
-          <li><strong>Day of week adjustments,</strong> since weekend premiums vary enormously by market type. Leisure markets carry large ones and business or event markets often do not.</li>
-          <li><strong>Event and date specific overrides,</strong> which is the layer automated tools handle worst and where manual attention pays most. A major local event, a graduation weekend, or a holiday shift is worth checking manually.</li>
-        </ol>
+<p>Model lodging, host-added fees, and taxes as distinct amounts. A cleaning fee guests pay is revenue when it belongs to the host. The cleaner’s invoice is an expense. Separating the two shows when the cleaning charge covers only part of the work. Record the actual rate used by the booking platform for your account and the amount to which it applies. Airbnb’s service fee guide describes its fee structures and the host-set charge basis for its home reservation fees. Use the fee applicable to your actual listing and verify it against an authorized reservation statement. <a href="https://www.airbnb.com/help/article/1857">Airbnb service fees</a></p>
 
-        <div class="inline-cta">
-          <h3>Pricing is where operations create the most value</h3>
-          <p>We set launch pricing and hand clients a rate strategy calibrated to the submarket rather than a default tool setting.</p>
-          <a class="btn btn-primary btn-lg" href="/apply/">Apply Now</a>
-        </div>
+<p>Read the management agreement alongside the platform statement. A manager may charge on lodging excluding cleaning, all booking revenue, or a different contractual amount. Enter the figure actually described by the contract and reconcile it with sample statements. Separate recurring monthly costs from per-night expenses and from costs that trigger once per stay. A turnover visit, restock, or linen cycle can happen once for a one-night booking or once for a five-night booking, even if the quote uses the same nightly price. Add any applicable charges the operator incurs separately, such as an additional mid-stay service that the longer reservation requires.</p>
 
-        <h2 id="launch">Launch pricing is a separate decision</h2>
+<p>Use a worksheet for each stay with the date, number of nights, rate after discounts, cleaning fee collected, platform deduction, management charge, turnover and incremental guest costs. Determine the contribution before fixed operating obligations, loan payments, taxes and reserves. That figure tells you how much a reservation adds toward expenses that are due regardless of the booking. Keep a separate month-level cash schedule for the timing of payments, maintenance and reserves. This makes it possible to accept a profitable booking without mistaking its contribution for the property’s overall return.</p>
 
-        <p>A new listing has no reviews, no ranking, and no booking history. Pricing it at your target rate produces slow bookings, then a discount anyway, often after two or three mediocre early reviews that take a year to average out.</p>
+<h3 id="discount-floor-check">Worked example with two rates and stay lengths</h3>
 
-        <p>Price below market for the first six to eight bookings deliberately. You are buying reviews and ranking with rate, and both compound for years. See <a href="/blog/first-90-days-airbnb-launch/">the launch playbook</a>.</p>
+<p>Assume a hypothetical home offers three nights at $220 each and collects an $85 cleaning charge. The booking produces $745 of host charges. For this example use a 15% platform fee on the $745 subtotal, a management charge equal to 18% of the $660 lodging subtotal, a $115 turnover and $12 per occupied night in other variable costs. The resulting $111.75 platform fee, $118.80 management fee, $115 turnover and $36 incremental cost leave $363.45 of contribution before fixed obligations. Those rates and amounts are invented for the worksheet. The buyer should replace them with the actual fee structure and vendor terms.</p>
 
-        <h2 id="discount">Last minute discounting, done properly</h2><p id="discount-floor-check">Before enabling a last-minute discount, preview a sample booking with the same dates and fees a guest would see. Check your expected payout after discounts and platform fees against the minimum you need to cover the stay. The <a href="/blog/airbnb-price-floor-after-discounts/">price floor worked example</a> shows how to do the calculation. Use the <a href="/blog/airbnb-last-minute-discount-trigger/">discount trigger guide</a> to decide when the rule should apply.</p>
+<p>Suppose the operator can fill the same three dates with two separate reservations, one for two nights and one for a single night, at $205 per night. Assume each reservation collects the same $85 cleaning charge, so charges sum to $785. Using the same model, platform deductions are $117.75 and management on $615 lodging costs $110.70. The property now pays two $115 turnovers and $36 of other variable costs. Contribution is $290.55. All three dates are occupied in both scenarios, yet the lower nightly rate and second service cycle leave $72.90 less toward fixed expenses. The two-reservation case might still be worth accepting if the first case has little chance to book, the cleaners confirm availability and the owner understands the tradeoff. Compare the realistic probability of obtaining each outcome before opening both stays.</p>
 
-        <p>An empty night earns nothing, and a night sold at a discount earns something minus <a href="/blog/airbnb-cleaning-turnover-systems/">cleaning</a>. That arithmetic favors discounting, with two constraints.</p>
+<p>Apply the worksheet to a slow period. Suppose the property has $3,350 of fixed monthly cash obligations and expects twelve nights over four stays, each contributing the equivalent of $120 per night. Those reservations contribute $1,440 and leave a $1,910 shortfall before any other costs. A near-term booking may reduce the shortfall, provided the dates can support it and its reservations clear the per-stay contribution decision. Review how much accessible cash can cover this period and whether a later expected payout will arrive before the next invoice. Strong weekends during peak season do not automatically fund bills several months earlier.</p>
 
-        <p>First, aggressive last minute discounting trains repeat guests to wait, which is a genuine cost in a market with returning visitors. Second, dropping below a threshold changes who books, and the cheapest bookings in a market are not always the guests you want. See <a href="/blog/airbnb-guest-screening-damage/">guest screening</a>.</p>
+<h2 id="launch">Set three operating price decisions</h2>
 
-        <p>The practical approach: a gentle discount curve inside the final two weeks, steeper in short lead time markets, with a floor you do not cross.</p>
+<p>First, choose a normal opening rate and record how it varies by common trip type. A weekday rate for a two-night visit and a school-holiday base for a longer stay may each make sense with different comparisons and arrival constraints. Save the rate and expected contribution by stay type in a shared worksheet. The first published price needs to match current readiness and listing conditions, and you can revise it as bookings, cancellations and feedback accumulate.</p>
 
-        <h2 id="tax">The pricing lever that is also a tax lever</h2>
+<p>Second, set a minimum contribution you are willing to accept on each type of stay. A minimum nightly rate is useful only if the guest quote after discounts, and related costs, produce the contribution you intended. Where the platform charges a percentage of host-set cleaning fees, price that in as well. If an isolated weekday requires a standalone turnover, test its single-night costs independently. If the manager requires a one-time charge for every arrival, confirm it covers each actual reservation and whether the quoted cleaning fee would be collected each time.</p>
 
-        <p>Minimum stay settings and length of stay discounts both shift your average period of customer use. A seven night minimum in peak season and a generous monthly discount are ordinary revenue tools, and both push the annual average toward and past the seven day threshold the short-term rental tax position depends on.</p>
+<p>Third, choose when you will trade price against time. Save historical booking pace by season and lead time where you have comparable records. An unfilled Saturday 60 days out might be routine in one market and a sign of weak demand in another. Lowering a rate at an arbitrary day before arrival can forgo income on popular dates that typically book late. For one test, define the dates eligible for a change, its trigger and how long to wait before changing another input. If you adjust listing photos and rates together, record both in the log and avoid assigning subsequent demand changes to only one factor.</p>
 
-        <p>If the tax outcome matters, pricing settings are part of that plan and should be reviewed against the running average rather than set once. See <a href="/blog/airbnb-minimum-stay-strategy/">minimum stay strategy</a> and <a href="/blog/7-day-rule-explained/">the seven day rule explained</a>.</p>
+<h2 id="discount">Test the actual Airbnb quote and calendar before publishing</h2>
+<p>Use the <a href="/blog/airbnb-dynamic-pricing-tools/#what-airbnb-dynamic-pricing-does">weekday and weekend pricing example</a> to check the difference between the tool’s suggested rate and the price a guest actually sees.</p>
 
-        <div class="callout warn">
-          <p>My BnB Accelerator, LLC is a real estate acquisition firm, not a CPA firm, and nothing here is tax advice. Our tax partner is <a href="https://aetaxadvisors.com/" target="_blank" rel="noopener">AE Tax Advisors</a>, an independent firm.</p>
-        </div>
+<p>Airbnb says a discount can bring the price guests pay below the minimum set in Smart Pricing. Its professional hosting help also describes how rule-sets interact with Smart Pricing and how other promotions may apply after a rule-set price. The platform has separate guidance for its newer dynamic pricing tool. Confirm which control is enabled for the listing and check the account’s actual guest-facing quote before relying on any floor. Record outside software or a manager’s settings as part of that check when the property uses them. <a href="https://www.airbnb.com/help/article/1168">Airbnb Smart Pricing</a> · <a href="https://www.airbnb.com/help/article/2061">Airbnb rule-sets</a> · <a href="https://www.airbnb.com/resources/hosting-homes/a/introducing-dynamic-pricing-777">Airbnb dynamic pricing</a></p>
 
-        <div class="callout">
-          <h3>Keep reading</h3>
-          <ul>
-            <li><a href="/topics/property-management/">More property management articles</a></li>
-            <li><a href="/blog/airbnb-dynamic-pricing-tools/">Dynamic pricing tools compared</a></li>
-            <li><a href="/blog/airbnb-pricing-tool-test/">Test an Airbnb pricing tool on your own dates</a></li>
-            <li><a href="/blog/airbnb-occupancy-rates-explained/">Occupancy rates explained</a></li>
-            <li><a href="/blog/airbnb-minimum-stay-strategy/">Minimum stay strategy</a></li>
-            <li><a href="/blog/first-90-days-airbnb-launch/">The first 90 days of a launch</a></li>
-          </ul>
-        </div>
+<p>Use available preview or guest search to check a weekday, weekend, isolated gap, and a trip that triggers a length discount. Confirm the date, guest count, available check-in options, known taxes and fees, whether a promotion appeared, and how the displayed total relates to the host charges. Use the intended starting date and currency. A rate a guest sees might include fees or tax paid separately from the amount arriving in the bank. Ask the operator to show one authorized hypothetical booking or past statement so you can see how the platform and management deductions appear in practice. Freeze any unverified promotion while the configured price differs from the intended offer and correct the setup before opening affected inventory.</p>
 
+<p>Create a rate-change record for weekends, event pricing, and longer stays. Include the previous rate, proposed rate, eligible dates and actual test quote. Have a designated operator review the change when calendar software and the marketplace both touch the same dates. If you cannot explain the final guest price without checking separate applications, document which system owns the base price and which controls a promotion. Archive a pre-change screenshot and write down how to restore the earlier setup without affecting accepted reservations. Airbnb’s Smart Pricing help says changes through that setting do not affect pending or confirmed reservations. Verify the specific workflow you are using before communicating a revised price to a guest. <a href="https://www.airbnb.com/help/article/1168">Airbnb Smart Pricing</a></p>
 
-        <h2 id="faq">Frequently asked questions</h2>
-          <div class="faq-group">
-            <h3>What metric should short-term rental pricing target?</h3>
-            <div class="faq-answer"><p>Revenue per available night, calculated as gross revenue divided by available nights. It combines rate and occupancy and cannot be inflated by discounting, unlike occupancy alone, which any property can raise by pricing low enough.</p></div>
-          </div>
-          <div class="faq-group">
-            <h3>How should I price a brand new Airbnb listing?</h3>
-            <div class="faq-answer"><p>Below market for the first six to eight bookings, deliberately. A new listing has no reviews or ranking, and pricing at target produces slow bookings, a discount anyway, and often two or three mediocre early reviews. Launch pricing buys reviews and ranking with rate.</p></div>
-          </div>
-          <div class="faq-group">
-            <h3>Is last minute discounting a good idea?</h3>
-            <div class="faq-answer"><p>Usually, since an empty night earns nothing. Two constraints apply: aggressive discounting trains repeat guests to wait, which matters in markets with returning visitors, and dropping below a threshold changes who books. Use a gentle curve inside the final two weeks with a floor.</p></div>
-          </div>
-          <div class="faq-group">
-            <h3>Can pricing settings affect short-term rental taxes?</h3>
-            <div class="faq-answer"><p>Yes. Minimum stay settings and length of stay discounts both shift your average period of customer use, which must be seven days or less for the short-term rental tax position. Review those settings against the running average rather than setting them once.</p></div>
-          </div>
+<h2>Compare total price, contribution and operating burden</h2>
 
+<p>Review pricing by segment after each reporting period. Start with open nights, actual nights sold, stay lengths, confirmed cancellations, and the dates money was collected. Compare contribution per stay and per available night using a consistent cost scope. When one season has significantly more available inventory than another, inspect the denominator before interpreting a rate change. If a maintenance closure or owner stay removed dates, show that change next to the pricing outcome. The companion <a href="https://www.bnbaccelerator.com/blog/airbnb-occupancy-rates-explained/">Airbnb occupancy rates guide</a> covers the evidence needed to reconcile open, occupied and calendar nights.</p>
+
+<p>Consider a promotion that increases booking frequency but shortens the average stay. The percentage of available nights sold may rise while the per-night share of cleaning costs increases. Ask the manager whether the shorter reservations fit the actual staffing schedule, and track missed bookings caused by unavailable arrival windows. At the same time, a discount on a longer stay can reduce turnover cost and make sense for a slow period. Compare actual operating terms, maintenance requirements, and permissions for the length of stay. Have the local team verify any distinction between short and extended stays before choosing a minimum or advertising a stay type.</p>
+
+<p>Run one test at a time where practical. Compare like dates with similar lead time and amenities, and note overlapping event changes or reordered availability. A single quiet week is weak evidence for a broad change. Save what happened, which assumptions survived, and what decision you will make next. If a pricing change fills rooms but repeatedly misses the operating cash target, review whether rates, stay length or service costs explain the variance before expanding the same change to more dates.</p>
+
+<h2>Apply the price strategy to the offer decision</h2>
+
+<p>Include a base case, a slower opening case, and a lower-rate case before using the forecast to set your offer. Assign each case a written source for rate, occupied nights, cancellation assumptions, minimum stay and initial usable dates. Leave out nights you cannot yet validate as eligible, and tell the transaction team which consent or work would add them. Keep the operator’s costs, platform fees, annual expenses and necessary capital visible. If the seller reports a strong mature rate, identify whether its distribution, ratings, photos and repeat guests will be available after the transfer. Model the buyer’s own opening schedule if that continuity has not been established.</p>
+
+<p>Compare the smallest expected monthly balance with the actual money you intend to protect for operations. If an offer requires a high average rate for the first summer to remain funded, test a lower price and an additional opening delay together and write down how the price or reserve would have to change. If the business works only with unsupported demand or expenses the manager cannot confirm, ask for missing records, renegotiate the price, or decline under the applicable purchase terms. The goal of the pricing strategy is a calendar your team can actually operate and a purchase you can fund through both strong and weak periods.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq-group"><h3>What metric should short-term rental pricing target?</h3><div class="faq-answer"><p>Compare revenue per available night with contribution after booking costs. Use both measures and document how owner blocks and closures affect the denominator.</p></div></div>
+<div class="faq-group"><h3>How should I price a brand new Airbnb listing?</h3><div class="faq-answer"><p>Compare bookable stays with the same dates, minimum stays, capacity and guest charges. Test the rate against your costs, then check the actual listing quote before publishing.</p></div></div>
+<div class="faq-group"><h3>Is last minute discounting a good idea?</h3><div class="faq-answer"><p>Use a discount when the expected booking adds contribution after booking fees, turnover and other marginal expenses, and the change fits the calendar. Preview the combined guest price before activating it.</p></div></div>
+<div class="faq-group"><h3 id="tax" >Can pricing settings affect short-term rental taxes?</h3><div class="faq-answer"><p>Minimum stays and discounts can change the stays you actually accept. Track reservation dates and consult your tax adviser about how those facts affect your individual reporting.</p></div></div>
 <section aria-labelledby="pricing-operations-checks"><h2 id="pricing-operations-checks">Check the inputs before adjusting the nightly rate</h2>
 <ul>
 <li><a href="/blog/airbnb-pricing-blocked-dates-occupancy/">Separate blocked dates from rentable nights</a>. An owner stay or repair block changes available inventory. Reconcile it before treating occupancy as a signal to lower rates.</li>

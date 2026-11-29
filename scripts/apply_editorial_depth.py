@@ -37,7 +37,19 @@ def enrich(public):
             if not end_marker:
                 raise ValueError(f"Unclosed editorial section in {route}")
             html = before + after
-        insertion = html.rfind("</main>")
+        if route == "/proformas/":
+            archive = "<!-- screening-archive:start -->"
+            if html.count(archive) != 1:
+                raise ValueError("Expected one curated pro forma archive")
+            jump = '<p><a href="#proforma-deal-screening">How to screen a short-term rental deal</a></p>'
+            panel_end = "</section><!-- curated-evidence:end -->"
+            if html.count(panel_end) != 1:
+                raise ValueError("Expected one selected pro forma evidence panel")
+            if jump not in html:
+                html = html.replace(panel_end, jump + panel_end, 1)
+            insertion = html.index(archive)
+        else:
+            insertion = html.rfind("</main>")
         if insertion == -1:
             raise ValueError(f"No main content region at {route}")
         html = html[:insertion] + START + fragment + END + html[insertion:]

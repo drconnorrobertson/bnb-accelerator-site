@@ -320,4 +320,3 @@ def market_answer(question, market, topic, root):
         if (root / url.strip("/") / "index.html").is_file()
     )
     return answer, checks, links
-

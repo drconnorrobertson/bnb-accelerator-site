@@ -6,7 +6,7 @@ the reviewed copy. No routes, market averages or real client outcomes are added.
 from decimal import Decimal
 from datetime import date
 import json
-from buyer_intent_inputs import (BEACH_ENTRY, FURNISHING, FOURPLEX, CHANDLER_ENTRY,
+from buyer_intent_inputs import (FURNISHING, FOURPLEX, CHANDLER_ENTRY,
                                  OCCUPANCY_QUARTERS, fourplex_threshold)
 
 REVIEWED = '2026-10-06'
@@ -44,45 +44,18 @@ def percent(value):
 PAGES = {
     COST: dict(
         title='Beach House Investment Cost: Full Buyer Budget | BNB Accelerator',
-        h1='How much does a beach house cost to buy and launch as an STR?',
-        description='Build a beach-house STR cash budget with down payment, closing, repairs, furnishings, launch and reserves. See an example that credits earnest money once.',
+        h1='How much does a beach house cost to buy and launch as a short-term rental?',
+        description='Compare a detached beach house and a condo. Budget the down payment, closing cash, insurance, assessments, furnishing and reserves.',
         eyebrow='Beach-house acquisition cash',
-        lead='The price of a beach house is only the first input. A financed STR purchase also needs closing cash, immediate work, guest-ready furnishings and money left after opening. Build one dated cash ledger before choosing an offer; the hypothetical $800,000 purchase below requires $335,000 of committed cash before any separately quoted acquisition-service fee.',
-        sections=[
-            ('Worked hypothetical: $800,000 purchase, $335,000 cash plan', [
-                'These invented amounts describe one planning case, not a coastal price range, lender quote or BNB Accelerator client result. Assume 25% down, no financed setup costs and no seller credits. The closing allowance includes all prepaids and escrow deposits in this example; do not add those same amounts again.',
-                ('table', ['Cash category', 'Assumption', 'Evidence to replace it'], [
-                    ['Down payment', '$200,000', 'Written loan terms: $800,000 × 25%'],
-                    ['Closing charges and prepaids', money(BEACH_ENTRY['closing_costs_and_prepaids']), 'Lender and settlement estimate, insurance and escrow details'],
-                    ['Immediate repairs', money(BEACH_ENTRY['immediate_repairs']), 'Inspection findings and priced trade scope'],
-                    ['Furnishing allowance', money(BEACH_ENTRY['furnishing_allowance']), 'Itemized delivered-and-installed quote'],
-                    ['Launch expenses', money(BEACH_ENTRY['launch']), 'Photography, supplies, permits and setup invoices'],
-                    ['Operating reserve held after opening', money(BEACH_ENTRY['operating_reserve']), 'Monthly downside and delayed-opening cash model'],
-                    ['Additional deductible liquidity', money(BEACH_ENTRY['deductible_liquidity']), 'Actual wind/flood/STR policy terms'],
-                    ['Total committed purchase and launch cash', '$335,000', 'Sum of these distinct categories'],
-                ]),
-                f'The $42,000 setup line is an allowance. Replace it with an {link(FURNISH, "itemized coastal furnishing budget")}; a quote below the allowance leaves cash available, rather than proving savings already earned. Keep routine cleaning and utilities in the operating model, rather than hiding them in furniture.',
-            ]),
-            ('Earnest money reduces the remaining wire, not the investment total', [
-                'Assume $20,000 earnest money is paid earlier and fully credited on the final settlement statement. Down payment plus closing/prepaids is $228,000. The remaining closing wire is $228,000 − $20,000 = $208,000. Post-closing setup and retained reserve allocations are $107,000. The cash plan still totals $20,000 + $208,000 + $107,000 = $335,000.',
-                f'{link(SOURCES["closing"], "The CFPB Closing Disclosure explainer")} distinguishes cash to close from closing charges and money already paid. Match the actual statement and loan product with your closing professional. If an inspection or insurance invoice was paid outside closing, mark it paid in the same category; do not add it twice.',
-            ]),
-            ('Price the coastal exposures before releasing the deposit', [
-                f'{link(SOURCES["flood"], "FloodSmart explains that most homeowners policies exclude flood damage")}. Obtain quotes for the actual rental use and location, with wind/flood coverage, contents, deductibles, exclusions and interruption terms shown separately. A deductible is cash exposure; an insurance premium is an expense. Neither guarantees reimbursement for a closed calendar.',
-                ('ul', ['Confirm parcel rental use, permitted capacity and HOA terms for the buyer.',
-                        'Price roof, HVAC, moisture, exterior corrosion and drainage defects with appropriate specialists.',
-                        'Ask whether utilities, storage, beach access or parking add recurring or one-time costs.',
-                        'Keep operating and deductible reserves distinct in this example; if your own reserve covers both, reconcile the overlap instead of funding it twice.']),
-                f'Use the existing {link("/financing/closing-costs-and-reserves/", "all-in buyer budget")} and {link("/blog/str-purchase-to-launch-timeline/", "launch-delay cash plan")} for the broader method. The maximum simultaneous cash shortfall matters more than a generic percentage reserve.',
-            ]),
-            ('Turn the ledger into a purchase decision', [
-                f'{link(PRICING, "Request the actual service fee and scope")} before treating the cash plan as complete. Add that fee and all unquoted third-party costs to the property ledger. Record each amount, payment date, source, owner and whether it remains an estimate.',
-                'Proceed to a shortlist only when financing, legal use and quotes fit the cash you can commit while preserving the agreed reserve. If the plan spends every dollar at closing, lower the purchase scope or pause the search. A seller’s projected revenue does not fund your opening invoices.',
-            ]),
+        modified='2026-11-29',
+        lead='The cost of buying a beach house as a short-term rental includes the cash you spend acquiring and opening it and the money you need to keep available after launch. Put the down payment, settlement charges, furnishing, initial repairs and opening-period bills on one dated cash schedule. Put retained operating reserves and funds for unusual exposures on the same schedule as amounts you must still have available. For coastal homes, wind and flood coverage, association obligations and access interruptions can change the answer even when two properties have the same asking price.',
+        sections=[],
+        faqs=[
+            ('Does a condo always require less cash than a detached beach house?',
+             'Compare the actual loan structure, association assessments, insurance, repair obligations and delayed-opening carry. A lower initial furnishing cost can be offset by an assessment or higher down payment.'),
+            ('How do I count a deposit that is credited at closing?',
+             'Record it on its actual payment date and subtract the credit from the remaining wire. The two payments fund the same transaction and should total the full acquisition cash once.'),
         ],
-        faqs=[('Is the down payment the full cost of buying a beach-house STR?', 'No. Include closing/prepaid cash, repairs, furnishings, launch and reserves, plus separately quoted service or vendor fees. The example uses invented assumptions.'),
-              ('Do I add earnest money to cash to close?', 'Count credited earnest money once. It is part of total invested cash and reduces the remaining settlement wire when the final statement applies the credit.'),
-              ('Is $335,000 a minimum BNB Accelerator buyer budget?', 'No. It is the total of one hypothetical purchase ledger, not a company eligibility threshold or a quote.')],
     ),
     FURNISH: dict(
         title='Beach House Furnishing Budget: Itemized STR Setup | BNB Accelerator',
@@ -416,6 +389,9 @@ def curated_payload(path):
              ('/apply/', 'Discuss My STR Purchase'), ('/underwriting/', 'Review the Purchase File'))}'''
     from pathlib import Path
     authored = Path(__file__).resolve().parent
+    if path == COST:
+        budget = (authored / 'beach-house-purchase-budget.html').read_text()
+        body = body.replace('<h2 id="faq">', budget + '<h2 id="faq">', 1)
     if path == ARIZONA:
         evidence = (authored / 'arizona-purchase-evidence.html').read_text()
         body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
