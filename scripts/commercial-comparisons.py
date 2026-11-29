@@ -17,28 +17,29 @@ def update(route,title,description,body):
  if end<0:end=start+len('</h1>')
  else:end+=len('</p>')
  s=s[:end]+block+s[end:]
- s=re.sub(r'<title>.*?</title>',lambda _:'<title>'+e(title)+'</title>',s,count=1,flags=re.S)
- s=re.sub(r'(<h1\b[^>]*>).*?(</h1>)',lambda m:m[1]+e(title)+m[2],s,count=1,flags=re.S)
- for key,value in [('description',description),('og:title',title),('twitter:title',title),('og:description',description),('twitter:description',description)]:
-  pat=r'<meta\s+(?:name|property)=["\']'+key+r'["\']\s+content=["\'][^"\']*["\']\s*/?>'
-  tag='<meta '+('property' if key.startswith('og:') else 'name')+'="'+key+'" content="'+e(value,quote=True)+'">'
-  if re.search(pat,s):s=re.sub(pat,lambda _:tag,s,count=1)
-  else:s=s.replace('</head>',tag+'</head>',1)
- def schema(m):
-  d=json.loads(m[2])
-  def walk(v):
-   if isinstance(v,dict):
-    typ=v.get('@type',[]);typ=[typ] if isinstance(typ,str) else typ
-    if set(typ)&{'Article','WebPage','BlogPosting','CollectionPage'}:
-     if 'headline' in v:v['headline']=title
-     if 'name' in v:v['name']=title
-     v['description']=description
-     if isinstance(v.get('dateModified'),str) and v['dateModified']<'2026-11-18':v['dateModified']='2026-11-18'
-    for x in v.values():walk(x)
-   elif isinstance(v,list):
-    for x in v:walk(x)
-  walk(d);return m[1]+json.dumps(d,ensure_ascii=False)+m[3]
- s=re.sub(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)',schema,s,flags=re.S)
+ if title is not None:
+  s=re.sub(r'<title>.*?</title>',lambda _:'<title>'+e(title)+'</title>',s,count=1,flags=re.S)
+  s=re.sub(r'(<h1\b[^>]*>).*?(</h1>)',lambda m:m[1]+e(title)+m[2],s,count=1,flags=re.S)
+  for key,value in [('description',description),('og:title',title),('twitter:title',title),('og:description',description),('twitter:description',description)]:
+   pat=r'<meta\s+(?:name|property)=["\']'+key+r'["\']\s+content=["\'][^"\']*["\']\s*/?>'
+   tag='<meta '+('property' if key.startswith('og:') else 'name')+'="'+key+'" content="'+e(value,quote=True)+'">'
+   if re.search(pat,s):s=re.sub(pat,lambda _:tag,s,count=1)
+   else:s=s.replace('</head>',tag+'</head>',1)
+  def schema(m):
+   d=json.loads(m[2])
+   def walk(v):
+    if isinstance(v,dict):
+     typ=v.get('@type',[]);typ=[typ] if isinstance(typ,str) else typ
+     if set(typ)&{'Article','WebPage','BlogPosting','CollectionPage'}:
+      if 'headline' in v:v['headline']=title
+      if 'name' in v:v['name']=title
+      v['description']=description
+      if isinstance(v.get('dateModified'),str) and v['dateModified']<'2026-11-18':v['dateModified']='2026-11-18'
+     for x in v.values():walk(x)
+    elif isinstance(v,list):
+     for x in v:walk(x)
+   walk(d);return m[1]+json.dumps(d,ensure_ascii=False)+m[3]
+  s=re.sub(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)',schema,s,flags=re.S)
  f.write_text(s)
  for sitemap in ROOT.glob('sitemap*.xml'):
   xml=sitemap.read_text()
@@ -61,7 +62,8 @@ for p in DATA['providers']:
   altbody = '<h2>Compare turnkey inventory with an independent STR search</h2><p>If you have a specific turnkey listing, ask for an itemized scope, operating assumptions and the management agreement. If you are still choosing a market or property, compare independent search and underwriting support, then price furnishing and launch separately. Use the same purchase, reserve and launch assumptions in both proposals.</p><p>See '+link(direct,brand+' vs '+p['name'])+' for the side-by-side comparison.</p>'+shared+'<p><small>Published by '+e(brand)+', a competing provider.</small></p>'
   update(alt, 'Rent to Retirement Alternatives | Compare Turnkey and STR Options', 'Compare Rent to Retirement alternatives for buying a rental. See how turnkey inventory, an independent STR search, fees and launch support differ.', altbody)
  else:
-  update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', 'Considering '+p['name']+' alternatives? Review '+brand+' fit, compare service scope and prepare the questions for your next provider call.',altbody)
+  # The intent refresh already supplies provider-specific metadata.
+  update(alt,None,None,altbody)
  # Add a short crawlable route from the homepage and existing comparison hub.
 cards='<h2>Why choose '+e(DATA['brand'])+'? Compare your shortlist</h2><ul>'+''.join('<li>'+link(p['direct'],DATA['brand']+' vs '+p['name'])+' · '+link(p['alternative'],'Alternatives')+'</li>' for p in DATA['providers'])+'</ul>'
 for route in ['index.html','compare/index.html']:
