@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-should-i-inspect-before-buying-a-duplex-for-short-term-rentals/": "2026-11-29",
+    BASE + "what-should-i-inspect-before-buying-a-farmhouse-for-short-term-rentals/": "2026-11-29",
+    BASE + "what-should-i-inspect-before-buying-a-lake-house-for-short-term-rentals/": "2026-11-29",
     BASE + "how-do-i-inspect-a-cabin-i-plan-to-rent-on-airbnb/": "2026-11-29",
     BASE + "should-i-get-a-separate-inspection-for-a-vacation-rentals-pool-or-hot-tub/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-downtown-condo-for-short-term-rentals/": "2026-11-29",
