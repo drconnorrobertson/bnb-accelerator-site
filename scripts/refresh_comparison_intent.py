@@ -251,7 +251,7 @@ def main():
  for p in ROOT.glob('sitemap-*.xml'):
   def stamp(m):
    block=m[0];loc=re.search(r'<(?:\w+:)?loc>(.*?)</(?:\w+:)?loc>',block)
-   if loc and loc[1].removeprefix(SITE) in changed:return re.sub(r'(<(?:\w+:)?lastmod>).*?(</(?:\w+:)?lastmod>)',lambda x:x[1]+DATE+x[2],block)
+   if loc and loc[1].removeprefix(SITE) in changed:return re.sub(r'(<(?:\w+:)?lastmod>)(.*?)(</(?:\w+:)?lastmod>)',lambda x:x[1]+max(DATE, x[2])+x[3],block)
    return block
   p.write_text(re.sub(r'<(?:\w+:)?url\b[^>]*>.*?</(?:\w+:)?url>',stamp,p.read_text(),flags=re.S))
  print(f'Comparison intent: {len(set(changed))} existing owners; 24 alternatives, 24 direct comparisons, two hubs. No new URLs.')
