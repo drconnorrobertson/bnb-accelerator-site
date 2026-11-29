@@ -262,5 +262,8 @@
   "/compare/minut-pricing/": "compare-minut-pricing-depth.fragment",
   "/compare/turno-pricing/": "compare-turno-pricing-depth.fragment",
   "/compare/guestready-pricing/": "compare-guestready-pricing-depth.fragment",
-  "/compare/proper-insurance-pricing/": "compare-proper-insurance-pricing-depth.fragment"
+  "/compare/proper-insurance-pricing/": "compare-proper-insurance-pricing-depth.fragment",
+  "/compare/duve-pricing/": "compare-duve-pricing-depth.fragment",
+  "/compare/escapia-pricing/": "compare-escapia-pricing-depth.fragment",
+  "/compare/mashvisor-pricing/": "compare-mashvisor-pricing-depth.fragment"
 }
