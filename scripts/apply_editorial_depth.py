@@ -23,7 +23,7 @@ def enrich(public):
             raise ValueError(f"Invalid editorial source: {filename}")
         destination = public / route.strip("/") / "index.html"
         fragment = (ROOT / "content" / filename).read_text(encoding="utf-8").strip()
-        if not fragment.startswith("<section ") or not fragment.endswith("</section>"):
+        if not fragment.startswith(("<section ", "<section>")) or not fragment.endswith("</section>"):
             raise ValueError(f"Expected an editorial section in {filename}")
         html = destination.read_text(encoding="utf-8")
         canonical = f'<link rel="canonical" href="{CANONICAL_HOST}{route}">'
