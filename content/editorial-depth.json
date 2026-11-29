@@ -298,5 +298,8 @@
   "/compare/str-university-pricing/": "compare-str-university-pricing-depth.fragment",
   "/compare/str-profit-academy-pricing/": "compare-str-profit-academy-pricing-depth.fragment",
   "/compare/robuilt-pricing/": "compare-robuilt-pricing-depth.fragment",
-  "/short-term-rental-questions/buying/how-much-down-payment-for-investment-property/": "buyer-question-investment-property-down-payment-depth.fragment"
+  "/short-term-rental-questions/buying/how-much-down-payment-for-investment-property/": "buyer-question-investment-property-down-payment-depth.fragment",
+  "/short-term-rental-questions/buying/how-much-down-payment-for-a-vacation-home/": "buyer-vacation-home-down-payment-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-estimate-profit-if-i-only-rent-my-vacation-home-part-time/": "buyer-part-time-vacation-home-profit-depth.fragment",
+  "/short-term-rental-questions/buying/can-i-buy-an-airbnb-and-use-it-as-a-vacation-home/": "buyer-airbnb-personal-use-depth.fragment"
 }

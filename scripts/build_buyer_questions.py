@@ -27,6 +27,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
     BASE: "2026-11-29",
     BASE + "how-much-down-payment-for-investment-property/": "2026-11-29",
+    BASE + "how-much-down-payment-for-a-vacation-home/": "2026-11-29",
+    BASE + "how-do-i-estimate-profit-if-i-only-rent-my-vacation-home-part-time/": "2026-11-29",
+    BASE + "can-i-buy-an-airbnb-and-use-it-as-a-vacation-home/": "2026-11-29",
     BASE + "topics/due-diligence-and-closing/": "2026-11-29",
     BASE + "topics/financing/": "2026-11-29",
     BASE + "topics/finding-properties/": "2026-11-29",
