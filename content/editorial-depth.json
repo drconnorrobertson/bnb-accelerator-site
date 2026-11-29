@@ -226,5 +226,9 @@
   "/compare/bnbcalc-pricing/": "compare-bnbcalc-pricing-depth.fragment",
   "/compare/pmi-pricing/": "compare-pmi-pricing-depth.fragment",
   "/compare/casago-pricing/": "compare-casago-pricing-depth.fragment",
-  "/compare/safely-pricing/": "compare-safely-pricing-depth.fragment"
+  "/compare/safely-pricing/": "compare-safely-pricing-depth.fragment",
+  "/compare/bnb-turnkey-pricing/": "compare-bnb-turnkey-pricing-depth.fragment",
+  "/compare/furnished-finder-pricing/": "compare-furnished-finder-pricing-depth.fragment",
+  "/compare/vacasa-pricing/": "compare-vacasa-pricing-depth.fragment",
+  "/compare/bnb-mastery-pricing/": "compare-bnb-mastery-pricing-depth.fragment"
 }
