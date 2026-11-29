@@ -376,6 +376,8 @@ def main(output):
     for decision, reference in zip(decisions, REFERENCES):
         related = scenarios + [item for item in additional if route(decision, item).split('/')[-2] in READY_WORKSHEETS]
         add_reference_links(output, decision, related, reference)
+        if decision.slug == 'financing':
+            add_reference_links(output, decision, related, '/compare/best-str-financing-options/')
     add_hub(output, decisions, all_scenarios)
     add_sitemap(output, urls)
     print(f"Published {len(urls)} {BRAND} decision worksheets")
