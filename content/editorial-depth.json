@@ -292,5 +292,8 @@
   "/compare/evolve-pricing/": "compare-evolve-pricing-depth.fragment",
   "/compare/hostify-pricing/": "compare-hostify-pricing-depth.fragment",
   "/compare/houst-pricing/": "compare-houst-pricing-depth.fragment",
-  "/compare/pacaso-pricing/": "compare-pacaso-pricing-depth.fragment"
+  "/compare/pacaso-pricing/": "compare-pacaso-pricing-depth.fragment",
+  "/compare/ember-flex-pricing/": "compare-ember-flex-pricing-depth.fragment",
+  "/compare/awning-pricing/": "compare-awning-pricing-depth.fragment",
+  "/compare/str-university-pricing/": "compare-str-university-pricing-depth.fragment"
 }
