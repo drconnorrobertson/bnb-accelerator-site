@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "are-vacation-homes-good-investments/": "2026-11-29",
+    BASE + "is-buying-a-vacation-home-worth-it/": "2026-11-29",
+    BASE + "how-does-converting-a-second-home-to-a-short-term-rental-affect-depreciation/": "2026-11-29",
     BASE: "2026-11-29",
     BASE + "how-much-down-payment-for-investment-property/": "2026-11-29",
     BASE + "how-much-down-payment-for-a-vacation-home/": "2026-11-29",

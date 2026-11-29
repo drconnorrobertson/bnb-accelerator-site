@@ -301,5 +301,9 @@
   "/short-term-rental-questions/buying/how-much-down-payment-for-investment-property/": "buyer-question-investment-property-down-payment-depth.fragment",
   "/short-term-rental-questions/buying/how-much-down-payment-for-a-vacation-home/": "buyer-vacation-home-down-payment-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-estimate-profit-if-i-only-rent-my-vacation-home-part-time/": "buyer-part-time-vacation-home-profit-depth.fragment",
-  "/short-term-rental-questions/buying/can-i-buy-an-airbnb-and-use-it-as-a-vacation-home/": "buyer-airbnb-personal-use-depth.fragment"
+  "/short-term-rental-questions/buying/can-i-buy-an-airbnb-and-use-it-as-a-vacation-home/": "buyer-airbnb-personal-use-depth.fragment",
+  "/short-term-rental-questions/buying/are-vacation-homes-good-investments/": "buyer-vacation-investment-depth.fragment",
+  "/short-term-rental-questions/buying/is-buying-a-vacation-home-worth-it/": "buyer-vacation-home-worth-it-depth.fragment",
+  "/short-term-rental-questions/buying/how-does-converting-a-second-home-to-a-short-term-rental-affect-depreciation/": "buyer-second-home-conversion-depreciation-depth.fragment",
+  "/blog/second-home-loan-rental-intent/": "blog-second-home-loan-rental-intent-depth.fragment"
 }
