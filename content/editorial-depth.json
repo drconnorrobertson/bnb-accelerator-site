@@ -358,6 +358,9 @@
   "/short-term-rental-questions/buying/can-i-use-a-dscr-loan-to-buy-a-lake-house-as-a-short-term-rental/": "buyer-lake-house-dscr-depth.fragment",
   "/short-term-rental-questions/buying/is-a-lake-house-a-good-airbnb-investment/": "buyer-lake-house-airbnb-investment-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-lake-house/": "buyer-lake-house-revenue-depth.fragment",
+  "/short-term-rental-questions/buying/is-a-lake-house-a-good-investment/": "buyer-lake-house-personal-investment-depth.fragment",
+  "/short-term-rental-questions/buying/what-rental-restrictions-should-i-check-before-buying-a-farmhouse-for-airbnb/": "buyer-farmhouse-rental-restrictions-depth.fragment",
+  "/short-term-rental-questions/buying/what-operating-expenses-should-i-budget-for-when-buying-a-farmhouse-for-airbnb/": "buyer-farmhouse-operating-expenses-depth.fragment",
   "/compare/alternatives/": "alternatives-buying-guide.fragment",
   "/proformas/": "proforma-deal-screening.fragment"
 }
