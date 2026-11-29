@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-insurance-do-i-need-before-buying-a-mountain-cabin-as-a-vacation-rental/": "2026-11-29",
+    BASE + "what-insurance-do-i-need-before-buying-a-farmhouse-as-a-vacation-rental/": "2026-11-29",
+    BASE + "what-insurance-do-i-need-before-buying-a-ski-in-ski-out-condo-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-beachfront-condo-for-short-term-rentals/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-tiny-home-for-short-term-rentals/": "2026-11-29",
     BASE + "what-should-i-inspect-before-buying-a-desert-casita-for-short-term-rentals/": "2026-11-29",
