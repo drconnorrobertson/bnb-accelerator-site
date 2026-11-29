@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1];ORIGIN='https://www.bnbaccelerator.com'
 def esc(s):return html.escape(str(s),quote=True)
 def version(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()[:12]
 def main():
- items=json.loads((ROOT/'content/operating-calculators.json').read_text());assert len(items)==16
+ items=json.loads((ROOT/'content/operating-calculators.json').read_text());assert len(items)==17
  css='/assets/field-guides.css?v='+version('assets/field-guides.css');js='/assets/operating-calculators.mjs?v='+version('assets/operating-calculators.mjs')
  for x in items:
   route='/tools/'+x['slug']+'/';url=ORIGIN+route
