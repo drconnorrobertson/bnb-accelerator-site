@@ -230,5 +230,9 @@
   "/compare/bnb-turnkey-pricing/": "compare-bnb-turnkey-pricing-depth.fragment",
   "/compare/furnished-finder-pricing/": "compare-furnished-finder-pricing-depth.fragment",
   "/compare/vacasa-pricing/": "compare-vacasa-pricing-depth.fragment",
-  "/compare/bnb-mastery-pricing/": "compare-bnb-mastery-pricing-depth.fragment"
+  "/compare/bnb-mastery-pricing/": "compare-bnb-mastery-pricing-depth.fragment",
+  "/compare/roofstock-pricing/": "compare-roofstock-pricing-depth.fragment",
+  "/compare/vtrips-pricing/": "compare-vtrips-pricing-depth.fragment",
+  "/compare/breezeway-pricing/": "compare-breezeway-pricing-depth.fragment",
+  "/compare/coach-carson-pricing/": "compare-coach-carson-pricing-depth.fragment"
 }
