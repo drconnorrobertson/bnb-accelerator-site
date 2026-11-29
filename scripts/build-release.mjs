@@ -17,6 +17,7 @@ const steps = [
   ['python3', ['scripts/apply-social-videos.py', 'public']],
   ['python3', ['scripts/apply-provider-research.py', 'public']],
   ['python3', ['scripts/build_buyer_questions.py', 'public']],
+  ['python3', ['scripts/apply_editorial_depth.py', 'public']],
   ['python3', ['scripts/test-social-provider-content.py', 'public']],
   [process.execPath, ['scripts/brand-check.mjs', 'public']],
   ['python3', ['scripts/check-social-library.py', 'public']],
