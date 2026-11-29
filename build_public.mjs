@@ -31,6 +31,24 @@ if (!coreMap.includes(libraryUrl)) {
 }
 assert.ok((await readFile(coreMapPath, 'utf8')).includes(libraryUrl), 'Investor library missing from sitemap');
 
+// Stamp pages after the generators have finished writing the core sitemap.
+const updatedCoreRoutes = new Set([
+ '/design/',
+ '/buy-a-short-term-rental/',
+ '/buy-a-short-term-rental/vendor-quote-comparison/',
+]);
+const generatedCore = await readFile(coreMapPath, 'utf8');
+const revisedCore = generatedCore.replace(/<url>[\s\S]*?<\/url>/g, entry => {
+ const route = entry.match(/<loc>https:\/\/www\.bnbaccelerator\.com([^<]+)<\/loc>/)?.[1];
+ if (!updatedCoreRoutes.has(route)) return entry;
+ const revision = '2026-11-29';
+ const previous = entry.match(/<lastmod>([^<]+)<\/lastmod>/);
+ return previous
+  ? entry.replace(previous[0], '<lastmod>' + (previous[1] > revision ? previous[1] : revision) + '</lastmod>')
+  : entry.replace('</loc>', '</loc><lastmod>' + revision + '</lastmod>');
+});
+await writeFile(coreMapPath, revisedCore);
+
 const out = join(root, 'public');
 const publicExtensions = new Set(['.html', '.css', '.js', '.svg', '.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif', '.ico', '.woff', '.woff2', '.ttf', '.eot', '.pdf', '.mp4', '.webm']);
 const publicRootFiles = new Set(['robots.txt', 'llms.txt', 'sitemap.xml', 'sitemap-core.xml', 'sitemap-investor-guides.xml', 'sitemap-field-guides.xml', 'sitemap-operating-tools.xml', 'sitemap-blog.xml', 'sitemap-scenarios.xml', 'sitemap-markets.xml', 'sitemap-proof.xml', 'sitemap-providers.xml', 'sitemap-proformas.xml', 'c745eff13e89424cb1ed10f69adea860.txt', 'sitemap-content.xml']);
