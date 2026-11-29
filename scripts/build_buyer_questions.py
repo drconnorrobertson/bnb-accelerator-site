@@ -25,6 +25,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-verify-a-sellers-short-term-rental-permit-number/": "2026-11-29",
+    BASE + "how-do-i-check-whether-all-advertised-bedrooms-are-permitted/": "2026-11-29",
+    BASE + "what-happens-if-my-purchase-closes-before-my-vacation-rental-permit-is-approved/": "2026-11-29",
+    BASE + "how-do-i-protect-my-deposit-if-a-vacation-rental-permit-cannot-transfer/": "2026-11-29",
     BASE + "are-vacation-homes-good-investments/": "2026-11-29",
     BASE + "is-buying-a-vacation-home-worth-it/": "2026-11-29",
     BASE + "how-does-converting-a-second-home-to-a-short-term-rental-affect-depreciation/": "2026-11-29",
