@@ -53,6 +53,17 @@ def apply(target):
    assert '</main>' in html, page
    link = f'<section class="section-sm"><div class="wrap wrap-narrow"><p><a href="{directory_route}">Browse the STR provider directory</a></p></div></section>'
    page.write_text(html.replace('</main>', link + '</main>', 1))
+ directory_html = re.sub(
+  r'<title>[^<]+</title>',
+  '<title>STR Provider Directory: Pricing, Comparisons &amp; Alternatives | BNB Accelerator</title>',
+  directory_html, count=1,
+ )
+ heading = '<h2>Additional provider pricing guides</h2>'
+ directory_html = directory_html.replace(
+  heading,
+  '<h2>Six additional pricing and alternatives pairs</h2>',
+  1,
+ )
  directory.write_text(directory_html)
  p=target/'sitemap.xml';s=p.read_text()
  if 'sitemap-providers.xml' not in s:
