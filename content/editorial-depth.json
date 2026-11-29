@@ -202,5 +202,9 @@
   "/compare/airbnb-pricing/": "compare-airbnb-pricing-depth.fragment",
   "/compare/enso-connect-pricing/": "compare-enso-connect-pricing-depth.fragment",
   "/compare/key-data-pricing/": "compare-key-data-pricing-depth.fragment",
-  "/compare/touch-stay-pricing/": "compare-touch-stay-pricing-depth.fragment"
+  "/compare/touch-stay-pricing/": "compare-touch-stay-pricing-depth.fragment",
+  "/compare/vrbo-pricing/": "compare-vrbo-pricing-depth.fragment",
+  "/compare/bookingsync-pricing/": "compare-bookingsync-pricing-depth.fragment",
+  "/compare/plum-guide-pricing/": "compare-plum-guide-pricing-depth.fragment",
+  "/compare/homes-villas-by-marriott-bonvoy-pricing/": "compare-homes-villas-by-marriott-bonvoy-pricing-depth.fragment"
 }
