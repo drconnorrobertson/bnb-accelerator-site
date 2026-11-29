@@ -1,8 +1,11 @@
 {
   "/short-term-rental-questions/buying/do-lenders-use-gross-or-net-airbnb-revenue-for-a-dscr-loan/": "buyer-dscr-noi-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-build-a-conservative-short-term-rental-pro-forma/": "buyer-pro-forma-depth.fragment",
   "/short-term-rental-questions/buying/how-much-down-payment-do-i-need-for-a-short-term-rental/": "buyer-down-payment-depth.fragment",
   "/short-term-rental-questions/buying/how-to-invest-in-airbnb/": "buyer-how-to-invest-depth.fragment",
+  "/short-term-rental-questions/buying/what-closing-costs-should-i-track-when-buying-a-vacation-rental/": "buyer-closing-cost-depth.fragment",
   "/underwriting/break-even-occupancy/": "buyer-break-even-depth.fragment",
+  "/underwriting/hoa-restrictions/": "buyer-hoa-depth.fragment",
   "/underwriting/insurance-quote/": "buyer-insurance-depth.fragment",
   "/underwriting/permit-transfer/": "buyer-transfer-depth.fragment",
   "/underwriting/seller-financials/": "buyer-seller-revenue-depth.fragment"
