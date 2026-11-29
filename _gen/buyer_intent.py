@@ -202,6 +202,7 @@ PAGES = {
                 'The fixed line must include the actual debt, tax/insurance and ongoing utility/pool costs once quoted. One weak month does not set the full reserve: model the sequence of monthly deficits, a slower launch and a repair interruption, with overlapping reserve purposes reconciled.',
             ]),
             ('Define the next decision and the service boundary', [
+                f'If you already have a property in mind, use the {link("/markets/chandler/airbnb-real-estate-agent/", "Chandler Airbnb buyer-agent guide")} to compare what an agent will verify. If you are building a shortlist, use the {link("/markets/chandler/best-short-term-rentals/", "Chandler short-term rental property guide")} to compare the evidence for each property.',
                 'Bring the address, cash ceiling, loan conditions, legal-use packet, matched comparables and unresolved expenses to a purchase review. Ask which diligence facts could lower the offer or require walking away. Request current service coverage and written deliverables separately; this page’s educational coverage supplies neither.',
                 f'The {link("/financing/closing-costs-and-reserves/", "all-in reserve and closing guide")} and {link("/management/", "management handoff checklist")} cover the next files. A purchase process or historical Arizona closing does not establish your rental returns.',
             ]),
