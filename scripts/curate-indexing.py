@@ -86,6 +86,9 @@ reviewed_urls = {SITE + route for route in (
     '/blog/airbnb-vs-long-term-rentals/',
 )}
 november_29_revisions = {SITE + route for route in (
+    '/blog/str-property-management-fees/',
+    '/blog/airbnb-insurance-guide/',
+    '/blog/airbnb-vs-long-term-rentals/',
     '/compare/alternatives-to-the-short-term-shop/',
     '/compare/best-str-financing-options/',
     '/blog/handling-a-damage-claim/',
