@@ -253,5 +253,8 @@
   "/compare/dpgo-pricing/": "compare-dpgo-pricing-depth.fragment",
   "/compare/biggerpockets-pricing/": "compare-biggerpockets-pricing-depth.fragment",
   "/compare/rankbreeze-pricing/": "compare-rankbreeze-pricing-depth.fragment",
-  "/compare/beds24-pricing/": "compare-beds24-pricing-depth.fragment"
+  "/compare/beds24-pricing/": "compare-beds24-pricing-depth.fragment",
+  "/compare/hometogo-pricing/": "compare-hometogo-pricing-depth.fragment",
+  "/compare/hospitable-pricing/": "compare-hospitable-pricing-depth.fragment",
+  "/compare/itrip-pricing/": "compare-itrip-pricing-depth.fragment"
 }
