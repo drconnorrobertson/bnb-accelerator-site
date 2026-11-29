@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Currency and Rounding Before Switching Airbnb Pricing Tools | BNB Accelerator</title>
+<meta name="description" content="Check whether the pricing tool, connected system, and guest checkout display rates in the expected currency.">
+<link rel="canonical" href="https://www.bnbaccelerator.com/blog/airbnb-pricing-currency-round-trip/">
+<link rel="stylesheet" href="/assets/style.min.css?v=27a25aec">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Test Currency and Rounding Before Switching Airbnb Pricing Tools","description":"Check whether the pricing tool, connected system, and guest checkout display rates in the expected currency.","mainEntityOfPage":"https://www.bnbaccelerator.com/blog/airbnb-pricing-currency-round-trip/","datePublished":"2026-11-28","publisher":{"@type":"Organization","name":"BNB Accelerator"}}</script>
+</head>
+<body>
+<main class="container" style="max-width:48rem;margin:2rem auto;padding-inline:1rem">
+<nav aria-label="Resources"><a href="/blog/airbnb-pricing-tool-test/">Airbnb pricing tool test worksheet</a></nav>
+<article><h1>Test Currency and Rounding Before Switching Airbnb Pricing Tools</h1><p>Check whether the pricing tool, connected system, and guest checkout display rates in the expected currency.</p>
+<p>Choose an unbooked test date. Write down the listing currency, the currency of the value sent by the tool, and the storefront currency before comparing the amounts. Capture an explicit currency code at every step so two displays using the same currency symbol are distinguishable.</p><h2>Work through a sample comparison</h2><p>A fictional listing is configured in CAD. The tool reports CAD 150.40 and the receiving calendar displays CAD 150. Test whether the receiving system stores CAD 150.40 or rounds the stored value. A guest view in USD answers a separate question. Record the displayed amount and currency alongside the undiscounted calendar rate, date and guest count.</p><h2>Define a pass condition before writing rates</h2><ol><li>Use a date without a promotion and record the pre-test rate for rollback.</li><li>Check the value and currency in the tool and receiving calendar. Write down the expected precision.</li><li>Check a guest quote in the listing currency if available. Record any alternate display currency separately.</li><li>Stop the rollout if the receiving system treats the amount as a different currency or applies undocumented rounding that breaches your expected rate floor.</li></ol>
+<p><a href="/blog/airbnb-pricing-tool-test/">Return to the pricing tool worksheet to record the results</a>.</p>
+</article>
+</main>
+</body>
+</html>
