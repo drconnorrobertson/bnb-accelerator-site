@@ -7,6 +7,11 @@ from buyer_intent import PAGES, REVIEWED
 from refresh_buyer_evidence import save
 
 ROOT = Path(__file__).resolve().parents[1]
+PRICING_GUIDE_REVISIONS = {
+    '/blog/airbnb-dynamic-pricing-tools/': '2026-11-29',
+    '/blog/airbnb-pricing-tool-test/': '2026-11-29',
+    '/blog/airbnb-pricing-tool-rollback-plan/': '2026-11-29',
+}
 
 
 def main():
@@ -18,6 +23,13 @@ def main():
             block = match.group()
             location = re.search(r'<loc>(.*?)</loc>', block).group(1)
             route = location.removeprefix(tpl.SITE)
+            revision = PRICING_GUIDE_REVISIONS.get(route)
+            if revision:
+                published = re.search(r'<lastmod>(.*?)</lastmod>', block)
+                if published:
+                    date = max(published[1], revision)
+                    return block[:published.start(1)] + date + block[published.end(1):]
+                return block.replace('</loc>', f'</loc><lastmod>{revision}</lastmod>', 1)
             return re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{REVIEWED}</lastmod>', block) if route in PAGES else block
         path.write_text(re.sub(r'<url>.*?</url>', stamp, path.read_text(), flags=re.S))
     print(f'Buyer-intent cohort: {len(PAGES)} existing routes refreshed; no new routes.')
