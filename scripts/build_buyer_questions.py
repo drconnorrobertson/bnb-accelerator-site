@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-insurance-do-i-need-before-buying-a-tiny-home-as-a-vacation-rental/": "2026-11-29",
+    BASE + "what-rental-restrictions-should-i-check-before-buying-a-tiny-home-for-airbnb/": "2026-11-29",
+    BASE + "how-do-i-estimate-airbnb-revenue-for-a-tiny-home/": "2026-11-29",
     BASE + "what-insurance-do-i-need-before-buying-a-beachfront-condo-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-insurance-do-i-need-before-buying-a-downtown-condo-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-insurance-do-i-need-before-buying-a-desert-casita-as-a-vacation-rental/": "2026-11-29",
