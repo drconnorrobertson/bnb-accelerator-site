@@ -309,5 +309,8 @@
   "/short-term-rental-questions/buying/how-do-i-verify-a-sellers-short-term-rental-permit-number/": "buyer-seller-permit-number-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-check-whether-all-advertised-bedrooms-are-permitted/": "buyer-advertised-bedroom-permits-depth.fragment",
   "/short-term-rental-questions/buying/what-happens-if-my-purchase-closes-before-my-vacation-rental-permit-is-approved/": "buyer-permit-closes-before-approval-depth.fragment",
-  "/short-term-rental-questions/buying/how-do-i-protect-my-deposit-if-a-vacation-rental-permit-cannot-transfer/": "buyer-permit-deposit-protection-depth.fragment"
+  "/short-term-rental-questions/buying/how-do-i-protect-my-deposit-if-a-vacation-rental-permit-cannot-transfer/": "buyer-permit-deposit-protection-depth.fragment",
+  "/short-term-rental-questions/buying/how-to-get-a-short-term-rental-permit/": "buyer-get-str-permit-depth.fragment",
+  "/short-term-rental-questions/buying/what-should-i-do-if-a-vacation-rental-permit-is-waitlisted/": "buyer-permit-waitlist-depth.fragment",
+  "/short-term-rental-questions/buying/do-i-need-a-local-manager-to-qualify-for-a-vacation-rental-permit/": "buyer-local-manager-permit-depth.fragment"
 }

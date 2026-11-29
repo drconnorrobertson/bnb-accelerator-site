@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-to-get-a-short-term-rental-permit/": "2026-11-29",
+    BASE + "what-should-i-do-if-a-vacation-rental-permit-is-waitlisted/": "2026-11-29",
+    BASE + "do-i-need-a-local-manager-to-qualify-for-a-vacation-rental-permit/": "2026-11-29",
     BASE + "how-do-i-verify-a-sellers-short-term-rental-permit-number/": "2026-11-29",
     BASE + "how-do-i-check-whether-all-advertised-bedrooms-are-permitted/": "2026-11-29",
     BASE + "what-happens-if-my-purchase-closes-before-my-vacation-rental-permit-is-approved/": "2026-11-29",
