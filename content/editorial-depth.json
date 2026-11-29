@@ -249,5 +249,9 @@
   "/compare/airdna-pricing/": "compare-airdna-pricing-depth.fragment",
   "/compare/whimstay-pricing/": "compare-whimstay-pricing-depth.fragment",
   "/compare/techvestor-pricing/": "compare-techvestor-pricing-depth.fragment",
-  "/compare/akia-pricing/": "compare-akia-pricing-depth.fragment"
+  "/compare/akia-pricing/": "compare-akia-pricing-depth.fragment",
+  "/compare/dpgo-pricing/": "compare-dpgo-pricing-depth.fragment",
+  "/compare/biggerpockets-pricing/": "compare-biggerpockets-pricing-depth.fragment",
+  "/compare/rankbreeze-pricing/": "compare-rankbreeze-pricing-depth.fragment",
+  "/compare/beds24-pricing/": "compare-beds24-pricing-depth.fragment"
 }
