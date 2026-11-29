@@ -33,6 +33,27 @@ def apply(target):
   assert '</main>' in html, source
   section = f'<section class="section-sm"><div class="wrap wrap-narrow"><h2>Check the provider costs</h2><p><a href="{route}">{label}</a></p></div></section>'
   source.write_text(html.replace('</main>', section + '</main>', 1))
+ directory_route = '/compare/provider-directory/'
+ directory = target / directory_route.strip('/') / 'index.html'
+ directory_html = directory.read_text()
+ for _, provider, _ in comparisons:
+  pricing_route = f'/compare/{provider}-pricing/'
+  alternatives_route = f'/compare/alternatives-to-{provider}/'
+  pricing_item = rf'(href="{pricing_route}">[^<]+</a>)(</li>)'
+  directory_html, count = re.subn(
+   pricing_item, rf'\1 · <a href="{alternatives_route}">Compare alternatives</a>\2',
+   directory_html, count=1,
+  )
+  assert count == 1, pricing_route
+  for route in (pricing_route, alternatives_route):
+   page = target / route.strip('/') / 'index.html'
+   html = page.read_text()
+   if f'href="{directory_route}"' in html:
+    continue
+   assert '</main>' in html, page
+   link = f'<section class="section-sm"><div class="wrap wrap-narrow"><p><a href="{directory_route}">Browse the STR provider directory</a></p></div></section>'
+   page.write_text(html.replace('</main>', link + '</main>', 1))
+ directory.write_text(directory_html)
  p=target/'sitemap.xml';s=p.read_text()
  if 'sitemap-providers.xml' not in s:
   close=re.search(r'</(?:\w+:)?sitemapindex>',s).group();prefix='ns0:' if 'ns0:sitemapindex' in s else '';s=s.replace(close,'<'+prefix+'sitemap><'+prefix+'loc>https://www.bnbaccelerator.com/sitemap-providers.xml</'+prefix+'loc></'+prefix+'sitemap>'+close);p.write_text(s)
