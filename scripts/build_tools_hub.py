@@ -64,7 +64,16 @@ def main():
         body += '<section class="tool-group" id="' + key + '" aria-labelledby="' + key + '-title"><h2 id="' + key + '-title">' + esc(title) + '</h2><p>' + esc(intro) + '</p><div class="tool-cards">'
         for slug, title, description in items:
             body += '<article class="tool-card" data-tool-card><h3><a href="/tools/' + slug + '/">' + esc(title) + '</a></h3><p>' + esc(description) + '</p></article>'
-        body += '</div></section>'
+        body += '</div>'
+        if key == 'payments':
+            body += (
+                '<p>Choosing a pricing tool? Compare <a href="/blog/airbnb-dynamic-pricing-tools/#pricing-tool-trial">'
+                'dynamic pricing tools on the same stay dates</a>. Use the '
+                '<a href="/blog/airbnb-pricing-tool-test/">trial worksheet</a> to record published rates and '
+                'minimum stays, and set up a <a href="/blog/airbnb-pricing-tool-rollback-plan/">rollback plan</a> '
+                'before enabling a new calendar sync.</p>'
+            )
+        body += '</section>'
     body += '''</div><p id="tool-search-empty" hidden>No calculator matches that search. Try a shorter task name, or clear the search to browse all tools.</p></section>
 <section class="section bg-alt"><div class="wrap wrap-narrow"><h2>Use the same evidence behind every number</h2><p>These tools organize your inputs; they do not verify a property, predict a return or replace professional review. Use the same dates and definitions when comparing results, and keep forecasts separate from collected revenue.</p><ol><li>Record the source and period for revenue, expenses and available nights.</li><li>Use current lender estimates and written vendor quotes in the purchase budget.</li><li>Reconcile platform statements with bank deposits before treating a payout as profit.</li><li>Keep cash reserves and unresolved assumptions visible in the downside case.</li></ol><p>Continue with <a href="/revenue-projections/">the revenue evidence guide</a>, the <a href="/answers/what-is-revpar/#revpar-calculator">RevPAR formula and calculator</a>, or <a href="/resources/str-investor-library/">the investor resource library</a>.</p><h2>Want help evaluating an acquisition?</h2><p>Bring your purchase budget, property details and unanswered questions. Review the <a href="/pricing/">service fee and scope</a> before deciding which work you want help with.</p><p><a class="btn btn-primary" href="/apply/">Discuss your STR purchase</a></p></div></section></main>'''
 
