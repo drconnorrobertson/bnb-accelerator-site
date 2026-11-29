@@ -371,5 +371,8 @@
   "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-duplex/": "buyer-duplex-revenue-depth.fragment",
   "/short-term-rental-questions/buying/can-i-use-a-dscr-loan-to-buy-a-duplex-as-a-short-term-rental/": "buyer-duplex-dscr-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-find-reliable-revenue-comps-before-buying-a-duplex-as-a-vacation-rental/": "buyer-duplex-revenue-comps-depth.fragment",
-  "/short-term-rental-questions/buying/what-operating-expenses-should-i-budget-for-when-buying-a-duplex-for-airbnb/": "buyer-duplex-operating-expenses-depth.fragment"
+  "/short-term-rental-questions/buying/what-operating-expenses-should-i-budget-for-when-buying-a-duplex-for-airbnb/": "buyer-duplex-operating-expenses-depth.fragment",
+  "/short-term-rental-questions/buying/is-a-duplex-a-good-airbnb-investment/": "buyer-duplex-investment-depth.fragment",
+  "/short-term-rental-questions/buying/what-rental-restrictions-should-i-check-before-buying-a-beachfront-condo-for-airbnb/": "buyer-beachfront-condo-rental-restrictions-depth.fragment",
+  "/short-term-rental-questions/buying/how-do-i-estimate-airbnb-revenue-for-a-beachfront-condo/": "buyer-beachfront-condo-revenue-depth.fragment"
 }
