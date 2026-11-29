@@ -25,6 +25,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-use-a-dscr-loan-to-buy-a-tiny-home-as-a-short-term-rental/": "2026-11-29",
+    BASE + "is-a-tiny-home-a-good-airbnb-investment/": "2026-11-29",
+    BASE + "how-do-i-estimate-airbnb-revenue-for-a-mountain-cabin/": "2026-11-29",
     BASE + "can-i-use-a-dscr-loan-to-buy-a-glamping-property-as-a-short-term-rental/": "2026-11-29",
     BASE + "how-do-i-find-reliable-revenue-comps-before-buying-a-tiny-home-as-a-vacation-rental/": "2026-11-29",
     BASE + "what-operating-expenses-should-i-budget-for-when-buying-a-tiny-home-for-airbnb/": "2026-11-29",
