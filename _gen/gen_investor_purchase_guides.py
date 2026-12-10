@@ -10,6 +10,7 @@ from __future__ import annotations
 import html
 import os
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(__file__))
 import tpl
@@ -158,6 +159,14 @@ WORKSHEETS = {
 assert set(WORKSHEETS) == {d[0] for d in DECISIONS}
 
 
+def bridge_financing_supplement(asset_slug: str, decision_slug: str) -> str:
+    if (asset_slug, decision_slug) != ("ski-chalet", "bridge-financing"):
+        return ""
+    content_dir = os.path.join(os.path.dirname(__file__), "..", "content")
+    with open(os.path.join(content_dir, "ski-chalet-bridge-financing.fragment"), encoding="utf-8") as source:
+        return source.read()
+
+
 def esc(value: str) -> str:
     return html.escape(value, quote=True)
 
@@ -176,6 +185,11 @@ def with_article(value: str, capitalized=False) -> str:
 def guide(asset, decision):
     name, asset_slug, fit, revenue, physical, legal, finance, operations, resale = asset
     slug, phrase, question, method, documents, stress, boundary = decision
+    cabin_financing = ""
+    if (asset_slug, slug) == ("mountain-cabin", "conventional-financing"):
+        content_dir = os.path.join(os.path.dirname(__file__), "..", "content")
+        with open(os.path.join(content_dir, "mountain-cabin-conventional-financing.fragment"), encoding="utf-8") as source:
+            cabin_financing = source.read()
     path = f"{BASE}{asset_slug}/{slug}/"
     title = f"{titlecase(name)} STR {titlecase(phrase)} Guide"
     description = f"Buying {with_article(name)}? Check {phrase}, required documents, downside cases and the decision rule before committing capital."
@@ -203,6 +217,10 @@ def guide(asset, decision):
         parent = "/management/"
     else:
         parent = "/underwriting/"
+    supplemental = ""
+    if (asset_slug, slug) == ("duplex", "permit-diligence"):
+        supplement_path = Path(__file__).resolve().parent.parent / "content/duplex-permit-diligence.fragment"
+        supplemental = supplement_path.read_text(encoding="utf-8")
     schema = tpl.graph(tpl.breadcrumb_schema(trail), tpl.ORG_SCHEMA)
     body = f"""
   <section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}
@@ -211,7 +229,7 @@ def guide(asset, decision):
     </div></div></section>
   <section><div class="wrap"><article class="article">
     <p class="lead">{esc(with_article(name, capitalized=True))} can appeal to investors because of {esc(fit)}. Before committing capital, answer this question for the actual address: {esc(question)} The method is to {esc(method[0].lower() + method[1:])}</p>
-    <h2>Make the decision before the deposit is at risk</h2>
+{bridge_financing_supplement(asset_slug, slug)}    <h2>Make the decision before the deposit is at risk</h2>
     <p>{esc(DECISION_NOTES[slug])}</p>
     <h2>What changes for this property</h2>
     <p>{esc(ASSET_NOTES[asset_slug])}</p>
@@ -224,11 +242,11 @@ def guide(asset, decision):
       <li>Written confirmation of {esc(legal)}.</li>
       <li>Financing sensitivity: {esc(finance[0].upper() + finance[1:])}.</li>
     </ul>
-    <h2>Run the downside case</h2>
+{cabin_financing}    <h2>Run the downside case</h2>
     <p><strong>Worksheet:</strong> {esc(WORKSHEETS[slug])}</p>
     <p>{esc(stress)} Keep the original and stressed worksheets side by side. Recalculate cash needed at closing, the first twelve months of cash flow, and the reserve required to survive a delay or repair. If a source is missing, mark that input as unverified rather than filling it with the seller's optimistic estimate.</p>
     <p><strong>Operating exposure to price:</strong> {esc(operations[0].upper() + operations[1:])}. Identify the vendor, fee, start date and backup for each required task. Those costs affect the underwriting and the date of the first rentable night.</p>
-    <h2>Decision rule for the buyer</h2>
+{supplemental}    <h2>Decision rule for the buyer</h2>
     <p>{esc(boundary)} Also test the exit: {esc(resale)}. A business owner should decide whether the property still fits when attention is focused on the primary business; a real estate investor should compare the same capital with the next available deal on a consistent after-reserve basis.</p>
     <p>Use the <a href="{parent}">existing BNB Accelerator guide</a> for the broader method, then bring the address, documents and assumptions to a qualified lender, insurer, attorney, CPA or inspector as appropriate. These pages are decision worksheets, not a representation that any listed property type is available or approved in a given market.</p>
     <div class="callout"><h3>Continue the purchase file</h3><ul>
