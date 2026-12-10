@@ -5,6 +5,7 @@ the reviewed copy. No routes, market averages or real client outcomes are added.
 """
 from decimal import Decimal
 from datetime import date
+from pathlib import Path
 import json
 from buyer_intent_inputs import (FURNISHING, FOURPLEX, CHANDLER_ENTRY,
                                  OCCUPANCY_QUARTERS, fourplex_threshold)
@@ -370,6 +371,8 @@ def curated_payload(path):
     sections = '\n'.join(sections_html([(heading, blocks)]).replace(
         '<div class="table-scroll">', '<div class="table-scroll" role="region" tabindex="0" aria-label="' + tpl.esc(heading) + ' table">')
         for heading, blocks in data['sections'])
+    if path == PRICING:
+        sections += '\n' + Path(__file__).with_name('pricing-buyer-quote.fragment').read_text(encoding='utf-8').rstrip()
     body = f'''<!-- buyer-intent-reviewed:{modified} -->
   <section class="hero hero-page"><div class="wrap">
     {tpl.breadcrumb_html(trail)}
@@ -387,11 +390,13 @@ def curated_payload(path):
 {tpl.cta_band('Review the purchase before committing capital',
              'Bring the property, available cash and unresolved diligence questions to a buyer strategy call.',
              ('/apply/', 'Discuss My STR Purchase'), ('/underwriting/', 'Review the Purchase File'))}'''
-    from pathlib import Path
     authored = Path(__file__).resolve().parent
     if path == COST:
         budget = (authored / 'beach-house-purchase-budget.html').read_text()
         body = body.replace('<h2 id="faq">', budget + '<h2 id="faq">', 1)
+    if path == FURNISH:
+        evidence = (authored / 'beach-house-furnishing-scope.fragment').read_text(encoding='utf-8')
+        body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
     if path == ARIZONA:
         evidence = (authored / 'arizona-purchase-evidence.html').read_text()
         body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)

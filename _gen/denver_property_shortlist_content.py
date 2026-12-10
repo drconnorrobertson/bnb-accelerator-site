@@ -1,0 +1,181 @@
+"""Property-specific buyer content for Denver’s existing shortlist guide."""
+
+DENVER_SHORTLIST = {'lead': 'Start a Denver rental shortlist with how you will live at the address. Compare a primary-residence '
+         'home, a house with an approved accessory dwelling and a property that works under a separately verified '
+         'residential rental plan.',
+ 'sections': [('Screen the buyer’s intended use before building a shortlist',
+               ['For a property inside the City and County of Denver, start with whether you will actually live '
+                'there. Denver’s short-term rental licensing page defines the covered short stays as one to 29 '
+                'days and requires a license to offer them in a primary residence. The city describes this as the '
+                'usual place the person lives and returns to. A buyer who lives elsewhere should drop nightly '
+                'lodging receipts from a Denver residential acquisition case unless the buyer independently '
+                'establishes an appropriate alternative legal use. A seller’s current license, rental listing or '
+                'claimed history is a research lead. Ask the city what the buyer would need to operate the '
+                'dwelling in the way described. <a '
+                'href="https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals">Denver '
+                'short-term rental licensing</a>',
+                'Start a record for each candidate with the complete address, parcel, dwelling unit, legal '
+                'ownership and a plain-language use. Examples include a buyer living in the main home and '
+                'occasionally hosting there, a buyer living in the main home and asking to host in an accessory '
+                'dwelling, and an offsite owner underwriting only a lawful residential lease. Use the same record '
+                'when requesting guidance from licensing, zoning, the lender, insurer and association. If the '
+                'listing only says “Denver area,” establish the relevant city or county first and verify that '
+                'jurisdiction’s current rules. A metro marketing label is insufficient to determine the licensing '
+                'office.',
+                'Have the buyer’s agent or counsel review private restrictions separately from the city’s '
+                'eligibility criteria. Denver’s FAQ notes that associations can prohibit short-term rentals '
+                'through their rules. Ask for the current recorded documents, amendments and any written '
+                'association interpretation of the intended use. Where a home shares a garage, stair or entrance, '
+                'examine the actual rights and whether the proposed guest route is practical. Save any agency or '
+                'association answer with the date and the exact use described. An answer about a different unit, '
+                'owner or length of stay cannot support the buyer’s plan.']),
+              ('Choose among specific property types',
+               ['For a primary-residence house, test how the home works when the owner is present and when it is '
+                'offered during the owner’s eligible absences. Document a practical arrival route, secure owner '
+                'storage, bathrooms available to guests, cleaning scope and the owner’s real travel calendar. '
+                'Prioritize the base home’s suitability and expenses independent of guest revenue. Denver’s FAQ '
+                'says a single short-term rental may include an entire home or one or more bedrooms and describes '
+                'a limitation on hosting separate parties under overlapping contracts. Underwrite the room layout '
+                'and calendar around the actual permitted setup. <a '
+                'href="https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Short-term-rentals/Short-term-rental-FAQ">Denver '
+                'short-term rental FAQ</a>',
+                'For a house with a separate accessory dwelling, ask for the permit and inspection record showing '
+                'the legal accessory dwelling unit and its relationship to the main home. The city FAQ explains '
+                'that the owner or permitted long-term renter who lives in the primary structure may use the '
+                'accessory dwelling for short-term rental, while a person living in the accessory dwelling cannot '
+                'short-term rent the primary structure through that arrangement. Confirm the proposed combination '
+                'with the city at the address before pricing it. Inspect access and physical separation rather '
+                'than presuming that a second address label, kitchen or entrance establishes a legal accessory '
+                'dwelling.',
+                'For a duplex, determine whether the advertised spaces are separate primary dwelling units. '
+                'Denver’s same FAQ distinguishes a duplex from an accessory dwelling arrangement. It explains '
+                'that living in one duplex unit does not make the adjacent dwelling eligible for that resident’s '
+                'short-term rental license. If the buyer intends to live in one unit and rent the other, verify '
+                'and underwrite the second unit using the proposed lawful rental duration and its own '
+                'documentation. Ask for utility separation, access, noise and maintenance terms. A property can '
+                'work as a home with a residential tenant while failing a nightly rental model for the adjacent '
+                'unit.',
+                'For a condo or attached townhouse, obtain the current declaration, rules, building coverage '
+                'details and the owner’s proposed unit insurance. Check lease limits, approvals, guest parking '
+                'and any restrictions on access credentials. Compare association dues, reserve information and '
+                'any owner assessment with the operating forecast. If a seller says the building is '
+                'rental-friendly, ask whether that description refers to residential leases, the city’s '
+                'short-stay category, or an exception recorded for specific units. Use the actual unit and '
+                'proposed use when requesting written confirmation.']),
+              ('Price a fallback independently and verify physical feasibility',
+               ['For an offsite owner or a property that cannot support the buyer’s intended short-stay plan, '
+                'consider whether separately verified residential leasing meets the purchase criteria. Denver’s '
+                'residential rental licensing guidance addresses renting a dwelling for 30 days or more and '
+                'explains its inspection and licensing requirements and specified exceptions. Ask which program '
+                'applies to the actual dwelling and duration. Verify association lease terms, tenant demand, '
+                'expenses and financing assumptions independently. Don’t move nightly revenue into a monthly '
+                'column and call it a fallback. <a '
+                'href="https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Residential-rental-property/Frequently-asked-questions-general">Denver '
+                'residential rental licensing FAQ</a>',
+                'If a seller markets the property as a lodging business, ask for evidence of that specific use '
+                'before treating it as an exception to the primary-residence route. Denver’s FAQ discusses '
+                'separate lodging facility licensing and zoning review for a change in use where lodging is '
+                'allowed. Request a written address-level answer on existing authorization and buyer requirements '
+                'and have qualified professionals assess any change of use, building work or additional '
+                'approvals. A purchase model should assign no nightly rent to a proposed conversion until the '
+                'buyer can support the path and costs.',
+                'At the showing, walk the trip between the street or parking spot and each intended guest space. '
+                'Note stairs, lighting, steps to doors and paths that cross private areas. Request written quotes '
+                'for any required corrections or maintenance. For a main residence and accessory dwelling, '
+                'identify where utility equipment is, which access the owner or vendor needs, and how separate '
+                'guest use affects cleaning and utility budgets. If the home needs substantial work, compare '
+                'initial scope with a similarly priced home already capable of the planned use. Leave potential '
+                'additions or upgrades outside the base forecast until a qualified estimate supports the work and '
+                'timeline.']),
+              ('Compare comparable properties using the buyer’s own calendar',
+               ['Build a comparable set for the lawful use you intend, with similar unit type, guest count, '
+                'parking and purpose of travel. A whole home that is open year-round in a neighboring '
+                'jurisdiction can reveal something about guest demand, while its sellable calendar may differ '
+                'materially from an owner-occupied home. Give the buyer’s expected available dates their own row. '
+                'Remove dates when the owner will occupy the home, when work is expected and when guest access is '
+                'not supported. Ask managers or agents to distinguish actual booked nights, asking rates and '
+                'known owner blocks in comparable records. Then use observed booking and expense records when '
+                'possible rather than assuming all offered nights will sell.',
+                'For a currently advertised property, request the seller’s agreement with its operator and a '
+                'sample of booking statements or payouts, with personal guest details removed. Trace a few '
+                'reservations from stay date through rent, platform fee, refunds and net deposit. Identify when '
+                'the seller used the home and which dates closed for work. Ask what evidence is available for the '
+                'current furnishing or amenity premium and whether the buyer can preserve that condition. Keep '
+                'seller performance separate from the buyer’s own licensed term, calendar and operating '
+                'arrangements.',
+                'Build a calendar for the first year following purchase as well as one representative opened '
+                'year. In the first calendar, show the time needed for condition corrections, insurance and '
+                'approvals. Include the manager that the lender and insurer were asked to evaluate, and confirm '
+                'whether it is willing to take the actual address and setup. Denver’s short-term rental FAQ '
+                'describes providing general manager or local responsible-party information in the application '
+                'and availability for issues while a licensee is away. Include who can respond, when it costs '
+                'extra and how those duties coexist with the buyer’s primary residence. The city’s business tax '
+                'guidance is also a source for address-level reporting and marketplace treatment questions. <a '
+                'href="https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information/Business-Tax-FAQ">Denver '
+                'Treasury business tax FAQ</a>']),
+              ('Compare cash for two feasible use cases',
+               ['Consider a hypothetical buyer who must keep $28,000 untouched out of $175,000 of liquid cash. '
+                'The resulting deployment limit is $147,000. The primary-home candidate needs $102,000 at '
+                'settlement, $12,000 for permitted guest setup and $9,000 for documented initial work, totaling '
+                '$123,000 and leaving $24,000 under the limit. The main-home-plus-accessory-dwelling candidate '
+                'requires $112,000 at settlement, $14,000 for setup and $16,000 for needed work, totaling '
+                '$142,000 and leaving $5,000. Both scenarios assume the buyer can verify the intended use and the '
+                'dollar inputs are invented.',
+                'For household planning, suppose the first property could host on 75 nights the owner will '
+                'actually make available. At 40 percent modeled occupancy of that calendar, it sells 30 nights at '
+                '$175 and generates $5,250 gross. If variable expenses are $58 per sold night and additional '
+                'annual fixed operating costs are $1,700, incremental contribution is $1,810. That contribution '
+                'can reduce household carrying cost in the illustration. It does not establish the buyer’s '
+                'ability to fund the mortgage, taxes or insurance. Verify normal ownership affordability through '
+                'documented personal cash and lending terms, then show the additional hosting costs and operating '
+                'assumptions separately.',
+                'Suppose the accessory dwelling case has 150 modeled available nights after excluding seasonal '
+                'blocks and launch work. At 45 percent modeled occupancy, use 67 whole booked nights '
+                'conservatively. With $155 lodging per sold night and $55 of variable cost, contribution before '
+                'additional fixed expense is $6,700. After $3,600 of added fixed operating expense and reserve '
+                'contribution, incremental cash is $3,100. If a required $8,000 correction increases project '
+                'cost, planned deployment becomes $150,000, exceeding the stated limit by $3,000. Compare the '
+                'marginal cash and extra work with other homes without assuming either dwelling’s rents or '
+                'permissions before the address review.',
+                'Run a shortfall for the first lodging year. If the primary-home candidate sells only 20 nights '
+                'at the same $175 and has the same per-night and fixed costs, the model yields $640 instead of '
+                '$1,810. If the accessory dwelling fails the proposed review, rebuild the forecast under a '
+                'verified alternative rather than using a reduced nightly estimate. A residential lease '
+                'comparison should have its own occupied months, rent, leasing fee, utilities, maintenance, '
+                'downtime and licensing record. Keep each version with the offer file and say which cash flows '
+                'are acceptable even with no lodging income.']),
+              ('Give your agent a shortlist with decision deadlines',
+               ['Bring your agent two addresses, the maximum cash you will commit and the exact use to verify on '
+                'each. Ask for property records, association documents and vendor access before the applicable '
+                'offer deadlines. Give counsel any unresolved permit or contract issue and ask what conditions or '
+                'timing choices are actually available. Establish a cash budget independently of the price filter '
+                'and use the <a href="/tools/first-str-purchase-budget/">first-STR purchase budget tool</a> to '
+                'organize the obvious cost categories. Give the insurer the actual operator and room '
+                'configuration. Note which evidence would change the purchase price or remove a candidate '
+                'altogether.',
+                'Finish with a dated go, hold or decline decision. Advance a candidate only when the local use '
+                'and association status are supported, the necessary work has written estimates and the property '
+                'works in the household’s downside case. Hold when a specific authority or specialist can resolve '
+                'a material unknown within the buyer’s timeline. If the candidate requires an offsite buyer to '
+                'host nightly under the city’s primary-residence license simply to make the numbers work, remove '
+                'that assumption before proceeding. Save the comparison and the date of the agency response so '
+                'the team can recheck changes before the owner begins hosting.',
+                'Before handing the file to the operator, prepare a plain description of which entrances guests '
+                'use, which rooms are available and who receives inquiries when the owner is away. Check whether '
+                'the original forecast assumed the owner was away on a long weekend that the household will '
+                'actually need. Reconcile future owner stays against the revised booking calendar before '
+                'advertising dates. If an inspector finds the space cannot be used as planned, document the '
+                'alternative and ask whether the original purchase still fits the budget. The first comparison is '
+                'useful when another person can see which specific inspection, permit response or cash constraint '
+                'decided between two otherwise similar homes.'])],
+ 'faqs': [('What Denver properties should a short-term rental buyer shortlist?',
+           'Start with a genuine primary residence or an address where the exact arrangement is verified with '
+           'Denver. Compare legal unit type, owner occupancy plans, written association limits and household '
+           'affordability.'),
+          ('Can I live in one Denver duplex unit and short-term rent the other?',
+           'Denver’s FAQ says that each duplex unit is a separate primary dwelling, so living in one does not '
+           'qualify the adjacent unit under the resident’s short-term rental license. Ask the city about the '
+           'specific address and consider separately verified residential leasing.'),
+          ('How do I review a Denver property with an accessory dwelling?',
+           'Verify the approved unit type, confirm your intended occupancy and rental arrangement with the city, '
+           'then price condition, access, operating costs and buyer cash before making an offer.')]}

@@ -238,11 +238,15 @@ def render(title, desc, path, lead, sections, related, hub=False):
     trail = [('Home','/'),('Buy a Short-Term Rental',BASE)]
     if not hub: trail.append((title,path))
     links = ''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in related)
+    walkthrough_detail = ''
+    if path == BASE + 'final-walkthrough-checklist/':
+        fragment = Path(__file__).resolve().parent.parent / 'content/final-walkthrough-condition-and-funding.fragment'
+        walkthrough_detail = fragment.read_text(encoding='utf-8')
     body = f'''<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner"><span class="eyebrow">STR buyer workbook</span><h1>{title}</h1><div class="article-meta">Published September 26, 2026</div></div></div></section>
 <section><div class="wrap"><article class="article"><p class="lead">{lead}</p>
 <div class="callout"><p>Have a property or purchase budget in mind? <a href="/apply/">Book a call</a> to discuss your acquisition plan.</p></div>
 {sections_html(sections)}
-<h2>Continue your purchase research</h2><ul>{links}</ul>
+{walkthrough_detail}<h2>Continue your purchase research</h2><ul>{links}</ul>
 <p>Prepared by BNB Accelerator. These worksheets support a purchase discussion and do not replace property-specific legal, lending, insurance, tax or inspection advice. Examples are hypothetical and do not promise investment results.</p>
 </article></div></section>
 {tpl.cta_band('Build a clearer plan before you buy','Discuss your budget, target property, open questions and next acquisition steps.',('/apply/','Book a Call'),(BASE,'Explore the Buyer Workbook'))}'''

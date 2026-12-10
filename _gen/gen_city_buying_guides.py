@@ -49,6 +49,12 @@ def render(row):
     slug, city, state, primary, alternative, third, checks = row
     place = f'{city}, {state}'
     path = f'/markets/{slug}/best-short-term-rentals/'
+    # Preserve the checked-in Nashville property shortlist in a manual regeneration.
+    if slug == 'nashville':
+        editorial_file = os.path.join(os.path.dirname(__file__), '..', path.lstrip('/'), 'index.html')
+        if os.path.isfile(editorial_file):
+            with open(editorial_file, encoding='utf-8') as editorial:
+                return editorial.read()
     parent = f'/markets/{slug}/'
     trail = [('Home', '/'), ('Markets', '/markets/'), (city, parent), ('Best STR property types', path)]
     faqs = [
@@ -77,6 +83,13 @@ def render(row):
             f'If you already have a {city} listing, bring its address, asking price, revenue history and your capital constraints to <a href="/apply/">the BNB Accelerator booking calendar</a>. The team can discuss the buy box, underwriting, sourcing and launch coordination. You approve the property and offer; licensed local professionals handle regulated representation and advice.',
         ]),
     ]
+    lead = f'For a short-term rental purchase in {tpl.esc(place)}, compare {tpl.esc(primary)}, {tpl.esc(alternative)} and {tpl.esc(third)}. Verify address-level operating rules and month-by-month cash flow before treating any property as a good deal.'
+    if slug == 'denver':
+        from denver_property_shortlist_content import DENVER_SHORTLIST
+
+        lead = DENVER_SHORTLIST['lead']
+        sections = DENVER_SHORTLIST['sections']
+        faqs = DENVER_SHORTLIST['faqs']
     body = f'''<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner">
       <span class="eyebrow">{tpl.esc(place)} buyer guide</span>
       <h1>Best Short-Term Rentals to Buy in {tpl.esc(city)}</h1>
@@ -84,7 +97,7 @@ def render(row):
       <div class="btn-row"><a class="btn btn-accent btn-lg" href="/apply/">Review a {tpl.esc(city)} deal</a><a class="btn btn-ghost-light btn-lg" href="{parent}">Market analysis</a></div>
     </div></div></section>
     <section><div class="wrap"><article class="article">
-      <p class="lead speakable-answer">For a short-term rental purchase in {tpl.esc(place)}, compare {tpl.esc(primary)}, {tpl.esc(alternative)} and {tpl.esc(third)}. Verify address-level operating rules and month-by-month cash flow before treating any property as a good deal.</p>
+      <p class="lead speakable-answer">{lead}</p>
       {sections_html(sections)}
       <div class="callout"><h3>Research the market and the purchase</h3><ul>
         <li><a href="{parent}#market-analysis">Analyze the {tpl.esc(city)} market</a></li>
@@ -105,6 +118,12 @@ def render_agent(row):
     slug, city, state, primary, alternative, third, checks = row
     place = f'{city}, {state}'
     path = f'/markets/{slug}/airbnb-real-estate-agent/'
+    # Preserve the checked-in Tobyhanna agent guide in a manual regeneration.
+    if slug == 'tobyhanna':
+        editorial_file = os.path.join(os.path.dirname(__file__), '..', path.lstrip('/'), 'index.html')
+        if os.path.isfile(editorial_file):
+            with open(editorial_file, encoding='utf-8') as editorial:
+                return editorial.read()
     parent = f'/markets/{slug}/'
     guide = f'/markets/{slug}/best-short-term-rentals/'
     trail = [('Home', '/'), ('Markets', '/markets/'), (city, parent), ('STR buyer agent', path)]
@@ -162,5 +181,9 @@ if __name__ == '__main__':
     for row in ROWS:
         slug = row[0]
         write(f'/markets/{slug}/best-short-term-rentals/', render(row))
-        write(f'/markets/{slug}/airbnb-real-estate-agent/', render_agent(row))
+        agent_route = f'/markets/{slug}/airbnb-real-estate-agent/'
+        # Preserve the checked-in Nashville editorial guide in a manual regeneration.
+        editorial_file = os.path.join(os.path.dirname(__file__), '..', agent_route.lstrip('/'), 'index.html')
+        if slug != 'nashville' or not os.path.isfile(editorial_file):
+            write(agent_route, render_agent(row))
     print(f'Generated {len(ROWS)} city buying guides and {len(ROWS)} agent guides')
