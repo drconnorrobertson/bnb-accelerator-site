@@ -182,6 +182,13 @@ def with_article(value: str, capitalized=False) -> str:
     return f"{article} {value}"
 
 
+def furnishing_opening_supplement(asset_slug: str, decision_slug: str) -> str:
+    if decision_slug != 'furnishing-budget':
+        return ''
+    fragment = Path(__file__).with_name('furnishing-guides') / f'{asset_slug}.fragment'
+    return fragment.read_text(encoding='utf-8') if fragment.is_file() else ''
+
+
 def guide(asset, decision):
     name, asset_slug, fit, revenue, physical, legal, finance, operations, resale = asset
     slug, phrase, question, method, documents, stress, boundary = decision
@@ -191,6 +198,10 @@ def guide(asset, decision):
         with open(os.path.join(content_dir, "mountain-cabin-conventional-financing.fragment"), encoding="utf-8") as source:
             cabin_financing = source.read()
     path = f"{BASE}{asset_slug}/{slug}/"
+    if (asset_slug, slug) == ("ski-chalet", "furnishing-budget"):
+        editorial_file = Path(__file__).resolve().parents[1] / path.lstrip("/") / "index.html"
+        if editorial_file.is_file():
+            return path, editorial_file.read_text(encoding="utf-8")
     title = f"{titlecase(name)} STR {titlecase(phrase)} Guide"
     description = f"Buying {with_article(name)}? Check {phrase}, required documents, downside cases and the decision rule before committing capital."
     trail = [("Home", "/"), ("Guides", "/guides/"), ("STR investor guides", BASE), (title, path)]
@@ -206,6 +217,10 @@ def guide(asset, decision):
         (f"{BASE}{previous_asset[1]}/{slug}/", f"{titlecase(phrase)} for {with_article(previous_asset[0])}"),
         (f"{BASE}{next_asset[1]}/{slug}/", f"{titlecase(phrase)} for {with_article(next_asset[0])}"),
     ]
+    lake_house_furnishing = ""
+    if (asset_slug, slug) == ("lake-house", "furnishing-budget"):
+        fragment_path = Path(__file__).resolve().parent.parent / "content/lake-house-furnishing-budget.fragment"
+        lake_house_furnishing = fragment_path.read_text(encoding="utf-8")
     related_html = "\n".join(
         f'      <li><a href="{url}">{esc(label)}</a></li>' for url, label in related
     )
@@ -221,6 +236,9 @@ def guide(asset, decision):
     if (asset_slug, slug) == ("duplex", "permit-diligence"):
         supplement_path = Path(__file__).resolve().parent.parent / "content/duplex-permit-diligence.fragment"
         supplemental = supplement_path.read_text(encoding="utf-8")
+    if (asset_slug, slug) == ("mountain-cabin", "furnishing-budget"):
+        supplement_path = Path(__file__).resolve().parent.parent / "content/mountain-cabin-furnishing-budget.fragment"
+        supplemental = supplement_path.read_text(encoding="utf-8")
     schema = tpl.graph(tpl.breadcrumb_schema(trail), tpl.ORG_SCHEMA)
     body = f"""
   <section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}
@@ -229,27 +247,27 @@ def guide(asset, decision):
     </div></div></section>
   <section><div class="wrap"><article class="article">
     <p class="lead">{esc(with_article(name, capitalized=True))} can appeal to investors because of {esc(fit)}. Before committing capital, answer this question for the actual address: {esc(question)} The method is to {esc(method[0].lower() + method[1:])}</p>
-{bridge_financing_supplement(asset_slug, slug)}    <h2>Make the decision before the deposit is at risk</h2>
+{furnishing_opening_supplement(asset_slug, slug)}{bridge_financing_supplement(asset_slug, slug)}    <h2>Make the decision before the deposit is at risk</h2>
     <p>{esc(DECISION_NOTES[slug])}</p>
     <h2>What changes for this property</h2>
     <p>{esc(ASSET_NOTES[asset_slug])}</p>
     <p>The revenue case should {esc(revenue)}. Record the source, the period covered and any owner-blocked nights beside the forecast.</p>
     <p>The physical file should address {esc(physical)}. The legal and insurance file should address {esc(legal)}. A favorable answer on one does not repair an unsupported answer on the other. Obtain written, address-specific evidence before letting the contract's protection expire.</p>
-    <h2>Documents to request</h2>
+{(Path(__file__).resolve().parent.parent / 'content/desert-home-furnishing-budget.fragment').read_text(encoding='utf-8') if (asset_slug, slug) == ('desert-home', 'furnishing-budget') else ''}    <h2>Documents to request</h2>
     <ul>
       <li>{esc(documents.capitalize())}.</li>
       <li>Property-specific records for {esc(physical)}.</li>
       <li>Written confirmation of {esc(legal)}.</li>
       <li>Financing sensitivity: {esc(finance[0].upper() + finance[1:])}.</li>
     </ul>
-{cabin_financing}    <h2>Run the downside case</h2>
+{(Path(__file__).resolve().parents[1] / 'content' / 'historic-home-furnishing-budget.fragment').read_text(encoding='utf-8') if path == '/guides/str-investment/historic-home/furnishing-budget/' else ''}{cabin_financing}    <h2>Run the downside case</h2>
     <p><strong>Worksheet:</strong> {esc(WORKSHEETS[slug])}</p>
     <p>{esc(stress)} Keep the original and stressed worksheets side by side. Recalculate cash needed at closing, the first twelve months of cash flow, and the reserve required to survive a delay or repair. If a source is missing, mark that input as unverified rather than filling it with the seller's optimistic estimate.</p>
     <p><strong>Operating exposure to price:</strong> {esc(operations[0].upper() + operations[1:])}. Identify the vendor, fee, start date and backup for each required task. Those costs affect the underwriting and the date of the first rentable night.</p>
 {supplemental}    <h2>Decision rule for the buyer</h2>
     <p>{esc(boundary)} Also test the exit: {esc(resale)}. A business owner should decide whether the property still fits when attention is focused on the primary business; a real estate investor should compare the same capital with the next available deal on a consistent after-reserve basis.</p>
     <p>Use the <a href="{parent}">existing BNB Accelerator guide</a> for the broader method, then bring the address, documents and assumptions to a qualified lender, insurer, attorney, CPA or inspector as appropriate. These pages are decision worksheets, not a representation that any listed property type is available or approved in a given market.</p>
-    <div class="callout"><h3>Continue the purchase file</h3><ul>
+{lake_house_furnishing}    <div class="callout"><h3>Continue the purchase file</h3><ul>
 {related_html}
       <li><a href="{BASE}">Browse all investor decision guides</a></li>
     </ul></div>
@@ -258,6 +276,10 @@ def guide(asset, decision):
   {tpl.cta_band("Want help screening the acquisition?", "BNB Accelerator sources and underwrites short-term-rental purchases for business owners and real estate investors.", ("/apply/", "Apply for a Call"), ("/case-studies/", "See Client Results"))}
 """
     body = "\n".join(line.rstrip() for line in body.split("\n"))
+    if path == '/guides/str-investment/duplex/furnishing-budget/':
+        evidence = Path(__file__).with_name('duplex-furnishing-opening-budget.fragment').read_text(encoding='utf-8')
+        heading = '<h2>Decision rule for the buyer</h2>'
+        body = body.replace(heading, evidence + heading, 1)
     return path, tpl.page(title=f"{title} | BNB Accelerator", description=description,
                           path=path, body=body, extra_schema=schema, active="/blog/")
 
@@ -299,9 +321,18 @@ def main():
     for asset in ASSETS:
         for decision in DECISIONS:
             path, page = guide(asset, decision)
+            if path == '/guides/str-investment/a-frame-cabin/furnishing-budget/':
+                evidence = Path(__file__).with_name('a-frame-furnishing-clearances.fragment').read_text(encoding='utf-8')
+                heading = '<h2>Decision rule for the buyer</h2>'
+                page = page.replace(heading, evidence + heading, 1)
             if path in paths:
                 raise RuntimeError(f"duplicate guide: {path}")
             paths.add(path)
+            # Preserve the checked-in condo furnishing guide during manual regeneration.
+            if path == '/guides/str-investment/urban-condo/furnishing-budget/':
+                editorial_file = Path(__file__).resolve().parents[1] / path.lstrip('/') / 'index.html'
+                if editorial_file.is_file():
+                    continue
             write(path, page)
     write(BASE, hub())
     print(f"investor guides: {len(paths)} decision pages plus hub")

@@ -165,6 +165,10 @@ def post_for(system, lens):
         from septic_operations_content import SEPTIC_OPERATIONS
 
         post.update(SEPTIC_OPERATIONS)
+    elif page_slug == "game-room-inspection-short-term-rental":
+        from game_room_inspection_content import GAME_ROOM_INSPECTION
+
+        post.update(GAME_ROOM_INSPECTION)
     return post
 
 

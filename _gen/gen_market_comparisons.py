@@ -7,6 +7,7 @@ the underlying market guides. Ranges are editorial estimates, not forecasts.
 """
 import itertools
 import json
+from pathlib import Path
 import os
 import re
 import sys
@@ -117,6 +118,9 @@ def comparison_page(a, b, related):
         f'<li><a href="/compare/markets/{x}-vs-{y}/">{tpl.esc(MARKETS[x]["name"])} vs {tpl.esc(MARKETS[y]["name"])}</a></li>'
         for x, y in related[:4]
     )
+    buyer_comparison = ""
+    if slug == "cape-coral-vs-nashville":
+        buyer_comparison = (Path(__file__).resolve().parent.parent / "content/cape-coral-nashville-buyer-comparison.fragment").read_text(encoding="utf-8")
     body = f"""
   <section class="hero hero-page"><div class="wrap">
     {tpl.breadcrumb_html(trail)}
@@ -140,7 +144,7 @@ def comparison_page(a, b, related):
     <h3>Property-level checks</h3><ul><li><strong>{tpl.esc(na)}:</strong> {tpl.esc(THEMES[a][1])}</li><li><strong>{tpl.esc(nb)}:</strong> {tpl.esc(THEMES[b][1])}</li></ul>
     <p>For either market, confirm permit eligibility, HOA or building rules, comparable listing quality and a written cost estimate for the property under consideration. Market averages cannot substitute for those checks.</p>
   </div></section>
-  <section class="section-sm bg-alt"><div class="wrap wrap-narrow"><h2>Continue comparing</h2><ul>{related_html}</ul><p><a href="/compare/markets/">Browse all market comparisons</a> · <a href="/tools/str-revenue-calculator/">Model a specific property</a></p></div></section>
+{buyer_comparison}  <section class="section-sm bg-alt"><div class="wrap wrap-narrow"><h2>Continue comparing</h2><ul>{related_html}</ul><p><a href="/compare/markets/">Browse all market comparisons</a> · <a href="/tools/str-revenue-calculator/">Model a specific property</a></p></div></section>
 {tpl.cta_band("Need help choosing a market?", "Bring a real budget and purchase brief. We can discuss which markets fit and which assumptions need checking.", primary=("/apply/", "Discuss your search"), secondary=("/markets/", "Explore markets"))}
 """
     schema = tpl.graph(tpl.breadcrumb_schema(trail), tpl.ORG_SCHEMA) + "\n" + tpl.article_schema(title, description, tpl.SITE + path, PUBLISHED, section="Market comparison")

@@ -221,7 +221,7 @@ def make_post(i, row):
         for n, item in enumerate(evidence_items)
     ]
     angle_note = ANGLE_NOTES[i % len(ANGLE_NOTES)]
-    return {
+    post = {
         "slug": slug,
         "title": title,
         "title_tag": f"{title} | BNB Accelerator",
@@ -275,6 +275,12 @@ def make_post(i, row):
         "cta_h": "Want the property screened before you commit?",
         "cta_p": "BNB Accelerator sources and underwrites short-term-rental acquisitions for high-income buyers. Apply for a strategy call to see whether the process fits.",
     }
+
+    if slug == "lodging-tax-platform-reconciliation":
+        from lodging_tax_platform_content import LODGING_TAX_RECONCILIATION
+
+        post.update(LODGING_TAX_RECONCILIATION)
+    return post
 
 
 def main():
