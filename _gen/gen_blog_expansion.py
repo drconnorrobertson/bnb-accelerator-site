@@ -11,7 +11,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from blog import build
+from blog import ROOT, build
 
 DATE = "2026-09-22"
 
@@ -147,7 +147,7 @@ def post_for(system, lens):
         (f"What should an STR buyer inspect about {label}?", f"Start with {evidence}. Then confirm legal use, insurer acceptance, remaining life, vendor coverage and the consequence of {failure}."),
         (f"How should an Airbnb operator manage {label}?", f"The operating baseline is {operations}. Put the check, proof, escalation path and guest communication in the property SOP before launch."),
     ]
-    return dict(
+    post = dict(
         slug=page_slug, title=h1, h1=h1,
         title_tag=f"{h1} | STR Owner Guide",
         description=description, category=lens["category"], date=DATE,
@@ -161,8 +161,26 @@ def post_for(system, lens):
         ],
     )
 
+    if page_slug == "septic-system-operations-short-term-rental":
+        from septic_operations_content import SEPTIC_OPERATIONS
+
+        post.update(SEPTIC_OPERATIONS)
+    return post
+
 
 if __name__ == "__main__":
     posts = [post_for(system, lens) for system in SYSTEMS for lens in LENSES]
     assert len(posts) == 243
-    build(posts)
+    # Retain reviewed articles stored directly in the site source.
+    edited_slugs = {
+        "ev-charger-inspection-short-term-rental",
+        "grill-inspection-short-term-rental",
+        "internet-operations-short-term-rental",
+        "roof-repair-replace-short-term-rental",
+        "security-cameras-inspection-short-term-rental",
+    }
+    build([
+        post for post in posts
+        if post["slug"] not in edited_slugs
+        or not os.path.isfile(os.path.join(ROOT, "blog", post["slug"], "index.html"))
+    ])
