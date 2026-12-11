@@ -50,7 +50,7 @@ def main():
   n=ET.SubElement(r,'{http://www.sitemaps.org/schemas/sitemap/0.9}url');ET.SubElement(n,'{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text=SITE+route;ET.SubElement(n,'{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod').text=DATE
  if SITE+HUB in existing:
   n=existing[SITE+HUB].find('{*}lastmod')
-  if n is not None:n.text=DATE
+  if n is not None:n.text=max(n.text or DATE, DATE)
  tree.write(sm,encoding='utf-8',xml_declaration=True)
  print(json.dumps({'buyerVerificationGuides':len(guides),'hubCards':22,'navigationPages':page_count,'date':DATE}))
 if __name__=='__main__':main()
