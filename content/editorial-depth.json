@@ -1,4 +1,5 @@
 {
+  "/scenarios/bend-or/": "bend-or-address-and-seasonality.fragment",
   "/scenarios/bend-or/premium-cabin/cash-flow/": "bend-premium-cabin-cash-flow-depth.fragment",
   "/scenarios/bend-or/premium-cabin/revenue-growth/": "bend-premium-cabin-revenue-growth.fragment",
   "/scenarios/lake-tahoe-ca/": "lake-tahoe-ca-address-and-seasonality.fragment",
