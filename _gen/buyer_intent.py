@@ -107,7 +107,7 @@ PAGES = {
         title='Fourplex Break-Even Occupancy: Unit-Night Math | BNB Accelerator',
         h1='How do you calculate break-even occupancy for a fourplex STR?',
         description='Calculate fourplex STR break-even from paid unit-night contribution and fixed cash costs. Stress lower ADR, unavailable units and a mixed long-term lease.',
-        eyebrow='Multifamily cash threshold',
+        eyebrow='Multifamily cash threshold', modified='2026-12-11',
         lead='Count available nights for each rentable unit, then divide the building’s fixed cash obligations by contribution per paid unit-night. A fourplex does not have only 365 available nights. Break-even is a cash threshold to compare with a conservative forecast; it is not expected occupancy or lender approval.',
         sections=[
             ('Worked hypothetical: 1,089 paid unit-nights', [
@@ -426,6 +426,9 @@ def curated_payload(path):
         body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
     if path == ARIZONA:
         evidence = (authored / 'arizona-purchase-evidence.html').read_text()
+        body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
+    if path == BREAK_EVEN:
+        evidence = (authored / 'fourplex-unit-cash-coverage.fragment').read_text(encoding='utf-8')
         body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
     if path == OCCUPANCY:
         evidence = (authored / 'occupancy-purchase-evidence.html').read_text()
