@@ -286,6 +286,7 @@ def guide(asset, decision):
         ("suburban-home", "cleaning-cost"): "suburban-home-cleaning-cost.fragment",
         ("townhouse", "break-even-occupancy"): "townhouse-break-even-occupancy.fragment",
         ("new-construction-home", "exit-strategy"): "new-construction-home-exit-strategy.fragment",
+        ("luxury-estate", "appraisal-risk"): "luxury-estate-appraisal-risk.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
     }
     evidence_file = authored_underwriting.get((asset_slug, slug))
