@@ -61,6 +61,7 @@ def sections_html(sections):
 
 def guide(*, slug, parent, parent_name, title, h1, eyebrow, description, lead,
           sections, faqs, related, read_min=11, section_name="Guides",
+          modified=None, updated_label=None,
           cta=("Find out if this applies to your situation",
                "Thirty minutes tells you whether the strategy fits before you look at a single property.")):
     """Render a long-form guide page under `parent` (a path like '/financing/')."""
@@ -88,7 +89,7 @@ def guide(*, slug, parent, parent_name, title, h1, eyebrow, description, lead,
         tpl.breadcrumb_schema(trail),
         tpl.ORG_SCHEMA,
     ) + "\n" + tpl.article_schema(h1, description, url, PUB,
-                                modified=REVIEWED if reviewed else None, section=section_name) \
+                                modified=REVIEWED if reviewed else modified, section=section_name) \
       + "\n" + tpl.faq_schema(faqs)
 
     body = f"""
@@ -99,7 +100,7 @@ def guide(*, slug, parent, parent_name, title, h1, eyebrow, description, lead,
         <span class="eyebrow">{eyebrow}</span>
         <h1>{h1}</h1>
         <div class="article-meta">
-          <span>Updated {'October 6, 2026' if reviewed else 'August 2026'}</span><span>&middot;</span><span>{read_min} min read</span>
+          <span>Updated {'October 6, 2026' if reviewed else (updated_label or 'August 2026')}</span><span>&middot;</span><span>{read_min} min read</span>
         </div>
       </div>
     </div>
