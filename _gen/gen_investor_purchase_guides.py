@@ -297,6 +297,7 @@ def guide(asset, decision):
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("new-construction-home", "revenue-forecast"): "new-construction-revenue-by-opening-date.fragment",
+        ("new-construction-home", "dscr-loan"): "new-construction-dscr-permanent-loan-file.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
         ("manufactured-home", "dscr-loan"): "manufactured-home-dscr-collateral.fragment",
     }
