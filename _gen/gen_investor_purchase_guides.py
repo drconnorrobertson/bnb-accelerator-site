@@ -326,6 +326,7 @@ def hub():
     jump_links = "\n".join(
         f'<li><a href="#{a[1]}">{esc(titlecase(a[0]))}</a></li>' for a in ASSETS
     )
+    workflow = (Path(__file__).resolve().parents[1] / "content" / "str-investment-hub-buyer-workflow.fragment").read_text(encoding="utf-8")
     body = f"""
   <section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}
     <div class="hero-inner"><span class="eyebrow">Acquisition library</span>
@@ -333,7 +334,9 @@ def hub():
       <p class="hero-sub">500 property-specific decisions for business owners and real estate investors. Choose the property and the purchase question, then replace every assumption with address-specific evidence.</p>
     </div></div></section>
   <section><div class="wrap"><p class="lead">Start with the capital decision, legal use and an operating downside. Each guide names the records to request and the condition that can change the offer.</p>
-    <nav aria-label="Choose a property type"><ul class="sitemap-list">{jump_links}</ul></nav>
+    <p><a href="#investor-guide-directory">Jump to the property and purchase-question directory</a></p>
+    {workflow}
+    <nav id="investor-guide-directory" aria-label="Choose a property type"><ul class="sitemap-list">{jump_links}</ul></nav>
     <div class="sitemap-index">{''.join(groups)}</div>
   </div></section>
   {tpl.cta_band("Ready to screen an actual property?", "Bring the address and documents to a BNB Accelerator strategy call.", ("/apply/", "Apply for a Call"), ("/underwriting/", "See Underwriting"))}
