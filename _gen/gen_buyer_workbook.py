@@ -241,14 +241,19 @@ def render(title, desc, path, lead, sections, related, hub=False):
     details = {
         BASE + 'final-walkthrough-checklist/': 'final-walkthrough-condition-and-funding.fragment',
         BASE + 'property-tour-checklist/': 'property-tour-buyer-evidence.fragment',
+        BASE + 'furnished-property-inventory/': 'furnished-property-transfer-evidence.fragment',
     }
     fragment_name = details.get(path)
     detail = ''
     if fragment_name:
         fragment = Path(__file__).resolve().parent.parent / 'content' / fragment_name
         detail = fragment.read_text(encoding='utf-8')
-    is_property_tour = path == BASE + 'property-tour-checklist/'
-    updated = '<span> · Updated December 10, 2026</span>' if is_property_tour else ''
+    updated_workbooks = {
+        BASE + 'property-tour-checklist/',
+        BASE + 'furnished-property-inventory/',
+    }
+    modified = '2026-12-10' if path in updated_workbooks else None
+    updated = '<span> · Updated December 10, 2026</span>' if modified else ''
     body = f'''<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner"><span class="eyebrow">STR buyer workbook</span><h1>{title}</h1><div class="article-meta">Published September 26, 2026{updated}</div></div></div></section>
 <section><div class="wrap"><article class="article"><p class="lead">{lead}</p>
 <div class="callout"><p>Have a property or purchase budget in mind? <a href="/apply/">Book a call</a> to discuss your acquisition plan.</p></div>
@@ -257,7 +262,7 @@ def render(title, desc, path, lead, sections, related, hub=False):
 <p>Prepared by BNB Accelerator. These worksheets support a purchase discussion and do not replace property-specific legal, lending, insurance, tax or inspection advice. Examples are hypothetical and do not promise investment results.</p>
 </article></div></section>
 {tpl.cta_band('Build a clearer plan before you buy','Discuss your budget, target property, open questions and next acquisition steps.',('/apply/','Book a Call'),(BASE,'Explore the Buyer Workbook'))}'''
-    schema = tpl.graph(tpl.breadcrumb_schema(trail)) + '\n<script type="application/ld+json">'+ORG+'</script>\n'+tpl.article_schema(title,desc,tpl.SITE+path,DATE,modified='2026-12-10' if is_property_tour else None,section='Short-Term Rental Buying')
+    schema = tpl.graph(tpl.breadcrumb_schema(trail)) + '\n<script type="application/ld+json">'+ORG+'</script>\n'+tpl.article_schema(title,desc,tpl.SITE+path,DATE,modified=modified,section='Short-Term Rental Buying')
     return tpl.page(title=title+' | BNB Accelerator',description=desc,path=path,body=body,extra_schema=schema,active='/blog/')
 
 def main():
