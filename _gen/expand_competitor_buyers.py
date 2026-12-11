@@ -118,14 +118,14 @@ def published(path, fallback=DATE):
   m=re.search(r'"datePublished"\s*:\s*"([^"]+)"',p.read_text());return m[1] if m else fallback
  return fallback
 def section(h,p):return f'<section class="section-sm"><div class="wrap wrap-narrow"><h2>{esc(h)}</h2>{p}</div></section>'
-def page(path,title,desc,body,pub=None):
+def page(path,title,desc,body,pub=None,modified=DATE):
  trail=[('Home','/'),('Compare','/compare/'),(title,path)]
- schema=tpl.graph(tpl.breadcrumb_schema(trail),tpl.ORG_SCHEMA)+'\n'+tpl.article_schema(title,desc,tpl.SITE+path,pub or published(path),DATE,section='STR Buyer Comparisons')
+ schema=tpl.graph(tpl.breadcrumb_schema(trail),tpl.ORG_SCHEMA)+'\n'+tpl.article_schema(title,desc,tpl.SITE+path,pub or published(path),modified,section='STR Buyer Comparisons')
  write(path,tpl.page(title=title,description=desc,path=path,body=body,extra_schema=schema,active='/compare/',body_class='buyer-compare',transparent=True))
 def hero(h,lead,label='First STR buyer comparison'):
  return f'<section class="hero hero-page"><div class="wrap"><a class="bc-back" href="/compare/">← All comparisons</a><div class="hero-inner"><span class="eyebrow">{esc(label)}</span><h1>{esc(h)}</h1><p class="lead">{esc(lead)}</p><div class="btn-row"><a class="btn btn-accent" href="/apply/">Discuss My First STR</a><a class="btn btn-ghost-light" href="/tools/first-str-purchase-budget/">Check My Purchase Cash</a></div></div></div></section>'
-def source(r):
- return f'<p class="bc-source">Published by BNB Accelerator, an acquisition provider with a commercial interest in this comparison. Provider facts summarized from <a href="{esc(r[3])}" rel="noopener noreferrer">{esc(r[1])}’s public material</a>, reviewed {CHECKED[r[0]]}. Availability, fees and agreements may change. This is a public-offer comparison, not a customer review, independent ranking or endorsement. The companies are not affiliated. Verify the actual terms directly.</p>'
+def source(r,checked=None):
+ return f'<p class="bc-source">Published by BNB Accelerator, an acquisition provider with a commercial interest in this comparison. Provider facts summarized from <a href="{esc(r[3])}" rel="noopener noreferrer">{esc(r[1])}’s public material</a>, reviewed {checked or CHECKED[r[0]]}. Availability, fees and agreements may change. This is a public-offer comparison, not a customer review, independent ranking or endorsement. The companies are not affiliated. Verify the actual terms directly.</p>'
 def links(r):
  g=CONTRACTS.get(r[0]);more=f' · <a href="{g[1]}">{esc(g[0])}</a>' if g else ''
  return f'<p><a href="{r[4]}">BNB Accelerator vs {esc(r[1])}</a> · <a href="/compare/alternatives-to-{r[0]}/">{esc(r[1])} alternatives</a>{more}</p>'
@@ -185,15 +185,23 @@ def contract(r):
  if r[0] not in CONTRACTS:return
  title,path,lead,items=CONTRACTS[r[0]]
  body=hero(title,lead,'Before signing · Contract questions')
- body+=section('Turn the proposal into a decision file',f'<p>This guide is for a buyer already considering {esc(r[1])}. It focuses on questions to resolve in the agreement, rather than ranking providers. {esc(r[6])}</p><p>Keep a four-column file: requested record, current answer, responsible person and deadline. An unanswered material question is a decision to defer, not a reason to invent a favorable assumption. Review the actual contract with the appropriate professional before funding.</p>')
+ updated=DATE
+ provider_context=r[6]
+ if r[0]=='elk-ridge-investments':
+  updated='2026-12-10'
+  provider_context='Elk Ridge publicly describes short-term rental partnerships, participation through a holding company, and support coordinating operations. The actual proposal and contracts establish the ownership, reporting and exit terms.'
+ body+=section('Turn the proposal into a decision file',f'<p>This guide is for a buyer already considering {esc(r[1])}. It focuses on questions to resolve in the agreement, rather than ranking providers. {esc(provider_context)}</p><p>Keep a four-column file: requested record, current answer, responsible person and deadline. An unanswered material question is a decision to defer, not a reason to invent a favorable assumption. Review the actual contract with the appropriate professional before funding.</p>')
  for h,p in items:body+=section(h,f'<p>{esc(p)}</p>')
  # A distinct, usable worksheet belongs to the particular provider's service model.
  rows=''.join(f'<tr><th scope="row">{esc(h)}</th><td>Document / clause / named owner</td><td>Resolved before payment or offer</td></tr>' for h,_ in items)
  body+=f'<section class="section-sm bg-alt"><div class="wrap"><h2>Your proposal review worksheet</h2><div class="bc-table-scroll" role="region" aria-label="Proposal review worksheet" tabindex="0"><table><thead><tr><th scope="col">Question</th><th scope="col">Evidence to record</th><th scope="col">Decision gate</th></tr></thead><tbody>{rows}</tbody></table></div></div></section>'
  body+=section('Use a missing-answer test','<p>Hypothetical example: the provider has explained its search or participation process, but has not documented who pays an unexpected $12,000 property cost. Keep that item unresolved until the governing agreement or a written scope revision identifies the responsible party and your exposure. Re-run available cash with the actual obligation; do not treat the brochure’s initial amount as a cap.</p><p>Proceed when material rights, duties and costs are documented and fit your plan. Request amendments for vague exclusions. Delay funding or an offer when a missing answer can change control, affordability or legal use. A favorable case study cannot substitute for your agreement.</p>')
- body+=section('Continue your buyer comparison',links(r)+source(r))
+ if r[0]=='elk-ridge-investments':
+  evidence=ROOT/'content/elk-ridge-ownership-evidence.fragment'
+  body+=evidence.read_text(encoding='utf-8')
+ body+=section('Continue your buyer comparison',links(r)+source(r,updated if r[0]=='elk-ridge-investments' else None))
  body+=tpl.cta_band('Discuss the work you want done','We can explain our own acquisition scope, budget and professional handoffs.',primary=('/apply/','Discuss My First STR'),secondary=('/guides/str-service-responsibility-matrix/','Map Acquisition Duties'))
- page(path,title,lead,body)
+ page(path,title,lead,body,modified=updated)
 def hubs():
  groups=[('Acquisition, brokerage and purchase platforms',['elk-ridge-investments','str-search','bnb-turnkey','kleer-circle','str-insights','the-short-term-shop','awning','rabbu','rent-to-retirement']),('Managed investment offerings',['techvestor','alpha-geek-capital']),('Education and mentorship',['bnb-mastery','robuilt','michael-elefante','real-estate-robinsons','str-university','str-profit-academy']),('Data for buyers',['airdna'])]
  body=hero('Compare help for your first STR purchase','Choose the work you need done, then compare the actual proposal: acquisition, representation, managed ownership, education or data.','Buyer decision library')
