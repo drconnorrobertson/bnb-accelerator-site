@@ -288,6 +288,7 @@ def guide(asset, decision):
         ("new-construction-home", "exit-strategy"): "new-construction-home-exit-strategy.fragment",
         ("luxury-estate", "appraisal-risk"): "luxury-estate-appraisal-risk.fragment",
         ("mixed-use-building", "utility-cost"): "mixed-use-building-utility-cost.fragment",
+        ("townhouse", "seller-financing"): "townhouse-seller-financing.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
     }
     evidence_file = authored_underwriting.get((asset_slug, slug))
