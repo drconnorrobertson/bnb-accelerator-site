@@ -8,6 +8,7 @@ from refresh_buyer_evidence import save
 
 ROOT = Path(__file__).resolve().parents[1]
 RECENT_GUIDE_REVISIONS = {
+    '/guides/str-investment/beach-house/furnishing-budget/': '2026-12-10',
     '/blog/airbnb-dynamic-pricing-tools/': '2026-11-29',
     '/blog/airbnb-pricing-tool-test/': '2026-11-29',
     '/blog/airbnb-pricing-tool-rollback-plan/': '2026-11-29',
