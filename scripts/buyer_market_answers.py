@@ -241,6 +241,18 @@ def market_answer(question, market, topic, root):
             "Ask for the binder conditions, quote expiration and proof the lender accepts the coverage.",
         ]
         links = [FLOOD, ("/underwriting/insurance-quote/", "Insurance quote diligence")]
+    elif "management fees" in q and city == "Pigeon Forge":
+        answer = (
+            "Fairly and Avada each publish a 20% fee in their Pigeon Forge materials. "
+            "Compare the fee base, local service costs and payout using the same cabin and bookings."
+        )
+        checks = [
+            "Calculate the fee on a written example including channel costs and excluded receipts.",
+            "Identify who handles local visits, linen and amenity work and what they bill separately.",
+            "Request a sample owner statement, repair approval rules and the exit and transition terms.",
+        ]
+        links = [("/guides/str-property-management-sop/", "Property management responsibilities"),
+                 ("/guides/bnb-turnkey-management-handoff/", "Turnkey management handoff")]
     elif "management fees" in q:
         answer = (
             f"Compare {city} vacation rental management costs by asking local operators to quote the same representative property and scope. "
