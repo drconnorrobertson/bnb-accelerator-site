@@ -310,6 +310,7 @@ def guide(asset, decision):
         ("mountain-cabin", "renovation-budget"): "mountain-cabin-renovation-scope-and-draws.fragment",
         ("mountain-cabin", "permit-diligence"): "mountain-cabin-permit-and-parcel-file.fragment",
         ("mountain-cabin", "maintenance-reserve"): "mountain-cabin-maintenance-by-system.fragment",
+        ("mountain-cabin", "break-even-occupancy"): "mountain-cabin-seasonal-booked-nights.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("new-construction-home", "revenue-forecast"): "new-construction-revenue-by-opening-date.fragment",
