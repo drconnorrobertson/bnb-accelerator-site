@@ -293,6 +293,7 @@ def guide(asset, decision):
         ("mixed-use-building", "utility-cost"): "mixed-use-building-utility-cost.fragment",
         ("townhouse", "seller-financing"): "townhouse-seller-financing.fragment",
         ("waterfront-cabin", "conventional-financing"): "waterfront-cabin-conventional-financing.fragment",
+        ("lake-house", "conventional-financing"): "lake-house-conventional-occupancy-and-access.fragment",
         ("waterfront-cabin", "dscr-loan"): "waterfront-cabin-dscr-loan.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
