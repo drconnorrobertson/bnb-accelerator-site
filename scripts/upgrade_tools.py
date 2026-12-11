@@ -44,7 +44,7 @@ def build():
   if row.find(ns+'loc').text in ['https://www.bnbaccelerator.com/tools/','https://www.bnbaccelerator.com/answers/what-is-revpar/']:
    lm=row.find(ns+'lastmod')
    if lm is None:lm=E.SubElement(row,ns+'lastmod')
-   lm.text=DATE
+   lm.text=max(lm.text or '',DATE)
  E.indent(tree);tree.write(ROOT/'sitemap-core.xml',encoding='utf-8',xml_declaration=True)
  print('Buyer tools hub and RevPAR owner page updated.')
 if __name__=='__main__':build()

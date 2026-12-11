@@ -253,7 +253,7 @@ PAGES = {
         title='RevPAR Definition and Formula for STR Buyers | BNB Accelerator',
         h1='What is RevPAR, and how do you calculate it for an STR?',
         description='RevPAR means revenue per available room or unit-night. Calculate it with consistent lodging revenue, ADR and occupancy, then test costs before buying.',
-        eyebrow='Revenue metric definition', published='2026-08-15',
+        eyebrow='Revenue metric definition', published='2026-08-15', modified='2026-12-10',
         lead='RevPAR means revenue per available room. For a whole-property STR, treat the listing as one rentable unit and calculate lodging revenue divided by its available unit-nights for the same period. Equivalently, use realized lodging ADR multiplied by paid-night occupancy with the same denominator. RevPAR measures revenue yield, not buyer profit.',
         sections=[
             ('Keep the unit, period and revenue definition consistent', [
@@ -431,6 +431,8 @@ def curated_payload(path):
         evidence = (authored / 'occupancy-purchase-evidence.html').read_text()
         body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
     if path == REVPAR:
+        evidence = (authored / 'revpar-purchase-evidence.html').read_text(encoding='utf-8')
+        body = body.replace('<h2 id="faq">', evidence + '<h2 id="faq">', 1)
         worksheet = (authored / 'revpar-worksheet.html').read_text()
         body = body.replace('</article>', worksheet + '</article>', 1)
     if path == PRICING:
