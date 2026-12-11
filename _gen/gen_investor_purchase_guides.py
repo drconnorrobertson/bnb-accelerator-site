@@ -296,6 +296,7 @@ def guide(asset, decision):
         ("lake-house", "conventional-financing"): "lake-house-conventional-occupancy-and-access.fragment",
         ("waterfront-cabin", "dscr-loan"): "waterfront-cabin-dscr-loan.fragment",
         ("waterfront-cabin", "revenue-forecast"): "waterfront-cabin-revenue-by-access-and-season.fragment",
+        ("mountain-cabin", "management-cost"): "mountain-cabin-management-cost-by-weather.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("new-construction-home", "revenue-forecast"): "new-construction-revenue-by-opening-date.fragment",
