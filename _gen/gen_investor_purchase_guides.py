@@ -283,6 +283,7 @@ def guide(asset, decision):
         ("duplex", "break-even-occupancy"): "duplex-break-even-occupancy.fragment",
         ("urban-condo", "property-inspection"): "urban-condo-inspection-evidence.fragment",
         ("waterfront-cabin", "permit-diligence"): "waterfront-cabin-permit-evidence.fragment",
+        ("suburban-home", "cleaning-cost"): "suburban-home-cleaning-cost.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
     }
     evidence_file = authored_underwriting.get((asset_slug, slug))
