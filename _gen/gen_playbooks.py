@@ -6,6 +6,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tpl
 from pillars import guide, hub, write
+import cost_segregation_buyer
 
 TAX_WARN = ("This page explains how the rules work. It is not tax advice. "
             "My BnB Accelerator, LLC is a real estate acquisition firm, not a CPA firm. "
@@ -670,64 +671,22 @@ TAX = [
         slug="cost-segregation",
         name="Cost Segregation",
         eyebrow="Tax Strategy",
-        h1="Cost Segregation for Short-Term Rentals: How the First-Year Deduction Works",
-        title="Cost Segregation for Short-Term Rentals (2026 Guide)",
-        description="How a cost segregation study reclassifies building components into shorter recovery periods, what a study costs, when it is worth doing, and how depreciation recapture works.",
-        blurb="Reclassifying components into 5, 7 and 15-year property to accelerate depreciation.",
-        lead="A cost segregation study is an engineering-based analysis that reclassifies components of a building from the long default recovery period into shorter ones. It is the amplifier on the short-term rental tax strategy: the seven-day rule and material participation make a loss usable, and cost segregation makes the loss large.",
-        sections=[
-            ("What a study actually does", [
-                "Without a study, a building is depreciated over a single long recovery period, 39 years for nonresidential property, which is how a short-term rental with an average stay of seven days or less is generally classified, or 27.5 years for residential rental property.",
-                "A cost segregation study separates the purchase into components and assigns each to its correct recovery period. Carpeting, cabinetry, specialty electrical, appliances and decorative fixtures may fall into 5 or 7-year property. Land improvements such as driveways, landscaping, fencing and site lighting typically fall into 15-year property.",
-                ("table", ["Class", "Typical components"], [
-                    ["5-year", "Carpet, appliances, decorative lighting, specialty electrical, furnishings"],
-                    ["7-year", "Certain fixtures and equipment"],
-                    ["15-year", "Driveways, walkways, landscaping, fencing, site utilities, pools"],
-                    ["27.5 or 39-year", "The remaining structural building components"],
-                ]),
-                "The shorter-life components then become eligible for accelerated and bonus depreciation treatment, which is what concentrates a large deduction into the first year rather than spreading it across decades.",
-                ("warn", TAX_WARN),
-            ]),
-            ("Why the timing matters so much", [
-                "The deduction is not created by the study. It was always going to be taken; the study changes when. Moving deductions forward is valuable because a dollar of deduction against a high marginal rate today is worth more than the same dollar spread across thirty years, and because the cash it frees can be redeployed immediately.",
-                "For a high earner, the effect can be dramatic. A study on a property in the low seven figures can produce a first-year deduction in the hundreds of thousands of dollars. Against a top combined federal and state marginal rate, that translates into a very large reduction in tax for the year.",
-                "That reduction is what funds the next acquisition for many of our clients. The refund becomes the down payment, which is why several of them have moved from one property to three or six faster than their cash flow alone would have permitted.",
-            ]),
-            ("When a study is worth commissioning", [
-                ("ul", [
-                    "The property is a short-term rental that clears the seven-day average stay test, and you materially participate. Without both, the accelerated loss is passive and mostly stranded.",
-                    "Your marginal rate is high enough that the deduction has real value. This strategy is built for people losing substantial sums to taxes.",
-                    "The purchase price is large enough to justify the study cost. Studies generally run from a few thousand dollars upward, often priced per square foot.",
-                    "You intend to hold the property for a meaningful period, because a fast sale accelerates recapture.",
-                ]),
-                "A study can also be applied to a property purchased in a prior year without amending returns, by filing a change in accounting method and claiming the cumulative catch-up adjustment in the current year. That is a genuinely useful option for someone who bought before understanding the strategy, and it is worth raising with your CPA.",
-            ]),
-            ("Recapture, which nobody mentions in the sales pitch", [
-                "Accelerated depreciation is deferral, not forgiveness. When the property sells, depreciation taken is recaptured. Section 1245 recapture on the personal property components is taxed as ordinary income, and Section 1250 unrecaptured gain on the real property portion is taxed at a separate rate.",
-                "That means the strategy works best for a long hold, or for an exit structured as a 1031 exchange that defers the recapture into the replacement property.",
-                "It also means the after-tax return has to be evaluated across the whole hold period, not just the first year. A large first-year deduction followed by a sale in year three is a much less attractive outcome than the same deduction followed by a fifteen-year hold, and anyone presenting the strategy without mentioning recapture is not giving you the full picture.",
-            ]),
-            ("How it fits with the rest", [
-                "The three pieces work in sequence, and all three have to hold. The seven-day average stay test takes the activity outside automatic passive classification. Material participation makes the loss non-passive. Cost segregation makes the loss large.",
-                "Miss the first, and the loss is passive. Miss the second, and the loss is passive. Skip the third, and the loss exists but is small enough that it does not change your tax position meaningfully.",
-                "This sequence is what we call the Reverse Offset Method: an appreciating, cash-producing asset funded in significant part by dollars that were otherwise going to the Treasury. It is also why we work alongside an independent partner firm on the tax side rather than pretending to be a CPA firm ourselves.",
-            ]),
-        ],
-        faqs=[
-            ("What is a cost segregation study?",
-             "An engineering-based analysis that reclassifies components of a building purchase into shorter depreciation recovery periods, typically 5, 7 and 15-year property, so that a much larger share of the deduction falls in the early years rather than being spread across 27.5 or 39 years."),
-            ("Is cost segregation worth it for a short-term rental?",
-             "It depends on whether the property clears the seven-day average stay test, whether you materially participate, your marginal tax rate, the purchase price, and your intended hold period. Without the first two, the accelerated loss is passive and largely stranded."),
-            ("What is depreciation recapture?",
-             "When the property sells, depreciation previously taken is recaptured. Personal property components are recaptured as ordinary income under Section 1245, and the real property portion is subject to unrecaptured Section 1250 gain treatment. Accelerated depreciation is deferral, not forgiveness."),
-            ("Can I do a cost segregation study on a property I already own?",
-             "Generally yes, without amending prior returns, by filing a change in accounting method and taking the cumulative catch-up adjustment in the current year. Discuss the mechanics with your CPA before proceeding."),
-        ],
+        h1="Cost Segregation for Short-Term Rentals: Study Costs and Tax Timing",
+        title="Cost Segregation for Short-Term Rentals: Costs & Tax Timing",
+        description="Evaluate an STR cost segregation study with a fixed-fee comparison, asset allocation example, documentation checklist, and questions for your tax advisor.",
+        blurb="Evaluating cost segregation study costs, asset treatment, and depreciation timing.",
+        lead=cost_segregation_buyer.LEAD,
+        sections=cost_segregation_buyer.SECTIONS,
+        faqs=cost_segregation_buyer.FAQS,
+        modified="2026-12-10",
+        updated_label="December 10, 2026",
+        cta=("Review your STR purchase assumptions",
+             "Bring the acquisition budget and unresolved ownership questions to a buyer strategy call. Ask your independent tax advisor to model the tax treatment."),
         related=[
             '<a href="/tax-strategy/7-day-rule/">The seven day rule</a>',
             '<a href="/tax-strategy/material-participation/">Material participation tests</a>',
             '<a href="/answers/what-is-cost-segregation/">Short answer: what is cost segregation?</a>',
-            '<a href="/financing/down-payment-strategies/">Using a refund to fund the next purchase</a>',
+            '<a href="/financing/down-payment-strategies/">Financing and down payment strategies</a>',
         ],
     ),
 ]
@@ -741,8 +700,9 @@ def gen_tax():
             description=t["description"], lead=t["lead"],
             sections=t["sections"], faqs=t["faqs"], related=t["related"],
             section_name="STR Tax Strategy",
-            cta=("Find out if this applies to your situation",
-                 "Thirty minutes with a specialist CPA tells you whether the strategy is worth pursuing before you look at a single property."),
+            modified=t.get("modified"), updated_label=t.get("updated_label"),
+            cta=t.get("cta", ("Find out if this applies to your situation",
+                             "Thirty minutes with a specialist CPA tells you whether the strategy is worth pursuing before you look at a single property.")),
         ))
     print(f"tax strategy: {len(TAX)} sub-pages")
 
