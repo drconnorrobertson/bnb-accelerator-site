@@ -32,8 +32,13 @@ PAGES = [
 def make(p):
     path=p['path']; trail=[('Home','/'),(p['h1'],path)]
     blocks=''.join(f'<section class="{"bg-alt" if i%2 else ""}"><div class="wrap wrap-narrow"><h2>{heading}</h2><p>{copy}</p></div></section>' for i,(heading,copy) in enumerate(p['sections']))
-    if path == '/airbnb-investment-property/':
-        blocks += (ROOT / 'content/airbnb-investment-property-buyer-screen.fragment').read_text(encoding='utf-8')
+    editorial = {
+        '/airbnb-investment-property/': 'airbnb-investment-property-buyer-screen.fragment',
+        '/short-term-rental-investment/': 'short-term-rental-investment-hold-model.fragment',
+    }
+    fragment_name = editorial.get(path)
+    if fragment_name:
+        blocks += (ROOT / 'content' / fragment_name).read_text(encoding='utf-8')
     links=''.join(f'<li><a href="{url}">{label}</a></li>' for url,label in p['links'])
     body=(f'<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner"><span class="eyebrow">{p["label"]}</span><h1>{p["h1"]}</h1><p class="hero-sub">{p["lead"]}</p><div class="btn-row"><a class="btn btn-accent btn-lg" href="/apply/">Book a Call</a><a class="btn btn-ghost-light btn-lg" href="/case-studies/">See Client Purchases</a></div></div></div></section>'+
       blocks+f'<section><div class="wrap wrap-narrow"><h2>Continue your research</h2><ul>{links}</ul></div></section>'+tpl.cta_band('Review a real purchase plan','Discuss your budget, market criteria, and the work needed before making an offer.'))
