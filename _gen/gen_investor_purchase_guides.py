@@ -291,6 +291,7 @@ def guide(asset, decision):
         ("mixed-use-building", "utility-cost"): "mixed-use-building-utility-cost.fragment",
         ("townhouse", "seller-financing"): "townhouse-seller-financing.fragment",
         ("waterfront-cabin", "conventional-financing"): "waterfront-cabin-conventional-financing.fragment",
+        ("waterfront-cabin", "dscr-loan"): "waterfront-cabin-dscr-loan.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
         ("manufactured-home", "dscr-loan"): "manufactured-home-dscr-collateral.fragment",
     }
