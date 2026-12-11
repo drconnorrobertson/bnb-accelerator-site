@@ -288,6 +288,7 @@ def guide(asset, decision):
         ("townhouse", "break-even-occupancy"): "townhouse-break-even-occupancy.fragment",
         ("new-construction-home", "exit-strategy"): "new-construction-home-exit-strategy.fragment",
         ("luxury-estate", "appraisal-risk"): "luxury-estate-appraisal-risk.fragment",
+        ("luxury-estate", "cash-on-cash-return"): "luxury-estate-cash-on-cash-evidence.fragment",
         ("mixed-use-building", "utility-cost"): "mixed-use-building-utility-cost.fragment",
         ("townhouse", "seller-financing"): "townhouse-seller-financing.fragment",
         ("waterfront-cabin", "conventional-financing"): "waterfront-cabin-conventional-financing.fragment",
