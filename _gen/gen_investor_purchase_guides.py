@@ -292,6 +292,7 @@ def guide(asset, decision):
         ("townhouse", "seller-financing"): "townhouse-seller-financing.fragment",
         ("waterfront-cabin", "conventional-financing"): "waterfront-cabin-conventional-financing.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
+        ("manufactured-home", "dscr-loan"): "manufactured-home-dscr-collateral.fragment",
     }
     evidence_file = authored_underwriting.get((asset_slug, slug))
     if evidence_file:
