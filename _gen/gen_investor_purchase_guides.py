@@ -281,6 +281,7 @@ def guide(asset, decision):
         ("mixed-use-building", "bridge-financing"): "mixed-use-building-bridge-financing.fragment",
         ("luxury-estate", "bridge-financing"): "luxury-estate-bridge-financing.fragment",
         ("duplex", "break-even-occupancy"): "duplex-break-even-occupancy.fragment",
+        ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
     }
     evidence_file = authored_underwriting.get((asset_slug, slug))
     if evidence_file:
