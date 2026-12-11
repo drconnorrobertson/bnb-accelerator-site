@@ -9,6 +9,7 @@ import datetime
 import os
 import sys
 from collections import defaultdict
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import era
@@ -60,6 +61,10 @@ def pillar(cluster_key, posts):
         '    {\n      "@type": "ItemList",\n      "itemListElement": [\n'
         + items_schema + "\n      ]\n    }")
 
+    editorial = ""
+    if cluster_key == "revenue-optimization":
+        evidence = Path(__file__).resolve().parents[1] / "content/revenue-optimization-owner-decisions.fragment"
+        editorial = evidence.read_text(encoding="utf-8")
     body = f"""
   <section class="hero hero-page">
     <div class="wrap">
@@ -76,7 +81,7 @@ def pillar(cluster_key, posts):
     </div>
   </section>
 
-  <section>
+{editorial}  <section>
     <div class="wrap">
       <div class="sitemap-index">
 {chr(10).join(blocks)}
