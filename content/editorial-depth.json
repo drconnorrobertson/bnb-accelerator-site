@@ -1,5 +1,6 @@
 {
   "/scenarios/bend-or/premium-cabin/cash-flow/": "bend-premium-cabin-cash-flow-depth.fragment",
+  "/scenarios/bend-or/premium-cabin/revenue-growth/": "bend-premium-cabin-revenue-growth.fragment",
   "/scenarios/lake-tahoe-ca/": "lake-tahoe-ca-address-and-seasonality.fragment",
   "/scenarios/destin-fl/": "destin-fl-address-and-weather.fragment",
   "/blog/airbnb-cash-on-cash-return/": "airbnb-cash-on-cash-return-depth.fragment",
