@@ -242,6 +242,7 @@ def render(title, desc, path, lead, sections, related, hub=False):
         BASE + 'final-walkthrough-checklist/': 'final-walkthrough-condition-and-funding.fragment',
         BASE + 'property-tour-checklist/': 'property-tour-buyer-evidence.fragment',
         BASE + 'furnished-property-inventory/': 'furnished-property-transfer-evidence.fragment',
+        BASE + 'listing-screening-scorecard/': 'listing-screening-evidence.fragment',
     }
     fragment_name = details.get(path)
     detail = ''
@@ -254,6 +255,9 @@ def render(title, desc, path, lead, sections, related, hub=False):
     }
     modified = '2026-12-10' if path in updated_workbooks else None
     updated = '<span> · Updated December 10, 2026</span>' if modified else ''
+    if path == BASE + 'listing-screening-scorecard/':
+        modified = '2026-12-11'
+        updated = '<span> · Updated December 11, 2026</span>'
     body = f'''<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner"><span class="eyebrow">STR buyer workbook</span><h1>{title}</h1><div class="article-meta">Published September 26, 2026{updated}</div></div></div></section>
 <section><div class="wrap"><article class="article"><p class="lead">{lead}</p>
 <div class="callout"><p>Have a property or purchase budget in mind? <a href="/apply/">Book a call</a> to discuss your acquisition plan.</p></div>
