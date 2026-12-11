@@ -205,6 +205,8 @@ def guide(asset, decision):
     title = f"{titlecase(name)} STR {titlecase(phrase)} Guide"
     description = f"Buying {with_article(name)}? Check {phrase}, required documents, downside cases and the decision rule before committing capital."
     worksheet = WORKSHEETS[slug]
+    if (asset_slug, slug) == ("mountain-cabin", "property-inspection"):
+        description = "Inspect mountain cabin access, roof and slope, private well and septic, then price required repairs and guest downtime before the purchase contingency expires."
     if (asset_slug, slug) == ("mountain-cabin", "insurance-quote"):
         description = "Compare short-term rental insurance quotes for a mountain cabin, including wildfire, flood, access closures, deductibles and the cash needed before closing."
         worksheet = "Enter annual premiums as operating costs. Set separate cash targets for each applicable deductible and uncovered loss scenario."
@@ -302,6 +304,7 @@ def guide(asset, decision):
         ("waterfront-cabin", "revenue-forecast"): "waterfront-cabin-revenue-by-access-and-season.fragment",
         ("mountain-cabin", "management-cost"): "mountain-cabin-management-cost-by-weather.fragment",
         ("mountain-cabin", "insurance-quote"): "mountain-cabin-insurance-quote-and-access.fragment",
+        ("mountain-cabin", "property-inspection"): "mountain-cabin-inspection-access-and-systems.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("new-construction-home", "revenue-forecast"): "new-construction-revenue-by-opening-date.fragment",
