@@ -305,6 +305,7 @@ def guide(asset, decision):
         ("mountain-cabin", "management-cost"): "mountain-cabin-management-cost-by-weather.fragment",
         ("mountain-cabin", "insurance-quote"): "mountain-cabin-insurance-quote-and-access.fragment",
         ("mountain-cabin", "property-inspection"): "mountain-cabin-inspection-access-and-systems.fragment",
+        ("mountain-cabin", "purchase-price-limit"): "mountain-cabin-price-limit-and-opening-cash.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("new-construction-home", "revenue-forecast"): "new-construction-revenue-by-opening-date.fragment",
