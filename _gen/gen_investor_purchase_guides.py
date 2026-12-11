@@ -293,6 +293,7 @@ def guide(asset, decision):
         ("waterfront-cabin", "conventional-financing"): "waterfront-cabin-conventional-financing.fragment",
         ("waterfront-cabin", "dscr-loan"): "waterfront-cabin-dscr-loan.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
+        ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
         ("manufactured-home", "dscr-loan"): "manufactured-home-dscr-collateral.fragment",
     }
