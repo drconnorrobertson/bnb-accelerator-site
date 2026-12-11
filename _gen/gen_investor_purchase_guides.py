@@ -279,6 +279,7 @@ def guide(asset, decision):
     authored_underwriting = {
         ("luxury-estate", "exit-strategy"): "luxury-estate-exit-strategy.fragment",
         ("mixed-use-building", "bridge-financing"): "mixed-use-building-bridge-financing.fragment",
+        ("mixed-use-building", "break-even-occupancy"): "mixed-use-building-break-even-occupancy.fragment",
         ("luxury-estate", "bridge-financing"): "luxury-estate-bridge-financing.fragment",
         ("duplex", "break-even-occupancy"): "duplex-break-even-occupancy.fragment",
         ("urban-condo", "property-inspection"): "urban-condo-inspection-evidence.fragment",
