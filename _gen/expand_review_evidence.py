@@ -99,7 +99,7 @@ def main():
   last=node.find('{'+ns+'}lastmod')
   if last is None:last=ET.SubElement(node,'{'+ns+'}lastmod')
   last.text={
-   '/reviews/actual-results-vs-projections/':'2026-11-28',
+   '/reviews/acquisition-and-launch-evidence/':'2026-12-10',   '/reviews/actual-results-vs-projections/':'2026-11-28',
    '/reviews/client-experience-and-review-sources/':CLIENT_REVIEW_MODIFIED,
    '/reviews/due-diligence-checklist/':DUE_DILIGENCE_MODIFIED,
    '/testimonials/':'2026-12-10',
