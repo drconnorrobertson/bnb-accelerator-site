@@ -102,6 +102,7 @@ def main():
    '/reviews/actual-results-vs-projections/':'2026-11-28',
    '/reviews/client-experience-and-review-sources/':CLIENT_REVIEW_MODIFIED,
    '/reviews/due-diligence-checklist/':DUE_DILIGENCE_MODIFIED,
+   '/testimonials/':'2026-12-10',
   }.get(path,DATE)
  for node in list(root):
   if node.find('{'+ns+'}loc').text == tpl.SITE+'/deals/': root.remove(node)
