@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.bnbaccelerator.com'
-DATE = '2026-11-29'
+DATE = '2026-12-10'
 
 
 def esc(value):
@@ -75,7 +75,9 @@ def main():
             )
         body += '</section>'
     body += '''</div><p id="tool-search-empty" hidden>No calculator matches that search. Try a shorter task name, or clear the search to browse all tools.</p></section>
-<section class="section bg-alt"><div class="wrap wrap-narrow"><h2>Use the same evidence behind every number</h2><p>These tools organize your inputs; they do not verify a property, predict a return or replace professional review. Use the same dates and definitions when comparing results, and keep forecasts separate from collected revenue.</p><ol><li>Record the source and period for revenue, expenses and available nights.</li><li>Use current lender estimates and written vendor quotes in the purchase budget.</li><li>Reconcile platform statements with bank deposits before treating a payout as profit.</li><li>Keep cash reserves and unresolved assumptions visible in the downside case.</li></ol><p>Continue with <a href="/revenue-projections/">the revenue evidence guide</a>, the <a href="/answers/what-is-revpar/#revpar-calculator">RevPAR formula and calculator</a>, or <a href="/resources/str-investor-library/">the investor resource library</a>.</p><h2>Want help evaluating an acquisition?</h2><p>Bring your purchase budget, property details and unanswered questions. Review the <a href="/pricing/">service fee and scope</a> before deciding which work you want help with.</p><p><a class="btn btn-primary" href="/apply/">Discuss your STR purchase</a></p></div></section></main>'''
+'''
+    body += (ROOT / 'content/tools-hub-buyer-workflow.fragment').read_text(encoding='utf-8')
+    body += '''<section class="section bg-alt"><div class="wrap wrap-narrow"><h2>Use the same evidence behind every number</h2><p>These tools organize your inputs; they do not verify a property, predict a return or replace professional review. Use the same dates and definitions when comparing results, and keep forecasts separate from collected revenue.</p><ol><li>Record the source and period for revenue, expenses and available nights.</li><li>Use current lender estimates and written vendor quotes in the purchase budget.</li><li>Reconcile platform statements with bank deposits before treating a payout as profit.</li><li>Keep cash reserves and unresolved assumptions visible in the downside case.</li></ol><p>Continue with <a href="/revenue-projections/">the revenue evidence guide</a>, the <a href="/answers/what-is-revpar/#revpar-calculator">RevPAR formula and calculator</a>, or <a href="/resources/str-investor-library/">the investor resource library</a>.</p><h2>Want help evaluating an acquisition?</h2><p>Bring your purchase budget, property details and unanswered questions. Review the <a href="/pricing/">service fee and scope</a> before deciding which work you want help with.</p><p><a class="btn btn-primary" href="/apply/">Discuss your STR purchase</a></p></div></section></main>'''
 
     path = ROOT / 'tools/index.html'
     source = path.read_text()
