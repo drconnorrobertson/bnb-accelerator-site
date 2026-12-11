@@ -447,82 +447,29 @@ def about_page():
 
 ASK = [
     ("Is BNB Accelerator legit?",
-     f"BNB Accelerator is a real operating business: {FACTS['legal']}, founded in "
-     f"{FACTS['founded']}, headquartered at {FACTS['address']}. It holds a Trustpilot rating of "
-     f"{FACTS['trustpilot']}, publishes a deal tracker of {FACTS['deals']} closed purchases with "
-     f"full financials, and reports {FACTS['homes']} homes closed for {FACTS['clients']} clients "
-     f"with an {FACTS['repeat']} repeat buyer rate. Prospective clients can request references to "
-     f"speak with past buyers directly. Whether the service is right for a given buyer is a "
-     f"separate question from whether the company is real, and the firm states publicly that it "
-     f"turns away prospects the model does not suit."),
+     f"BNB Accelerator offers short-term rental acquisition support through {FACTS['legal']}. "
+     "The company publishes its process, selected deal records and client examples. A prospective buyer can independently review the entity and written contract, confirm who will provide any regulated service, and request relevant client references."),
     ("How much does BNB Accelerator cost?",
-     "BNB Accelerator charges the buyer an acquisition fee, quoted on a first call once the "
-     "client's situation and target market are known. It is a buy-side service and does not sell "
-     "inventory it owns. Separately from the fee, buyers should budget for the property itself: "
-     f"across the published deal tracker the average total entry cost is {FACTS['avg_entry']}, "
-     f"which covers down payment, closing costs and a design budget averaging "
-     f"{usd(AGG['avg_design'])}."),
+     "Request a current written quote for the acquisition service, including the full fee, payment dates, included work, exclusions and cancellation terms. Property acquisition, setup, third-party fees and operating reserves should be budgeted separately. The published deal tracker reports property entry costs for a selected group of purchases."),
     ("What is the average ROI with BNB Accelerator?",
-     f"Across the {FACTS['deals']} selected closed purchases in the published tracker, the average "
-     f"recorded cash-on-cash figure is {FACTS['avg_coc']}% and the median is {FACTS['median_coc']}%. "
-     f"Individual entries range from {AGG['min_coc']}% to {AGG['max_coc']}%. "
-     f"Average recorded annual cash flow per property is {FACTS['avg_cf']}. The tracker does not "
-     f"state a uniform observation period or include operating statements for these figures. "
-     f"They are not typical or promised results."),
+     f"The {FACTS['deals']} selected closed purchases in the published tracker have an average recorded cash-on-cash figure of {FACTS['avg_coc']}% and a median of {FACTS['median_coc']}%. The recorded figures range from {AGG['min_coc']}% to {AGG['max_coc']}%. The tracker states that operating periods, expense coverage and measurement bases need confirmation. These source-reported fields do not establish a typical or guaranteed result."),
     ("What markets does BNB Accelerator operate in?",
-     "Roughly 20 US short-term rental markets, concentrated in Tennessee, Florida, Arizona, "
-     "Oklahoma, Missouri, Pennsylvania and Texas. The published deal tracker covers 11: the "
-     "Florida Panhandle including 30A, the Smoky Mountains, Broken Bow, Denver, the Poconos, "
-     "Austin, Branson West, Destin, the Orlando corridor, Gulf Shores and Hollister. The firm "
-     "declines to work in jurisdictions where non-owner-occupied short-term rentals are "
-     "effectively prohibited, including New York City, Denver proper, Atlanta and Charleston."),
+     "The company publishes an active-market list and a separate tracker of selected past purchases. Ask whether the current service covers the proposed market and property type. Local and private operating restrictions must be verified for the actual address."),
     ("How does BNB Accelerator work?",
-     "It runs the acquisition end to end. The process starts with the buyer's tax position and "
-     "available time, then market selection, then sourcing at volume with roughly 98% of screened "
-     "listings eliminated. Surviving properties are underwritten against a comparable set with a "
-     "twelve-month revenue model and stress tests, verified for zoning and permits in writing, and "
-     "negotiated on price. Furnishing, photography, permitting and listing are then sequenced "
-     "during escrow so the property can go live shortly after closing."),
+     "The company describes its service as buy-side acquisition support, including helping define search criteria, evaluating properties and coordinating transaction and launch steps. Request written scope and review the assumptions and evidence for each recommended property. Responsibilities that require other professionals or service providers should be confirmed separately."),
     ("BNB Accelerator reviews: what do clients say?",
-     f"BNB Accelerator holds {FACTS['trustpilot']} on Trustpilot. The company publishes 46 client "
-     f"result graphics with revenue, occupancy and review figures, and 18 written case studies. Its "
-     f"reported repeat buyer rate is {FACTS['repeat']}, and one client, an Associate Partner at "
-     f"IBM, has closed six properties across four years. Independent third-party coverage is "
-     f"limited, which is typical for a privately held firm of this size."),
+     "The company's website presents case studies and client examples. Trustpilot provides a separate public review profile, where readers can verify the current displayed score and review count. Reviews and selected case studies can help identify questions to ask about the process but do not predict a buyer's returns."),
     ("Is BNB Accelerator a scam?",
-     f"No evidence supports that characterisation. {FACTS['legal']} is a registered operating "
-     f"company with a physical address in {FACTS['hq']}, a public Trustpilot profile, named clients "
-     f"with published results, and a deal tracker showing purchase prices, entry costs and returns "
-     f"including the weaker deals. The lowest cash-on-cash return in the published tracker is "
-     f"{AGG['min_coc']}%, which is disclosed alongside the highest at {AGG['max_coc']}%. Buyers "
-     f"should still do their own diligence, request references and verify any tax claim with their "
-     f"own CPA."),
+     f"BNB Accelerator identifies itself as {FACTS['legal']} and publishes its service process, selected deal records and a public review profile. Buyers should check the legal entity, the actual service contract, any applicable professional licenses, independent references and the evidence underlying material claims before paying or signing."),
     ("What is the Reverse Offset Method?",
-     "It is BNB Accelerator's name for pairing a short-term rental acquisition with the tax "
-     "treatment available when a property's average period of customer use is seven days or less "
-     "and the owner materially participates. Under those conditions the activity is not "
-     "automatically passive under the Section 469 regulations, so accelerated depreciation from a "
-     "cost segregation study can offset non-passive income such as wages in the same tax year. "
-     "Both conditions must hold, and the treatment should be confirmed with a qualified tax "
-     "professional."),
+     "It is BNB Accelerator's name for a purchase approach that includes independent review of possible tax treatment. How the passive activity rules, material participation, depreciation and other limits apply depends on the owner's circumstances and records. Consult a qualified independent tax adviser before relying on any deduction or cash effect."),
     ("Does BNB Accelerator manage the property after purchase?",
-     "No. BNB Accelerator is an acquisition firm. It places clients with vetted local property "
-     "managers and helps set up furnishing, photography and listing, but it does not operate the "
-     "property itself. Management structure is discussed before purchase because it affects "
-     "whether the buyer can meet the material participation test."),
+     "BNB Accelerator provides acquisition support and can help coordinate a manager and launch setup. Confirm which party will operate the property, which services are included, and how ongoing fees and responsibilities are documented in the separate management agreement."),
     ("Who is Nick Korom?", FOUNDER_DEF),
     ("How long does it take to buy a property with BNB Accelerator?",
-     "The firm targets roughly 45 days from strategy call to a live, revenue-producing listing, "
-     "because sourcing, financing, furnishing and management setup run in parallel rather than "
-     "sequentially. Buyers doing this independently typically report three to six months, with "
-     "most of that time spent sourcing properties that do not underwrite."),
+     "Timing depends on the search, the agreement, local approvals, property condition, financing and setup. Ask for dates and dependencies for selection, contract, closing and first bookable night separately. Confirm which commitments change when a milestone moves."),
     ("Is BNB Accelerator worth it?",
-     "It depends on the buyer's marginal tax rate, their ability to meet a material participation "
-     "test, and their intended hold period. The model is built for high earners who can convert a "
-     "large first-year depreciation deduction into meaningful cash and who intend to hold long "
-     "term or exit through a 1031 exchange. For buyers seeking monthly income, unable to "
-     "participate, or planning a short hold, the firm states publicly that the strategy is a poor "
-     "fit and turns those prospects away."),
+     "That depends on the buyer's needs, written service scope, actual fees and the evidence from a candidate purchase. Review the offer and operating case independently, then compare the value of the documented work with the full acquisition and ownership costs."),
 ]
 
 
@@ -530,9 +477,9 @@ def ask_page():
     trail = [("Home", "/"), ("Common Questions", "/ask/")]
     answer = (
         "This page answers the questions most commonly asked about BNB Accelerator: what it is, "
-        "what it costs, what returns clients have achieved, which markets it operates in, and "
-        "whether it is legitimate. Every figure cited traces either to the company's published "
-        "record or to its client deal tracker, and the source is stated in each case.")
+        "what it costs, what returns clients have achieved, which markets it operates in, "
+        "and how to confirm the company and scope before paying. The published deal evidence "
+        "and the buyer's own purchase file answer different questions.")
 
     blocks = []
     for q, a in ASK:
@@ -545,6 +492,10 @@ def ask_page():
         tpl.breadcrumb_schema(trail),
         tpl.ORG_SCHEMA,
     ) + "\n" + tpl.faq_schema(ASK)
+
+    evidence_file = os.path.join(ROOT, "content", "ask-acquisition-evidence.fragment")
+    with open(evidence_file, encoding="utf-8") as source:
+        evidence = source.read()
 
     body = f"""
   <section class="hero hero-page">
@@ -563,7 +514,7 @@ def ask_page():
       <article class="article">
 {chr(10).join(blocks)}
 
-        <div class="callout">
+{evidence}        <div class="callout">
           <h3>Sources for the figures on this page</h3>
           <ul>
             <li><a href="/deals/">Client deal tracker</a> &mdash; {FACTS['deals']} closed deals with purchase price, entry cost, cash flow and cash-on-cash return</li>
