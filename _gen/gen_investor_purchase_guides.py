@@ -278,6 +278,7 @@ def guide(asset, decision):
     body = "\n".join(line.rstrip() for line in body.split("\n"))
     authored_underwriting = {
         ("luxury-estate", "exit-strategy"): "luxury-estate-exit-strategy.fragment",
+        ("desert-home", "exit-strategy"): "desert-home-exit-water-and-net-proceeds.fragment",
         ("mixed-use-building", "bridge-financing"): "mixed-use-building-bridge-financing.fragment",
         ("mixed-use-building", "break-even-occupancy"): "mixed-use-building-break-even-occupancy.fragment",
         ("luxury-estate", "bridge-financing"): "luxury-estate-bridge-financing.fragment",
