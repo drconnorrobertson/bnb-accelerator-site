@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Is ADR in Short-Term Rentals? (2026)</title>
-<meta name="description" content="ADR is average daily rate: total room revenue divided by nights booked. It measures pricing power, and it excludes nights that went unbooked.">
+<meta name="description" content="Calculate realized ADR from lodging earned on paid nights, reconcile statement charges and compare a rate change against booked nights and contribution.">
 <link rel="canonical" href="https://www.bnbaccelerator.com/answers/what-is-adr-in-short-term-rentals/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#1B2541">
@@ -140,14 +140,14 @@
       "@type": "Article",
       "@id": "https://www.bnbaccelerator.com/answers/what-is-adr-in-short-term-rentals/#article",
       "headline": "What Is ADR in Short-Term Rentals?",
-      "description": "ADR is average daily rate: total room revenue divided by nights booked. It measures pricing power, and it excludes nights that went unbooked.",
+      "description": "Calculate realized ADR from lodging earned on paid nights, reconcile statement charges and compare a rate change against booked nights and contribution.",
       "url": "https://www.bnbaccelerator.com/answers/what-is-adr-in-short-term-rentals/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.bnbaccelerator.com/answers/what-is-adr-in-short-term-rentals/"
       },
       "datePublished": "2026-08-15",
-      "dateModified": "2026-08-15",
+      "dateModified": "2026-12-10",
       "image": "https://www.bnbaccelerator.com/assets/og-image.svg",
       "author": {
         "@id": "https://www.bnbaccelerator.com/#organization"
@@ -182,7 +182,7 @@
           "name": "What is the difference between ADR and RevPAR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ADR divides revenue by nights booked, so it ignores empty nights. RevPAR is ADR multiplied by occupancy, which spreads revenue across every available night. RevPAR is the better single measure of performance."
+            "text": "ADR measures lodging revenue per paid night. With the same revenue and occupancy definitions, RevPAR measures lodging revenue per available night, including nights that went unsold. Review operating costs separately."
           }
         },
         {
@@ -244,23 +244,23 @@
     <div class="wrap">
         <article class="article">
 
-        <p class="lead speakable-answer">ADR stands for average daily rate. It is total accommodation revenue divided by the number of nights actually booked, and it measures pricing power rather than overall performance. Because it counts only booked nights, ADR can rise while total revenue falls, which is why it should never be read on its own.</p>
+        <p class="lead speakable-answer">ADR stands for average daily rate. Divide accommodation revenue earned in the period by the paid nights in that period. Specify how you handle credits and fees. ADR can rise when a smaller share of available nights sells, so review it alongside the booking calendar and operating costs.</p>
 
 
         <h2 id="formula">The formula, and what it hides</h2>
 
-        <p><strong>ADR = accommodation revenue ÷ nights booked</strong></p>
+        <p><strong>Realized lodging ADR = lodging earned after credits ÷ paid nights</strong></p>
 
-        <p>A property earning $72,000 across 240 booked nights has an ADR of $300. Raise prices until only 180 nights book at $360 and ADR climbs to $360 while revenue falls to $64,800. ADR improved and the business got worse.</p>
+        <p>A property earning $72,000 across 240 booked nights has an ADR of $300. Raise prices until only 180 nights book at $360 and ADR climbs to $360 while revenue falls to $64,800. The realized rate rose while total lodging fell by $7,200.</p>
 
         <div class="table-scroll">
           <table class="compare">
             <caption class="sr-only">ADR compared with occupancy and RevPAR</caption>
             <thead><tr><th scope="col">Metric</th><th scope="col">Formula</th><th scope="col">Answers</th></tr></thead>
             <tbody>
-              <tr><th scope="row">ADR</th><td>Revenue ÷ nights booked</td><td>What do we charge when we sell?</td></tr>
-              <tr><th scope="row">Occupancy</th><td>Nights booked ÷ nights available</td><td>How often do we sell?</td></tr>
-              <tr><th scope="row">RevPAR</th><td class="us">ADR × occupancy</td><td class="us">What does the property actually earn?</td></tr>
+              <tr><th scope="row">ADR</th><td>Lodging earned ÷ paid nights</td><td>How much lodging revenue did we realize per sold night?</td></tr>
+              <tr><th scope="row">Occupancy</th><td>Paid nights ÷ available nights</td><td>How often do we sell?</td></tr>
+              <tr><th scope="row">RevPAR</th><td class="us">ADR × occupancy</td><td class="us">How much lodging revenue did each available night yield?</td></tr>
             </tbody>
           </table>
         </div>
@@ -268,10 +268,61 @@
         <h2 id="use">How to use ADR properly</h2>
 
         <ul>
-          <li><strong>Compare it seasonally, not annually.</strong> An annual ADR blends a $520 July with a $180 November and describes neither.</li>
-          <li><strong>Watch it against occupancy.</strong> Rising ADR with holding occupancy is pricing power. Rising ADR with falling occupancy is usually overpricing.</li>
+          <li><strong>Check the monthly mix.</strong> A weighted annual rate summarizes the year, while monthly and date-level rows show when higher and lower rates occurred.</li>
+          <li><strong>Watch it against occupancy.</strong> Compare the same available dates and booking mix. ADR can rise as lower-priced nights drop out or as the price of comparable stays rises.</li>
           <li><strong>Check whether fees are included.</strong> Cleaning fees are sometimes folded into quoted ADR and sometimes not, which makes cross-source comparisons unreliable.</li>
         </ul>
+
+        <h2 id="adr-lodging-statement-reconciliation">Reconstruct realized ADR from the stay ledger</h2>
+        <p>The <a href="https://www.costar.com/products/str-benchmark/resources/glossary">CoStar hospitality glossary</a> defines average daily rate using room revenue and rooms sold. For a short-term rental listed as one whole property, apply that idea to the lodging earned on paid unit-nights. A house with four bedrooms and one reservation calendar has one rentable unit per night. Separately bookable units need their own rows. Decide which dates and revenue adjustments belong in the calculation, then carry the same definition into the comparable set and the buyer's model.</p>
+        <p>Assemble a reservation-level file before copying the number from a dashboard. For each completed booking, record the property, stay dates, nightly lodging amount, discount, lodging credits, separately charged cleaning, any taxes collected for others, channel and the payout reference. Keep nightly rates by date where the source shows them. Mark upcoming stays, cancellations, owner stays and days blocked for repairs separately. Include the occupied nights used by the chosen lodging definition, and keep payments or credits outside that definition in a separate column. Adopt a consistent approach for stays that straddle months and explain how you handled later refunds in the comparison period.</p>
+        <p>If a guest arrives on the last Friday of September and leaves on Tuesday, the earned-night schedule can split the individual night charges into the dates they occurred. The dated payout schedule may show one amount in a different month. Keep those views separate when analyzing a property's rates and when figuring out whether you can pay bills from a deposit. If the source only gives a total for the stay, obtain the night-by-night breakdown if possible or note the allocation method used. A seller-provided total with no dates does not tell you which month or channel generated a particular realized rate.</p>
+
+        <h2>Label gross lodging, realized lodging and net channel amounts separately</h2>
+        <p>People use “gross ADR” and “net ADR” to describe different adjustments. In a buyer file, use longer labels that say exactly what was subtracted. A before-credit lodging rate starts with the recorded lodging amount on completed nights before later lodging credits. A realized lodging rate after credits uses only the accommodation money applied to those nights after lodging adjustments, before the expenses of operating them. You can also compute a net lodging amount per paid night after specific channel charges if you can document what belongs to lodging. State which fees are included so the result can be compared with another channel on the same basis.</p>
+        <p>Consider a fictional statement for 20 paid nights. Assume the host originally recorded $6,400 of lodging, then issued a $200 lodging credit for one stay. Separately, guests paid $720 in cleaning fees and $500 of tax charged and remitted separately in this example. Assume host channel charges are identified as $620 against lodging and $72 against cleaning. None of the numbers describe a specific platform's fee schedule. They illustrate why a seller's cash receipt and a comparable ADR may both be valid and still be different.</p>
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Worked reconciliation from lodging ADR to channel payout">
+          <table>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Illustrative calculation</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Before-credit lodging ADR</th><td>$6,400 ÷ 20</td><td>$320 per night</td></tr>
+              <tr><th scope="row">Realized lodging ADR after credits</th><td>($6,400 − $200) ÷ 20</td><td>$310 per night</td></tr>
+              <tr><th scope="row">After-channel lodging per paid night</th><td>($6,200 − $620) ÷ 20</td><td>$279 per night</td></tr>
+              <tr><th scope="row">Whole channel payout in this example</th><td>$6,200 + $720 − $620 − $72</td><td>$6,228</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Dividing that $6,228 payout by 20 would give $311.40, even though realized lodging ADR is $310. The payout mixes cleaning receipts with lodging and host charges. In a contribution worksheet, enter the lodging and cleaning receipts, the channel deductions and the actual cleaning bills on separate lines. If the bookkeeper starts from the $6,228 payout, do not subtract the included $692 in channel charges again. Separately track any owner-paid cleaning bill, management expense or utility cost that was not deducted in that payout. The final cash amount also depends on when it reaches the bank.</p>
+        <p><a href="https://www.airbnb.com/resources/hosting-homes/a/get-valuable-insights-in-the-earnings-dashboard-675">Airbnb's earnings dashboard guide</a> explains that reports can break out gross payments, deductions and net pay. Request the actual export and the underlying transaction details if you need to classify a total that combines categories. Say the fictional $6,228 arrives as two deposits of $4,800 and $1,428. Tie each back to the payout group and check for adjustments, refunds, currency conversion or money tied to another listing before marking the group reconciled. Use the <a href="/blog/reconcile-airbnb-payout-export/">seller payout reconciliation guide</a> if the gross booking report and deposits are far apart.</p>
+
+        <h2>Weight the rates by the nights actually sold</h2>
+        <p>Do the calculation from totals when mixing parts of a month or different listings. If you sell six weekend nights at an average of $380 and eight weekdays at $225, lodging is $4,080 across 14 nights, so the weighted realized ADR is about $291.43. Averaging $380 and $225 equally produces $302.50, which treats weekdays and weekends as though each group sold the same number of nights. Over a year, make the same calculation from the actual paid-night weights and keep the monthly rows visible.</p>
+        <p>When benchmarking a proposed purchase, collect date-matched properties with comparable legal capacity, layout, access, amenities, minimum stay, cancellation terms and channel. Be explicit about advertised rates and ask prices. A rate seen on an available date may have been tested without anyone booking it. A booking report can substantiate the amount paid, but it still needs the lodging and fee definitions from that source. Use the guest's all-in quote to examine what it costs to make the booking. Use lodging-only realized ADR to compare what the property earns per occupied night on a consistent basis.</p>
+        <p>Keep repeatable segments in the file. Split weekends and weekdays, peak dates and ordinary dates, and stays with materially different lengths or terms. A month can show a higher blended ADR simply because fewer of its lower-priced weekday nights sold. Before using that increase to justify a higher future rate, compare the rate and booking pace for each segment. Mark a change in available inventory so you can tell whether the buyer is seeing a change in pricing, fewer offered nights or a different mix of stays. Review <a href="/blog/airbnb-occupancy-rates-explained/">the paid-night and availability measures</a> separately and use the <a href="/answers/what-is-revpar/">RevPAR guide</a> when you need yield across unsold availability.</p>
+
+        <h3>Compare the price the guest sees with the price the owner earns</h3>
+        <p>Make a separate observation row for guest-visible price. If a guest can choose between two three-night bookings, one with a smaller nightly charge and a higher separate fixed fee, the presentation can affect which offer looks attractive. Compare the full quote for the same dates, guest count and terms. Keep the guest's taxes and platform charges in that quote view, and use the lodging portion from your own records in realized ADR. If a channel discounts one reservation, determine whether the host or platform funded the discount and whether the amount changed what the owner earned. The guest's confirmation and the host's statement can help you explain the difference.</p>
+        <p>A new distribution agreement may make a modest increase in realized ADR less valuable if the host pays more per booking or loses control over how a promotion is priced. For two channels, start with the same offered dates and unit, list host-paid percentage and fixed charges, and reconcile any fees included in the payout. If one source charges a guest fee, compare the guest's total separately. Verify which party processes refunds, credits, direct payment charges and any co-host deductions. Gross lodging per paid night is useful for rate comparisons. A separate net lodging or contribution comparison helps you check what stays with the operator.</p>
+        <p>When a promotion or negotiated rate spans several nights, verify which nights were discounted and what the reservation system records after adjustment. Let a late cancellation or retained fee sit in its own line so the number of paid occupied nights does not increase simply because cash arrived. Carry a dated baseline and the modified rate rules if you later evaluate the test again. Ask the manager who approves discounts and whether their statement reports list price, realized lodging or payout.</p>
+
+        <h2>Test a rate change against contribution and comparable dates</h2>
+        <p>Set up a pricing test with a defined goal and a date range. Decide which variable to change and keep the comparison dates, booking windows, minimum stay, cancellation terms, distribution channels and major property features as similar as practical. Record available nights, price shown, nights actually booked, nights completed, what was earned, fees and actual turnovers. Compare time remaining until arrival on the same observation dates. A quiet midweek period and an event weekend are different demand settings, so use meaningful controls or note where you could not make a like-for-like comparison.</p>
+        <p>Suppose a property owner compares two fictional rate cases for equally long and comparable windows. Estimate channel costs at 14% of lodging, owner-paid turnover work at $90 per stay and supplies at $9 per paid night. The base sells 17 nights at $260 across six stays. The test sells 14 nights at $300 across four stays. Use this as a worked comparison of metrics. The figures imply no expected property result or platform fee.</p>
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Illustrative ADR rate change and contribution comparison">
+          <table>
+            <thead><tr><th scope="col">Pricing case</th><th scope="col">Base</th><th scope="col">Higher lodging rate</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Paid nights and realized ADR</th><td>17 × $260</td><td>14 × $300</td></tr>
+              <tr><th scope="row">Lodging receipts</th><td>$4,420</td><td>$4,200</td></tr>
+              <tr><th scope="row">Channel costs</th><td>$618.80</td><td>$588</td></tr>
+              <tr><th scope="row">Turnovers and supplies</th><td>$693</td><td>$486</td></tr>
+              <tr><th scope="row">Contribution before fixed bills</th><td>$3,108.20</td><td>$3,126</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The higher rate case collects $220 less lodging, with a contribution only $17.80 higher because the example also has fewer turns. One additional $90 turn in that case would more than remove the improvement. Check the shift in bookings and servicing costs before attributing that narrow difference to pricing. Compare the cash result after fixed bills, debt and reserves when the question is whether a purchase works. The <a href="/blog/airbnb-pricing-tool-test/">pricing trial guide</a> can help you record changes and decide when to revert a test if it is outside the loss or booking limit you set.</p>
+        <p>Keep a rollback note with the starting rates, minimum stay and date at which you plan to review results. A period with a new amenity, severe weather, a different distribution channel or an interruption may warrant a separate comparison rather than attributing the difference to a change in the posted rate. Where you cannot find dates that were similarly available, evaluate a range of inputs and keep weaker demand visible. At acquisition, use unsupported tests to frame questions rather than treating them as evidence that a seller’s achieved rate will survive a change of manager or listing.</p>
+        <p>For your underwriting file, keep the lodging definition, source date, number of paid nights, fee assumptions, comparison dates and cash reconciliation in the same place. Ask which facts can be independently checked from statements and which remain estimates. Then carry the supported rates into the <a href="/tools/str-revenue-calculator/">buyer revenue and cash-flow model</a> with a lower-rate case, the actual expected operating costs and the calendar the buyer can offer. Use ADR as the measure of realized lodging price per sold night and the cash model as the measure of whether those sales support the purchase.</p>
 
         <div class="inline-cta">
           <h2>Want this applied to your actual numbers?</h2>
@@ -298,7 +349,7 @@
           </div>
           <div class="faq-group">
             <h3>What is the difference between ADR and RevPAR?</h3>
-            <div class="faq-answer"><p>ADR divides revenue by nights booked, so it ignores empty nights. RevPAR is ADR multiplied by occupancy, which spreads revenue across every available night. RevPAR is the better single measure of performance.</p></div>
+            <div class="faq-answer"><p>ADR measures lodging revenue per paid night. With the same revenue and occupancy definitions, RevPAR measures lodging revenue per available night, including nights that went unsold. Review operating costs separately.</p></div>
           </div>
           <div class="faq-group">
             <h3>Does ADR include cleaning fees?</h3>
