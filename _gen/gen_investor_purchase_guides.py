@@ -284,6 +284,7 @@ def guide(asset, decision):
         ("urban-condo", "property-inspection"): "urban-condo-inspection-evidence.fragment",
         ("waterfront-cabin", "permit-diligence"): "waterfront-cabin-permit-evidence.fragment",
         ("suburban-home", "cleaning-cost"): "suburban-home-cleaning-cost.fragment",
+        ("townhouse", "break-even-occupancy"): "townhouse-break-even-occupancy.fragment",
         ("duplex", "insurance-quote"): "duplex-insurance-quote.fragment",
     }
     evidence_file = authored_underwriting.get((asset_slug, slug))
