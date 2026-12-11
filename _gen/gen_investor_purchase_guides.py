@@ -276,8 +276,13 @@ def guide(asset, decision):
   {tpl.cta_band("Want help screening the acquisition?", "BNB Accelerator sources and underwrites short-term-rental purchases for business owners and real estate investors.", ("/apply/", "Apply for a Call"), ("/case-studies/", "See Client Results"))}
 """
     body = "\n".join(line.rstrip() for line in body.split("\n"))
-    if (asset_slug, slug) == ("luxury-estate", "exit-strategy"):
-        evidence_path = Path(__file__).resolve().parents[1] / "content/luxury-estate-exit-strategy.fragment"
+    authored_underwriting = {
+        ("luxury-estate", "exit-strategy"): "luxury-estate-exit-strategy.fragment",
+        ("duplex", "break-even-occupancy"): "duplex-break-even-occupancy.fragment",
+    }
+    evidence_file = authored_underwriting.get((asset_slug, slug))
+    if evidence_file:
+        evidence_path = Path(__file__).resolve().parents[1] / "content" / evidence_file
         evidence = evidence_path.read_text(encoding="utf-8")
         heading = "    <h2>Decision rule for the buyer</h2>"
         body = body.replace(heading, evidence + heading, 1)
