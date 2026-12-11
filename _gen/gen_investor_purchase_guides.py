@@ -204,6 +204,10 @@ def guide(asset, decision):
             return path, editorial_file.read_text(encoding="utf-8")
     title = f"{titlecase(name)} STR {titlecase(phrase)} Guide"
     description = f"Buying {with_article(name)}? Check {phrase}, required documents, downside cases and the decision rule before committing capital."
+    worksheet = WORKSHEETS[slug]
+    if (asset_slug, slug) == ("mountain-cabin", "insurance-quote"):
+        description = "Compare short-term rental insurance quotes for a mountain cabin, including wildfire, flood, access closures, deductibles and the cash needed before closing."
+        worksheet = "Enter annual premiums as operating costs. Set separate cash targets for each applicable deductible and uncovered loss scenario."
     trail = [("Home", "/"), ("Guides", "/guides/"), ("STR investor guides", BASE), (title, path)]
     decision_idx = next(i for i, d in enumerate(DECISIONS) if d[0] == slug)
     asset_idx = next(i for i, a in enumerate(ASSETS) if a[1] == asset_slug)
@@ -261,7 +265,7 @@ def guide(asset, decision):
       <li>Financing sensitivity: {esc(finance[0].upper() + finance[1:])}.</li>
     </ul>
 {(Path(__file__).resolve().parents[1] / 'content' / 'historic-home-furnishing-budget.fragment').read_text(encoding='utf-8') if path == '/guides/str-investment/historic-home/furnishing-budget/' else ''}{cabin_financing}    <h2>Run the downside case</h2>
-    <p><strong>Worksheet:</strong> {esc(WORKSHEETS[slug])}</p>
+    <p><strong>Worksheet:</strong> {esc(worksheet)}</p>
     <p>{esc(stress)} Keep the original and stressed worksheets side by side. Recalculate cash needed at closing, the first twelve months of cash flow, and the reserve required to survive a delay or repair. If a source is missing, mark that input as unverified rather than filling it with the seller's optimistic estimate.</p>
     <p><strong>Operating exposure to price:</strong> {esc(operations[0].upper() + operations[1:])}. Identify the vendor, fee, start date and backup for each required task. Those costs affect the underwriting and the date of the first rentable night.</p>
 {supplemental}    <h2>Decision rule for the buyer</h2>
@@ -297,6 +301,7 @@ def guide(asset, decision):
         ("waterfront-cabin", "dscr-loan"): "waterfront-cabin-dscr-loan.fragment",
         ("waterfront-cabin", "revenue-forecast"): "waterfront-cabin-revenue-by-access-and-season.fragment",
         ("mountain-cabin", "management-cost"): "mountain-cabin-management-cost-by-weather.fragment",
+        ("mountain-cabin", "insurance-quote"): "mountain-cabin-insurance-quote-and-access.fragment",
         ("a-frame-cabin", "dscr-loan"): "a-frame-dscr-property-and-rent.fragment",
         ("triplex", "revenue-forecast"): "triplex-revenue-forecast-by-unit.fragment",
         ("new-construction-home", "revenue-forecast"): "new-construction-revenue-by-opening-date.fragment",
