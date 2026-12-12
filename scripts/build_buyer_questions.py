@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-finger-lakes": "finger-lakes-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-estes-park": "estes-park-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-destin": "destin-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-breckenridge": "breckenridge-insurance-budget-depth.fragment",
@@ -70,6 +71,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-finger-lakes/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-estes-park/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-destin/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-breckenridge/": "2026-12-12",
