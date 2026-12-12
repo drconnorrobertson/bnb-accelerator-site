@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "what-documents-do-lenders-accept-as-proof-of-vacation-rental-income": "str-lender-income-documentation.fragment",
     "what-exclusions-should-i-look-for-in-a-vacation-rental-insurance-policy": "str-insurance-exclusions-review.fragment",
     "can-i-make-an-offer-contingent-on-confirming-short-term-rental-eligibility": "str-eligibility-offer-contingency.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-wilmington": "wilmington-airbnb-comparable-buying.fragment",
@@ -144,6 +145,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-documents-do-lenders-accept-as-proof-of-vacation-rental-income/": "2026-12-12",
     BASE + "what-exclusions-should-i-look-for-in-a-vacation-rental-insurance-policy/": "2026-12-12",
     BASE + "can-i-make-an-offer-contingent-on-confirming-short-term-rental-eligibility/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-wilmington/": "2026-12-12",
