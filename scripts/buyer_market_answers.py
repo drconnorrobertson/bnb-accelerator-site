@@ -140,6 +140,23 @@ def market_answer(question, market, topic, root):
             "Build a permit lead time and a no-rental scenario into the acquisition budget.",
         ]
         links = [CENSUS, ("/regulations/", "Short-term rental regulations guide")]
+    elif city == "Savannah" and "permit transfer" in q:
+        answer = (
+            "The City of Savannah says its short-term vacation rental certificates do not transfer to a buyer. "
+            "For a parcel with a qualifying pre-existing certificate, a limited ward-cap exception may apply to "
+            "the buyer's own new application if it is filed within six months of the title transfer. "
+            "Confirm that path for the exact parcel with the City before relying on continued rental income."
+        )
+        checks = [
+            "Request the seller's certificate, original issue date, renewal record and exact parcel and unit.",
+            "Ask the City whether the certificate qualifies for the cap exception and confirm your filing and operating requirements.",
+            "Plan and fund the period between closing and issuance of a new certificate.",
+        ]
+        links = [
+            ("https://www.savannahga.gov/2327/STVR-Regulations", "City of Savannah STVR regulations"),
+            ("https://www.savannahga.gov/3945/STVR-Application-Process", "City of Savannah STVR application process"),
+            ("/underwriting/permit-transfer/", "Permit transfer diligence"),
+        ]
     elif "permit transfer" in q:
         answer = (
             f"Treat the seller's permit for a {city} property as evidence of the seller's operation. "
