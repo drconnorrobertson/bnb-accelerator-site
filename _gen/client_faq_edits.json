@@ -84,8 +84,7 @@
     "Ordinary homeowners or long-term landlord coverage may exclude or limit paying-guest activity. Obtain a policy or endorsement that expressly covers the intended short-term rental use. Ask a licensed insurance professional to confirm coverage for your property, guest activity and amenities."
   ],
   "What coverage should an STR policy include?": [
-    "Discuss replacement-cost dwelling coverage, furnishings, liability, loss of rental income, deductibles and exclusions with a licensed insurance professional. Confirm pools, hot tubs and other amenities, and any flood, wind or wildfire needs.",
-    "A $1 million liability limit is a useful discussion point from our planning checklist, not a universal requirement or assurance of adequate coverage. The lender, exposure and insurer determine the appropriate policy."
+    "Ask a licensed insurance professional to review dwelling and contents limits, liability, interruption of rental income, policy deductibles and written exclusions. Disclose intended use and amenities, and confirm lender or association requirements. Evaluate limits against the property's exposures and terms."
   ],
   "How do I safely verify wire instructions?": [
     "Call the title company using a telephone number you independently verified earlier in the transaction. Confirm the receiving bank, account details, payee and amount before sending funds.",
@@ -122,7 +121,7 @@
     "Credits cannot simply be redirected to furniture, renovations or cash back. <a href=\"https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs\">Fannie Mae seller-credit rules</a>"
   ],
   "When do utilities transfer?": [
-    "Arrange utility accounts before closing with an effective date matching the agreed possession date, commonly closing or immediately afterward. Confirm the timing with title and the seller to avoid interruption, and use the transaction coordinator's setup guide."
+    "Confirm responsibility and effective timing with the provider and the party currently paying for service. Align the service start with authorized possession and keep a written continuity plan for water, power or connected safety equipment."
   ],
   "When can contractors/designers enter?": [
     "Once ownership and possession have transferred, arrange access through the owner or manager. Respect any existing guest stays, seller possession agreement and contractor requirements. Pre-close access needs the seller's authorization."
@@ -134,8 +133,7 @@
     "After ownership and possession transfer, required permits and approvals are in place, and access is compatible with any existing reservations. Confirm contractor licensing, insurance and the scope before work begins."
   ],
   "What is the full path from closing to going live, and how long does it typically take?": [
-    "The path usually includes access and utility transfers, repairs and permitted improvements, furnishing and design, inspections or licenses, photography, listing setup and management handoff.",
-    "BNB Accelerator's planning range in this client FAQ is typically 60 to 90 days after closing when meaningful work is required. A rental-ready property can launch sooner, while major construction, permits or vendor delays can take longer. Use a property-specific schedule rather than treating the range as a guarantee."
+    "Build a schedule from confirmed possession through utility continuity, required approvals, repairs, furnishing, safety checks, cleaning, photography, listing setup and manager acceptance. Use the longest unresolved dependency to determine when guests can be accepted."
   ],
   "What happens if utilities cannot be transferred immediately after closing?": [
     "Contact the utility provider, transaction coordinator and title company promptly to confirm the missing document or setup step. If temporary seller service is needed, request a written arrangement defining payment and the end date. Other options may be available from the provider. Avoid operating with interrupted essential services."
@@ -249,5 +247,29 @@
   "Should I visit before or after closing?": [
     "Visit during the inspection period if seeing the property could change your purchase decision and the owner has authorized access. Confirm the timing, who can attend and whether any agent walkthrough is included in your service agreement.",
     "After closing, arrange access with the manager or site lead and bring a checklist for repairs, furnishing measurements, vendor coordination or guest-readiness testing."
+  ],
+  "Should my lender reserves also count as my operating reserve?": [
+    "Use one line for each account and compare the balance against separate lender and owner requirements. Ask the lender which assets qualify and whether any funds are restricted. Keep operating cash available for bills and delays, and avoid counting any dollar again after it has been committed to closing, furnishing or another expense."
+  ],
+  "How do I get the keys/access?": [
+    "Confirm the possession time and named key holder with your transaction coordinator or agent. Ask for a written inventory of keys, fobs, codes and backups. Collect access only when the contract and settlement team authorize possession."
+  ],
+  "Who changes locks/codes?": [
+    "Name an authorized owner, manager or locksmith and agree on the handoff window. Check any active guest stays before changing codes, update access for necessary responders and verify the backup entry method."
+  ],
+  "When does the property manager take over?": [
+    "Ask the manager to confirm the contract start, possession time, access receipt and duties they are accepting. Set a separate time for the manager to confirm they can respond to emergencies and support existing reservations."
+  ],
+  "Who handles the property before the PM is fully onboarded?": [
+    "Assign an interim contact with access and spending authority before possession. Give the interim contact a deadline for acceptance by the manager and a backup person for emergencies."
+  ],
+  "Does “rental” automatically mean Airbnb/VRBO is covered?": [
+    "Ask the broker to identify the policy wording that addresses paid short stays and your specific use. Review the applicable forms and endorsements for relevant limitations, and obtain written confirmation before relying on coverage."
+  ],
+  "What should I check before approving a quote?": [
+    "Ask for the final quoted use, limits, forms, endorsements, deductibles, unresolved conditions and effective date. Confirm lender requirements separately and ask which documents will establish that coverage is bound."
+  ],
+  "Why might the final premium differ from the initial quote?": [
+    "Underwriting may revise the quote after reviewing property or use information, or after a coverage or deductible changes. Ask for the current quote in writing and have your broker identify changed facts, terms and outstanding conditions before you accept it."
   ]
 }
