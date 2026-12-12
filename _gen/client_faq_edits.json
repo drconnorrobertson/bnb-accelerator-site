@@ -217,5 +217,17 @@
   ],
   "Can we extend the inspection deadline?": [
     "Ask your agent or attorney whether the agreement permits an extension, what written approval or notice is required and when it must occur. Track the existing deadline unless a valid change is confirmed."
+  ],
+  "What do I do if the utility company requires an account number or proof of ownership I do not have yet?": [
+    "Contact the utility through its official customer-service channel. Ask what it accepts for a new account, whether it can match the service address or meter without seller credentials and which documents it can accept after closing."
+  ],
+  "What documents can the title company provide to help me transfer utilities?": [
+    "Ask the settlement contact what evidence it can provide and when, such as a copy of a closing or recorded document if available. Ask the utility which document and fields it accepts and share only the required information through its authorized channel."
+  ],
+  "Who should receive the keys, lockbox codes and access information after closing?": [
+    "Confirm when you have possession. The owner and authorized manager should receive active access through a secure channel. Give contractors and guests only the access appropriate to their work or stay, and test how the manager can enter during an outage."
+  ],
+  "What should I do if the seller or previous property manager still controls access to the property?": [
+    "Confirm which devices and shared building credentials can transfer and verify that possession and any seller occupancy terms allow the change. Arrange an authorized reset or reissue, test the new access with the manager and confirm the prior access no longer works."
   ]
 }
