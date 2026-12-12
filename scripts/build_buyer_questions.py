@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-austin": "austin-airbnb-comparable-buying.fragment",
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-san-diego": "san-diego-airbnb-comparable-buying.fragment",
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-gulf-shores": "gulf-shores-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-south-lake-tahoe": "south-lake-tahoe-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-nashville": "nashville-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-orlando": "orlando-airbnb-comparable-buying.fragment",
@@ -52,6 +55,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-austin/": "2026-12-11",
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-san-diego/": "2026-12-11",
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-gulf-shores/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-south-lake-tahoe/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-nashville/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-orlando/": "2026-12-11",
