@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-sevierville": "sevierville-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-sevierville": "sevierville-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-sedona": "sedona-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-sedona": "sedona-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-savannah": "savannah-airbnb-comparable-buying.fragment",
@@ -132,6 +134,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-sevierville/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-sevierville/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-sedona/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-sedona/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-savannah/": "2026-12-12",
