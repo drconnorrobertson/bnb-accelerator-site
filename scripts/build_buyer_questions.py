@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-san-diego": "san-diego-insurance-budget-depth.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-orlando": "orlando-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-nashville": "nashville-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-fort-myers-beach": "fort-myers-beach-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-fredericksburg": "fredericksburg-insurance-budget-depth.fragment",
@@ -78,6 +80,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-san-diego/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-orlando/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-nashville/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-fort-myers-beach/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-fredericksburg/": "2026-12-12",
@@ -102,11 +106,11 @@ EDITORIAL_REVISIONS = {
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-fredericksburg/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-pigeon-forge/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-austin/": "2026-12-12",
-    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-san-diego/": "2026-12-11",
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-san-diego/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-gulf-shores/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-south-lake-tahoe/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-nashville/": "2026-12-12",
-    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-orlando/": "2026-12-11",
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-orlando/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-branson/": "2026-12-12",
     BASE + "what-should-i-ask-a-seller-before-buying-an-airbnb/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-scottsdale/": "2026-12-11",
