@@ -13,6 +13,8 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/financing-manager-operated/": ("financing-manager-operated.fragment", "2026-12-12"),
+    f"/{SECTION}/financing-manufactured-home/": ("financing-manufactured-home.fragment", "2026-12-12"),
     f"/{SECTION}/financing-log-home/": ("financing-log-home.fragment", "2026-12-12"),
     f"/{SECTION}/financing-luxury-estate/": ("financing-luxury-estate.fragment", "2026-12-12"),
     f"/{SECTION}/financing-hospital-market-home/": ("financing-hospital-market-home.fragment", "2026-12-12"),
