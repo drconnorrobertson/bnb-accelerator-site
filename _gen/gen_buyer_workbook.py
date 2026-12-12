@@ -239,6 +239,7 @@ def render(title, desc, path, lead, sections, related, hub=False):
     if not hub: trail.append((title,path))
     links = ''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in related)
     details = {
+        BASE + 'investment-readiness/': 'investment-readiness-decision.fragment',
         BASE + 'final-walkthrough-checklist/': 'final-walkthrough-condition-and-funding.fragment',
         BASE + 'property-tour-checklist/': 'property-tour-buyer-evidence.fragment',
         BASE + 'furnished-property-inventory/': 'furnished-property-transfer-evidence.fragment',
@@ -255,7 +256,7 @@ def render(title, desc, path, lead, sections, related, hub=False):
     }
     modified = '2026-12-10' if path in updated_workbooks else None
     updated = '<span> · Updated December 10, 2026</span>' if modified else ''
-    if path == BASE + 'listing-screening-scorecard/':
+    if path in {BASE + 'listing-screening-scorecard/', BASE + 'investment-readiness/'}:
         modified = '2026-12-11'
         updated = '<span> · Updated December 11, 2026</span>'
     body = f'''<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner"><span class="eyebrow">STR buyer workbook</span><h1>{title}</h1><div class="article-meta">Published September 26, 2026{updated}</div></div></div></section>
