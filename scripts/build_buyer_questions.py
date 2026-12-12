@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "can-i-make-an-offer-contingent-on-confirming-short-term-rental-eligibility": "str-eligibility-offer-contingency.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-wilmington": "wilmington-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-wilmington": "wilmington-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-wisconsin-dells": "wisconsin-dells-airbnb-comparable-buying.fragment",
@@ -142,6 +143,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-make-an-offer-contingent-on-confirming-short-term-rental-eligibility/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-wilmington/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-wilmington/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-wisconsin-dells/": "2026-12-12",
