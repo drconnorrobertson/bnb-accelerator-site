@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-las-vegas": "las-vegas-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-las-vegas": "las-vegas-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-kissimmee": "kissimmee-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-kissimmee": "kissimmee-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-key-west": "key-west-airbnb-comparable-buying.fragment",
@@ -107,6 +109,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-las-vegas/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-las-vegas/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-kissimmee/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-kissimmee/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-key-west/": "2026-12-12",
