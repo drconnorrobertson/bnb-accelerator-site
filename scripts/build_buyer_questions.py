@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-verify-whether-the-septic-system-supports-the-advertised-guest-count": "septic-guest-count-evidence.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow": "broken-bow-turnkey-evidence.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach": "panama-city-beach-insurance-budget.fragment",
     "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer": "appraisal-evidence-review.fragment",
@@ -37,6 +38,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-verify-whether-the-septic-system-supports-the-advertised-guest-count/": "2026-12-11",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow/": "2026-12-11",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach/": "2026-12-11",
     BASE + "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer/": "2026-12-11",
