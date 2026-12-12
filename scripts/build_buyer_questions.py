@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-galveston": "galveston-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-galveston": "galveston-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-flagstaff": "flagstaff-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-finger-lakes": "finger-lakes-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-destin": "destin-airbnb-comparable-buying.fragment",
@@ -93,6 +95,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-galveston/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-galveston/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-flagstaff/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-finger-lakes/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-destin/": "2026-12-12",
