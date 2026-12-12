@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-hocking-hills": "hocking-hills-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-hocking-hills": "hocking-hills-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-hilton-head-island": "hilton-head-island-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-hilton-head-island": "hilton-head-island-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-gatlinburg": "gatlinburg-airbnb-comparable-buying.fragment",
@@ -99,6 +101,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-hocking-hills/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-hocking-hills/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-hilton-head-island/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-hilton-head-island/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-gatlinburg/": "2026-12-12",
