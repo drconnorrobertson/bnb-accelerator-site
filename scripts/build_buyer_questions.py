@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-finger-lakes": "finger-lakes-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-destin": "destin-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-charleston": "charleston-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-breckenridge": "breckenridge-airbnb-comparable-buying.fragment",
@@ -91,6 +92,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-finger-lakes/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-destin/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-charleston/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-breckenridge/": "2026-12-12",
