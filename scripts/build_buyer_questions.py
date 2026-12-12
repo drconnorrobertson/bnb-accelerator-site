@@ -21,6 +21,10 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-wilmington": "wilmington-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-wilmington": "wilmington-insurance-budget-depth.fragment",
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-wisconsin-dells": "wisconsin-dells-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-wisconsin-dells": "wisconsin-dells-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-tampa": "tampa-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-tampa": "tampa-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-st-augustine": "st-augustine-airbnb-comparable-buying.fragment",
@@ -138,6 +142,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-wilmington/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-wilmington/": "2026-12-12",
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-wisconsin-dells/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-wisconsin-dells/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-tampa/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-tampa/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-st-augustine/": "2026-12-12",
