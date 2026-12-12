@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-park-city": "park-city-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-park-city": "park-city-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-panama-city-beach": "panama-city-beach-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-palm-springs": "palm-springs-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-palm-springs": "palm-springs-insurance-budget-depth.fragment",
@@ -120,6 +122,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-park-city/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-park-city/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-panama-city-beach/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-palm-springs/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-palm-springs/": "2026-12-12",
