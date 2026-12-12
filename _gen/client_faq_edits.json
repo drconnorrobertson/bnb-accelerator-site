@@ -245,5 +245,9 @@
   "Can I close personally and transfer the property into an LLC later?": [
     "A later transfer depends on the current loan, ownership, occupancy and the proposed deed. Ask the servicer and your attorney to review the specific transfer before recording it. Certain loans acquired or securitized by Fannie Mae can qualify under its published servicing conditions. <a href=\"https://guide-servicing.fanniemae.com/svc/d1-4.1-02/allowable-exemptions-due-type-transfer\">Fannie Mae transfer guidance</a>",
     "Review title coverage, insurance, local registration, account authority and future refinance vesting separately. A deed transfer does not by itself change the borrower or release a personal obligation under the note. Ask for written decisions applicable to your property and loan."
+  ],
+  "Should I visit before or after closing?": [
+    "Visit during the inspection period if seeing the property could change your purchase decision and the owner has authorized access. Confirm the timing, who can attend and whether any agent walkthrough is included in your service agreement.",
+    "After closing, arrange access with the manager or site lead and bring a checklist for repairs, furnishing measurements, vendor coordination or guest-readiness testing."
   ]
 }

@@ -132,7 +132,7 @@ def render():
             assert answer, q
             items.append(f'<details class="faq" id="question-{n}"><summary>{tpl.esc(q)}</summary><div class="faq-answer">{answer}</div></details>')
             schema_answer = answer
-            if slug in {"closing-documents", "title-escrow-closing", "under-contract", "inspections-repairs", "renovation-budget-controls", "remote-buying", "utilities-access", "guest-safety-readiness", "appraisals", "llc-title-ownership", "portfolio-growth", "refinancing-exit"}:
+            if slug in {"closing-documents", "title-escrow-closing", "under-contract", "inspections-repairs", "renovation-budget-controls", "remote-buying", "utilities-access", "guest-safety-readiness", "appraisals", "llc-title-ownership", "portfolio-growth", "refinancing-exit", "site-visits-material-participation"}:
                 schema_answer = re.sub(r"</?a(?:\s[^>]+)?>", "", schema_answer)
             entities.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub("<[^>]+>", " ", schema_answer))}})
         prior = topics[max(0, i-1)]
@@ -168,6 +168,7 @@ def render():
             "llc-title-ownership": "str-llc-title-transfer-handoff.fragment",
             "portfolio-growth": "str-second-launch-capacity.fragment",
             "refinancing-exit": "str-no-refinance-exit-plan.fragment",
+            "site-visits-material-participation": "str-site-visit-evidence.fragment",
         }.get(slug)
         if topic_guide:
             modified = "2026-12-12"
