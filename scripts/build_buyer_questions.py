@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-savannah": "savannah-certificate-transfer.fragment",
     "how-do-i-prorate-deposits-from-future-vacation-rental-bookings-at-closing": "booking-proration-ledger.fragment",
     "how-do-i-review-a-property-management-contract-before-buying-a-vacation-rental": "buyer-management-contract-review.fragment",
     "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma": "special-assessment-proforma-timing.fragment",
@@ -29,6 +30,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-savannah/": "2026-12-11",
     BASE + "how-do-i-prorate-deposits-from-future-vacation-rental-bookings-at-closing/": "2026-12-11",
     BASE + "how-do-i-review-a-property-management-contract-before-buying-a-vacation-rental/": "2026-12-11",
     BASE + "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma/": "2026-12-11",
