@@ -169,5 +169,26 @@
   "When should my new property manager take over future bookings?": [
     "Set an explicit handoff date and responsibilities before closing. Confirm account permissions, guest communication, payout routing, cleaning schedules, existing reservations and launch readiness.",
     "Ownership does not automatically change the platform account or management contract. The seller, new manager and you should coordinate any required platform-approved transition."
+  ],
+  "Do I get to choose the title company?": [
+    "Ask your agent, attorney and lender whether the purchase contract names the title or settlement provider and which services you can shop for. Confirm the choice and fee in writing before opening escrow."
+  ],
+  "What is escrow?": [
+    "In a purchase, escrow is an arrangement under which an authorized holder handles money or documents under written instructions. Ask the holder who can authorize disbursement and which local and contractual steps come before recording, release and possession."
+  ],
+  "What is “cash to close”?": [
+    "Cash to close is the final amount the buyer must provide under the closing statement. It generally reflects the down payment, costs and prepaids, with adjustments for credited deposits, approved credits and prorations. Confirm the exact amount and accepted payment method with settlement."
+  ],
+  "When will I receive wire instructions?": [
+    "Ask settlement when funds are due and how to obtain verified instructions for each payment. Confirm whether it accepts a wire or another approved method before the deadline."
+  ],
+  "What should I review before I send my final wire?": [
+    "Review the current settlement figures and explain any changes with your lender or settlement contact. Verify the recipient and instructions through an independently obtained phone number before sending funds."
+  ],
+  "What should I do if I see a fee or charge on the closing statement that I do not recognize?": [
+    "Ask the settlement agent or lender to identify the fee, who receives it and what authorizes it. Ask your transaction contact to track an unresolved item and request an updated dated statement if a change is needed."
+  ],
+  "What happens if something on the closing statement is incorrect?": [
+    "Notify the document issuer and your transaction contact with the specific line, expected amount and supporting document. Confirm which signed or approved revision controls before authorizing payment."
   ]
 }

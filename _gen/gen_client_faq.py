@@ -131,7 +131,10 @@ def render():
             answer = paragraphs(item["lines"])
             assert answer, q
             items.append(f'<details class="faq" id="question-{n}"><summary>{tpl.esc(q)}</summary><div class="faq-answer">{answer}</div></details>')
-            entities.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub("<[^>]+>", " ", answer))}})
+            schema_answer = answer
+            if slug in {"closing-documents", "title-escrow-closing"}:
+                schema_answer = re.sub(r"</?a(?:\s[^>]+)?>", "", schema_answer)
+            entities.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub("<[^>]+>", " ", schema_answer))}})
         prior = topics[max(0, i-1)]
         following = topics[min(len(topics)-1, i+1)]
         compliance = slug == "compliance-regulations"
@@ -152,6 +155,13 @@ def render():
         if amenity_investment or management_vendors or launch_readiness or manager_reporting or vendor_payments or listing_handoff or offer_funds or seller_credit:
             modified = "2026-12-11"
             updated_label = "December 11, 2026"
+        closing_guide = {
+            "closing-documents": "str-closing-documents-evidence.fragment",
+            "title-escrow-closing": "str-title-escrow-handoff.fragment",
+        }.get(slug)
+        if closing_guide:
+            modified = "2026-12-12"
+            updated_label = "December 12, 2026"
         body = hero(title, intro, "Client FAQ") + f'<section><div class="wrap wrap-narrow"><p class="lead">Practical answers for buying and launching a short-term rental with BNB Accelerator. Updated {updated_label}.</p><nav class="faq-nav" aria-label="Related resources"><a href="{HUB}">All client questions</a><a href="{tpl.esc(related_url)}">{tpl.esc(related_label)}</a><a href="/apply/">Book a Call</a></nav>' + "".join(items) + f'<nav class="faq-nav" aria-label="More FAQ topics"><a href="{HUB}{prior[0]}/">{tpl.esc(prior[1])}</a><a href="{HUB}{following[0]}/">{tpl.esc(following[1])}</a></nav></div></section>'
         if compliance:
             body += (ROOT / "content/str-compliance-address-evidence.fragment").read_text(encoding="utf-8")
@@ -173,6 +183,8 @@ def render():
             body += (ROOT / "content/offer-proof-of-funds-packet.fragment").read_text(encoding="utf-8")
         if seller_credit:
             body += (ROOT / "content/seller-credit-offer-review.fragment").read_text(encoding="utf-8")
+        if closing_guide:
+            body += (ROOT / "content" / closing_guide).read_text(encoding="utf-8")
         body += tpl.cta_band("Plan your next STR purchase", "Discuss your budget, target markets and timeline with our acquisition team.")
         schema = tpl.graph(json.dumps({"@type": "FAQPage", "url": tpl.SITE + path, "dateModified": modified, "mainEntity": entities}), tpl.breadcrumb_schema([("Home", "/"), ("FAQ", "/faq/"), ("Client questions", HUB), (title, path)]))
         write(path, title, intro, body, schema)
