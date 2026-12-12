@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-verify-who-owns-the-furniture-in-a-turnkey-vacation-rental": "turnkey-furniture-ownership-review.fragment",
     "how-do-i-find-out-if-an-hoa-allows-airbnb": "hoa-allows-airbnb-buyer-review.fragment",
     "who-pays-lodging-taxes-when-i-buy-an-existing-airbnb": "lodging-tax-closing-allocation.fragment",
     "do-i-need-a-new-lodging-tax-account-after-buying-a-vacation-rental": "buyer-lodging-tax-account.fragment",
@@ -44,6 +45,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-verify-who-owns-the-furniture-in-a-turnkey-vacation-rental/": "2026-12-11",
     BASE + "how-do-i-find-out-if-an-hoa-allows-airbnb/": "2026-12-11",
     BASE + "who-pays-lodging-taxes-when-i-buy-an-existing-airbnb/": "2026-12-11",
     BASE + "do-i-need-a-new-lodging-tax-account-after-buying-a-vacation-rental/": "2026-12-11",
