@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-scottsdale": "scottsdale-airbnb-comparable-buying.fragment",
     "what-should-i-inspect-before-buying-a-historic-home-for-short-term-rentals": "historic-home-buyer-inspection.fragment",
     "how-do-i-verify-who-owns-the-furniture-in-a-turnkey-vacation-rental": "turnkey-furniture-ownership-review.fragment",
     "how-do-i-find-out-if-an-hoa-allows-airbnb": "hoa-allows-airbnb-buyer-review.fragment",
@@ -46,6 +47,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-scottsdale/": "2026-12-11",
     BASE + "what-should-i-inspect-before-buying-a-historic-home-for-short-term-rentals/": "2026-12-11",
     BASE + "how-do-i-verify-who-owns-the-furniture-in-a-turnkey-vacation-rental/": "2026-12-11",
     BASE + "how-do-i-find-out-if-an-hoa-allows-airbnb/": "2026-12-11",
