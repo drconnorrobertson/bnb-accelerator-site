@@ -12,6 +12,9 @@ import xml.etree.ElementTree as ET
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
+EDITORIAL_REVISIONS = {
+    f"/{SECTION}/acquisition-support-a-frame/": ("acquisition-support-a-frame.fragment", "2026-12-12"),
+}
 START = "<!-- decision-worksheets:start -->"
 END = "<!-- decision-worksheets:end -->"
 
@@ -192,6 +195,18 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
             {"@type": "ListItem", "position": 3, "name": heading},
         ],
     }).replace("<", "\\u003c")
+    worksheet_route = route(decision, scenario)
+    editorial = ""
+    revision_schema = ""
+    if worksheet_route in EDITORIAL_REVISIONS:
+        filename, modified = EDITORIAL_REVISIONS[worksheet_route]
+        fragment = Path(__file__).resolve().parent.parent / "content" / filename
+        editorial = fragment.read_text(encoding="utf-8")
+        revision = json.dumps({
+            "@context": "https://schema.org", "@type": "WebPage",
+            "url": ORIGIN + worksheet_route, "name": heading, "dateModified": modified,
+        })
+        revision_schema = f'<script type="application/ld+json">{revision}</script>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -200,7 +215,7 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
   <title>{e(heading)} | {BRAND}</title>
   <meta name="description" content="{e(meta, quote=True)}">
   <link rel="canonical" href="{ORIGIN}{route(decision, scenario)}">
-  <script type="application/ld+json">{breadcrumb}</script>
+  <script type="application/ld+json">{breadcrumb}</script>{revision_schema}
   <link rel="stylesheet" href="{STYLESHEET}">
   <style>
     .worksheet {{max-width: 52rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); color: #1e2e2a; background: #fff; line-height: 1.65}}
@@ -235,7 +250,7 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         <tr><th scope="row">Decision</th><td>Complete {e(decision.deliverable)}. Add the reason for proceeding, revising or pausing.</td></tr>
       </tbody>
     </table>
-    <p>{worksheet_download(decision, scenario, priorities)}</p>
+    <p>{worksheet_download(decision, scenario, priorities)}</p>{editorial}
     {financing_quote_links(decision)}
     <p class="action">{link(CTA, CTA_LABEL)}</p>
     <h2>Related guides and worksheets</h2>
@@ -336,6 +351,8 @@ def add_sitemap(output, urls):
         ORIGIN + f"/{SECTION}/acquisition-support-{slug}/"
         for slug in ("duplex", "penthouse", "lake-house", "ski-condo", "beach-house", "urban-condo", "a-frame", "barn-conversion")
     }
+    dates = {url: "2026-11-28" for url in revised_urls}
+    dates.update({ORIGIN + path: date for path, (_, date) in EDITORIAL_REVISIONS.items()})
     entries = {node.findtext(tag("loc")): node for node in root.findall(tag("url"))}
     for url in urls:
         entry = entries.get(url)
@@ -343,11 +360,11 @@ def add_sitemap(output, urls):
             entry = ET.SubElement(root, tag("url"))
             ET.SubElement(entry, tag("loc")).text = url
             entries[url] = entry
-        if url in revised_urls:
+        if url in dates:
             lastmod = entry.find(tag("lastmod"))
             if lastmod is None:
                 lastmod = ET.SubElement(entry, tag("lastmod"))
-            lastmod.text = "2026-11-28"
+            lastmod.text = dates[url]
     tree.write(target, encoding="utf-8", xml_declaration=True)
 
 
