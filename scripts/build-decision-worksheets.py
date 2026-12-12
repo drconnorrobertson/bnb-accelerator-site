@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/buyer-agent-penthouse/": ("buyer-agent-penthouse.fragment", "2026-12-12"),
+    f"/{SECTION}/buyer-agent-townhouse/": ("buyer-agent-townhouse.fragment", "2026-12-12"),
+    f"/{SECTION}/buyer-agent-desert-home/": ("buyer-agent-desert-home.fragment", "2026-12-12"),
     f"/{SECTION}/buyer-agent-a-frame/": ("buyer-agent-a-frame.fragment", "2026-12-12"),
     f"/{SECTION}/buyer-agent-barn-conversion/": ("buyer-agent-barn-conversion.fragment", "2026-12-12"),
     f"/{SECTION}/buyer-agent-basement-suite/": ("buyer-agent-basement-suite.fragment", "2026-12-12"),
