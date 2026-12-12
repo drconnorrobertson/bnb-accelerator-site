@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "what-should-i-inspect-before-buying-a-historic-home-for-short-term-rentals": "historic-home-buyer-inspection.fragment",
     "how-do-i-verify-who-owns-the-furniture-in-a-turnkey-vacation-rental": "turnkey-furniture-ownership-review.fragment",
     "how-do-i-find-out-if-an-hoa-allows-airbnb": "hoa-allows-airbnb-buyer-review.fragment",
     "who-pays-lodging-taxes-when-i-buy-an-existing-airbnb": "lodging-tax-closing-allocation.fragment",
@@ -45,6 +46,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-should-i-inspect-before-buying-a-historic-home-for-short-term-rentals/": "2026-12-11",
     BASE + "how-do-i-verify-who-owns-the-furniture-in-a-turnkey-vacation-rental/": "2026-12-11",
     BASE + "how-do-i-find-out-if-an-hoa-allows-airbnb/": "2026-12-11",
     BASE + "who-pays-lodging-taxes-when-i-buy-an-existing-airbnb/": "2026-12-11",
