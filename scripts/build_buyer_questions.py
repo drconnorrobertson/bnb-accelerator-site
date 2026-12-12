@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-asheville": "asheville-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-estes-park": "estes-park-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-south-lake-tahoe": "south-lake-tahoe-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-fort-lauderdale": "fort-lauderdale-airbnb-comparable-buying.fragment",
@@ -84,6 +85,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-asheville/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-estes-park/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-south-lake-tahoe/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-fort-lauderdale/": "2026-12-12",
