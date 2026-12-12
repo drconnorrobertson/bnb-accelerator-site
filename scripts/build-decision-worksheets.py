@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/buyer-agent-conversion/": ("buyer-agent-conversion.fragment", "2026-12-12"),
+    f"/{SECTION}/buyer-agent-multi-building-compound/": ("buyer-agent-multi-building-compound.fragment", "2026-12-12"),
+    f"/{SECTION}/buyer-agent-property-with-pool/": ("buyer-agent-property-with-pool.fragment", "2026-12-12"),
     f"/{SECTION}/buyer-agent-manufactured-home/": ("buyer-agent-manufactured-home.fragment", "2026-12-12"),
     f"/{SECTION}/buyer-agent-modular-home/": ("buyer-agent-modular-home.fragment", "2026-12-12"),
     f"/{SECTION}/buyer-agent-tiny-home/": ("buyer-agent-tiny-home.fragment", "2026-12-12"),
