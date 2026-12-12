@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach": "panama-city-beach-insurance-budget.fragment",
     "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer": "appraisal-evidence-review.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-san-diego": "san-diego-stro-tier-readiness.fragment",
     "can-you-airbnb-in-orlando": "orlando-hosted-vs-whole-unit.fragment",
@@ -35,6 +36,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach/": "2026-12-11",
     BASE + "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer/": "2026-12-11",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-san-diego/": "2026-12-11",
     BASE + "can-you-airbnb-in-orlando/": "2026-12-11",
