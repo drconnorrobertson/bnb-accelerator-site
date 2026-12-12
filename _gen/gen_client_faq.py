@@ -132,7 +132,7 @@ def render():
             assert answer, q
             items.append(f'<details class="faq" id="question-{n}"><summary>{tpl.esc(q)}</summary><div class="faq-answer">{answer}</div></details>')
             schema_answer = answer
-            if slug in {"closing-documents", "title-escrow-closing", "under-contract", "inspections-repairs", "renovation-budget-controls"}:
+            if slug in {"closing-documents", "title-escrow-closing", "under-contract", "inspections-repairs", "renovation-budget-controls", "remote-buying", "utilities-access", "guest-safety-readiness"}:
                 schema_answer = re.sub(r"</?a(?:\s[^>]+)?>", "", schema_answer)
             entities.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub("<[^>]+>", " ", schema_answer))}})
         prior = topics[max(0, i-1)]
@@ -161,6 +161,9 @@ def render():
             "under-contract": "str-under-contract-deadline-workflow.fragment",
             "inspections-repairs": "str-inspections-repair-scope.fragment",
             "renovation-budget-controls": "str-renovation-budget-controls.fragment",
+            "remote-buying": "str-remote-purchase-evidence.fragment",
+            "utilities-access": "str-utilities-access-transfer.fragment",
+            "guest-safety-readiness": "str-guest-safety-acceptance.fragment",
         }.get(slug)
         if topic_guide:
             modified = "2026-12-12"
