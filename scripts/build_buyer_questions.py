@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-myrtle-beach": "myrtle-beach-airbnb-comparable-buying.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-myrtle-beach": "myrtle-beach-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-miami": "miami-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-miami": "miami-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-las-vegas": "las-vegas-airbnb-comparable-buying.fragment",
@@ -111,6 +113,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-myrtle-beach/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-myrtle-beach/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-miami/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-miami/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-las-vegas/": "2026-12-12",
