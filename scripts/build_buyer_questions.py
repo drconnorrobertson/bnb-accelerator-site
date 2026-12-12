@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-austin": "austin-insurance-budget-depth.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-asheville": "asheville-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-gulf-shores": "gulf-shores-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-broken-bow": "broken-bow-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-fredericksburg": "fredericksburg-airbnb-comparable-buying.fragment",
@@ -59,6 +61,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-austin/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-asheville/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-gulf-shores/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-broken-bow/": "2026-12-11",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-fredericksburg/": "2026-12-11",
