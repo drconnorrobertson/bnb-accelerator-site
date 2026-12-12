@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow": "broken-bow-turnkey-evidence.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach": "panama-city-beach-insurance-budget.fragment",
     "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer": "appraisal-evidence-review.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-san-diego": "san-diego-stro-tier-readiness.fragment",
@@ -36,6 +37,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow/": "2026-12-11",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach/": "2026-12-11",
     BASE + "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer/": "2026-12-11",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-san-diego/": "2026-12-11",
