@@ -161,11 +161,11 @@ ANSWERS = [
     ),
     (
         ("what documents do lenders accept as proof of vacation rental income",),
-        "Request the lender's actual documentation checklist. Depending on the product and the facts, it may call for tax returns, leases, an appraiser's rent schedule, seller operating history, channel statements or an accepted third-party report. A gross payout screenshot can help start the conversation, but the lender determines what substantiates qualifying rent.",
-        ["Request a written required-document list for an operating property and for a new listing.",
-         "Reconcile supported booking statements to actual deposits, separating refunds and pass-through items.",
-         "Ask which documents are required by the lock or funding deadline and how stale they can be."],
-        [RENT, DSCR],
+        "Ask the lender which program and documentation path applies. For an eligible one-unit investment purchase under Fannie Mae's current short-term rental rule, the lender uses a long-term-rental Form 1007 or validated short-term rental comparables from an MLS or property management company. Seller payouts help with purchase diligence. Fannie Mae's refinance documentation follows a different path, and DSCR lenders set their own requirements.",
+        ["Ask the lender to confirm the program, current housing payment evidence and legal-use evidence for the exact property.",
+         "For validated purchase comparables, confirm the lender will retain data on three relevant properties with rates, days rented and relevant use factors.",
+         "Review the lender's qualifying calculation and track seller booking records separately from the loan file requirements."],
+        [("https://selling-guide.fanniemae.com/sel/b3-3.8-03/rental-income-subject-property-short-term-rental", "Fannie Mae short-term rental income documentation"), DSCR],
     ),
     (
         ("what happens if an airbnb appraisal comes in below my offer",),
