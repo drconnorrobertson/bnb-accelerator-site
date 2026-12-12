@@ -2435,6 +2435,7 @@
   },
   {
     "slug": "insurance-quote-vs-binder-policy",
+    "dateModified": "2026-12-12",
     "title": "Insurance Quote vs Binder vs Issued Policy for an STR",
     "description": "Identify which insurance document supports pricing, temporary coverage and the final contract.",
     "intro": "An insurance quote can help price a purchase without proving that coverage has begun. A binder can document temporary coverage under its terms, while an issued policy contains the insurance contract and associated forms. An STR buyer needs a controlled progression between these documents, with the proposed rental use disclosed and the effective date confirmed by the responsible insurance professional.",

@@ -413,5 +413,6 @@
   "/short-term-rental-questions/buying/does-vacation-rental-insurance-cover-loss-of-rental-income-after-storm-damage/": "buyer-storm-rental-income-depth.fragment",
   "/short-term-rental-questions/buying/how-much-does-airbnb-insurance-cost/": "buyer-airbnb-insurance-cost-depth.fragment",
   "/short-term-rental-questions/buying/how-do-i-compare-short-term-rental-insurance-quotes-before-buying/": "buyer-compare-str-insurance-quotes-depth.fragment",
-  "/short-term-rental-questions/buying/can-i-get-short-term-rental-insurance-before-closing/": "buyer-str-insurance-before-closing-depth.fragment"
+  "/short-term-rental-questions/buying/can-i-get-short-term-rental-insurance-before-closing/": "buyer-str-insurance-before-closing-depth.fragment",
+  "/field-guides/insurance-quote-vs-binder-policy/": "str-insurance-underwriting-revisions.fragment"
 }

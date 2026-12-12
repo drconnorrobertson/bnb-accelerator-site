@@ -9,7 +9,7 @@ def e(value):return html.escape(value,quote=True)
 def link(url,label):return '<a href="'+e(url)+'">'+e(label)+'</a>'
 def page(g,body):
  path=HUB+g['slug']+'/'
- schema={'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':SITE+'/#organization','name':'BNB Accelerator','url':SITE+'/'},{'@type':g.get('kind','Article'),'headline':g['title'],'description':g['description'],'datePublished':DATE,'dateModified':DATE,'mainEntityOfPage':SITE+path,'publisher':{'@id':SITE+'/#organization'},'author':{'@type':'Organization','name':'BNB Accelerator editorial'},'citation':[s['url'] for s in g['sources']]},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':SITE+'/'},{'@type':'ListItem','position':2,'name':'Field guides','item':SITE+HUB},{'@type':'ListItem','position':3,'name':g['title'],'item':SITE+path}]}]}
+ schema={'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':SITE+'/#organization','name':'BNB Accelerator','url':SITE+'/'},{'@type':g.get('kind','Article'),'headline':g['title'],'description':g['description'],'datePublished':DATE,'dateModified':g.get('dateModified',DATE),'mainEntityOfPage':SITE+path,'publisher':{'@id':SITE+'/#organization'},'author':{'@type':'Organization','name':'BNB Accelerator editorial'},'citation':[s['url'] for s in g['sources']]},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':SITE+'/'},{'@type':'ListItem','position':2,'name':'Field guides','item':SITE+HUB},{'@type':'ListItem','position':3,'name':g['title'],'item':SITE+path}]}]}
  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(g['title'])+' | BNB Accelerator</title><meta name="description" content="'+e(g['description'])+'"><meta name="robots" content="index, follow"><link rel="canonical" href="'+SITE+path+'"><meta property="og:title" content="'+e(g['title'])+'"><meta property="og:description" content="'+e(g['description'])+'"><meta property="og:url" content="'+SITE+path+'"><meta property="og:type" content="article"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="'+e(g['title'])+'"><meta name="twitter:description" content="'+e(g['description'])+'"><link rel="stylesheet" href="/assets/field-guides.css"><script defer src="/assets/field-guides.js"></script><style>h1,h2,a{overflow-wrap:anywhere}header nav a,nav.guide-nav a{display:inline-flex;align-items:center;min-height:44px}nav.guide-nav{gap:16px}.review-date{font-size:14px;color:#59625d}</style><script type="application/ld+json">'+json.dumps(schema).replace('<','\\u003c')+'</script></head><body><a class="skip" href="#main">Skip to content</a><header>'+link('/','BNB Accelerator')+'<nav aria-label="Primary">'+link(HUB,'Field guides')+link('/resources/str-investor-library/','Investor journey')+link('/apply/','Discuss acquisition support')+'</nav></header><main id="main">'+body+'</main><footer><p>BNB Accelerator · Acquisition and owner oversight. Examples are hypothetical and do not describe client results.</p><p>These planning guides organize evidence and decisions. Confirm property-specific requirements and professional conclusions with the responsible adviser or provider.</p>'+link(HUB,'Browse all field guides')+'</footer></body></html>'
 def main():
  guides=json.loads((ROOT/'content/buyer-verification-guides.json').read_text());routes=[]
@@ -45,9 +45,16 @@ def main():
   g=dict(slug='page/'+str(number),title=title,description='Practical BNB buyer and operating decision guides, page '+str(number)+'.',sources=[],kind='CollectionPage')
   dest=ROOT/route.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page(g,body).replace('</head>',navstyle+'</head>'))
  sm=ROOT/'sitemap-field-guides.xml';ET.register_namespace('','http://www.sitemaps.org/schemas/sitemap/0.9');tree=ET.parse(sm);r=tree.getroot();existing={n.find('{*}loc').text:n for n in r}
+ review_dates={SITE+HUB+g['slug']+'/':g['dateModified'] for g in guides if 'dateModified' in g}
  for route in routes:
-  if SITE+route in existing:continue
-  n=ET.SubElement(r,'{http://www.sitemaps.org/schemas/sitemap/0.9}url');ET.SubElement(n,'{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text=SITE+route;ET.SubElement(n,'{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod').text=DATE
+  loc=SITE+route
+  if loc in existing:
+   if loc in review_dates:
+    lastmod=existing[loc].find('{*}lastmod')
+    if lastmod is None:lastmod=ET.SubElement(existing[loc],'{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')
+    lastmod.text=review_dates[loc]
+   continue
+  n=ET.SubElement(r,'{http://www.sitemaps.org/schemas/sitemap/0.9}url');ET.SubElement(n,'{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text=SITE+route;ET.SubElement(n,'{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod').text=review_dates.get(loc,DATE)
  if SITE+HUB in existing:
   n=existing[SITE+HUB].find('{*}lastmod')
   if n is not None:n.text=max(n.text or DATE, DATE)
