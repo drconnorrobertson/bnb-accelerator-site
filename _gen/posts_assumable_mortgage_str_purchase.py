@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """STR acquisition decision when a seller advertises an assumable mortgage."""
 
+from pathlib import Path
+
 import blog
+
+EDITORIAL = Path(__file__).resolve().parents[1] / "content/str-assumable-mortgage-decision.fragment"
 
 
 POSTS = [{
@@ -11,6 +15,8 @@ POSTS = [{
     "h1": "Can you buy a short-term rental with an assumable mortgage?",
     "description": "Before buying an STR with the seller's mortgage, test actual assumption approval, investment use, equity-gap cash, closing time, and return versus a new loan.",
     "date": "2026-09-24",
+    "modified": "2026-12-12",
+    "editorial": EDITORIAL.read_text(encoding="utf-8"),
     "category": "Financing",
     "lead": "Possibly, but an advertised low-rate mortgage is not an approved financing plan for a short-term-rental buyer. The existing loan must permit an assumption, its servicer must approve you and your intended use, and you must fund the difference between the purchase price and the remaining loan balance. A low payment can still produce a weak deal if the required cash consumes your furnishing and reserve budget or if the assumption cannot close on time. Treat the seller's loan as an option to verify, then underwrite the same STR with a new investment-property loan so the purchase does not depend on an unconfirmed exception.",
     "sections": [

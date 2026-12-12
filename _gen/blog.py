@@ -56,7 +56,9 @@ def render_post(post):
     path = f"/blog/{slug}/"
     url = tpl.SITE + path
     trail = [("Home", "/"), ("Blog", "/blog/"), (post["title"], path)]
-    mins = read_minutes(post)
+    editorial = post.get("editorial")
+    minutes = (max(6, round(len(re.sub(r"<[^>]*>", " ", editorial).split()) / 210))
+               if editorial else read_minutes(post))
 
     rel = "\n".join(f"            <li>{r}</li>" for r in post["related"])
 
@@ -76,7 +78,7 @@ def render_post(post):
         <span class="eyebrow">{post["category"]}</span>
         <h1>{post["h1"]}</h1>
         <div class="article-meta">
-          <span>Published {fmt_date(post["date"])}</span>{'<span>&middot;</span><span>Updated ' + fmt_date(post['modified']) + '</span>' if post.get('modified') else ''}<span>&middot;</span><span>{mins} min read</span>
+          <span>Published {fmt_date(post["date"])}</span>{'<span>&middot;</span><span>Updated ' + fmt_date(post['modified']) + '</span>' if post.get('modified') else ''}<span>&middot;</span><span>{minutes} min read</span>
         </div>
       </div>
     </div>
@@ -88,7 +90,7 @@ def render_post(post):
 
         <p class="lead">{post["lead"]}</p>
 
-{sections_html(post["sections"])}
+{editorial if editorial else sections_html(post["sections"])}
 
         <div class="callout">
           <h3>Keep reading</h3>
