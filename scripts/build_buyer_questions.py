@@ -21,11 +21,13 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma": "special-assessment-proforma-timing.fragment",
     "is-buying-a-short-term-rental-a-good-investment": "buyer-investment-depth.fragment",
     "what-are-typical-vacation-rental-management-fees-in-pigeon-forge": "buyer-pigeon-forge-management-fees.fragment",
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma/": "2026-12-11",
     BASE + "what-are-typical-vacation-rental-management-fees-in-pigeon-forge/": "2026-12-11",
     BASE + "how-much-does-airbnb-insurance-cost/": "2026-11-29",
     BASE + "how-do-i-compare-short-term-rental-insurance-quotes-before-buying/": "2026-11-29",
