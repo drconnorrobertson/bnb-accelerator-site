@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-branson": "branson-insurance-budget-depth.fragment",
+    "how-much-should-i-budget-for-short-term-rental-insurance-in-blue-ridge": "blue-ridge-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-broken-bow": "broken-bow-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-big-bear-lake": "big-bear-lake-insurance-budget-depth.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-austin": "austin-insurance-budget-depth.fragment",
@@ -63,6 +65,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-branson/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-blue-ridge/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-broken-bow/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-big-bear-lake/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-austin/": "2026-12-12",
