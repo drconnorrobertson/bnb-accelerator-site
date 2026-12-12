@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "can-i-get-a-mortgage-on-an-airbnb-with-unpermitted-bedrooms": "unpermitted-bedroom-financing.fragment",
     "how-do-i-underwrite-an-airbnb-if-insurance-is-only-available-through-a-surplus-lines-carrier": "surplus-lines-underwriting.fragment",
     "how-do-i-verify-whether-the-septic-system-supports-the-advertised-guest-count": "septic-guest-count-evidence.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow": "broken-bow-turnkey-evidence.fragment",
@@ -39,6 +40,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-mortgage-on-an-airbnb-with-unpermitted-bedrooms/": "2026-12-11",
     BASE + "how-do-i-underwrite-an-airbnb-if-insurance-is-only-available-through-a-surplus-lines-carrier/": "2026-12-11",
     BASE + "how-do-i-verify-whether-the-septic-system-supports-the-advertised-guest-count/": "2026-12-11",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow/": "2026-12-11",
