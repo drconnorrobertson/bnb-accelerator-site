@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/acquisition-support-barn-conversion/": ("acquisition-support-barn-conversion.fragment", "2026-12-12"),
+    f"/{SECTION}/acquisition-support-duplex/": ("acquisition-support-duplex.fragment", "2026-12-12"),
+    f"/{SECTION}/acquisition-support-penthouse/": ("acquisition-support-penthouse.fragment", "2026-12-12"),
     f"/{SECTION}/acquisition-support-a-frame/": ("acquisition-support-a-frame.fragment", "2026-12-12"),
 }
 START = "<!-- decision-worksheets:start -->"
