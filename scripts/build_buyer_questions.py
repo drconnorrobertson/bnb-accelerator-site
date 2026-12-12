@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-find-comparable-airbnb-listings-before-buying-in-panama-city-beach": "panama-city-beach-airbnb-comparable-buying.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-palm-springs": "palm-springs-airbnb-comparable-buying.fragment",
     "how-much-should-i-budget-for-short-term-rental-insurance-in-palm-springs": "palm-springs-insurance-budget-depth.fragment",
     "how-do-i-find-comparable-airbnb-listings-before-buying-in-outer-banks": "outer-banks-airbnb-comparable-buying.fragment",
@@ -119,6 +120,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-panama-city-beach/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-palm-springs/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-palm-springs/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-outer-banks/": "2026-12-12",
@@ -202,7 +204,7 @@ EDITORIAL_REVISIONS = {
     BASE + "how-do-i-underwrite-an-airbnb-if-insurance-is-only-available-through-a-surplus-lines-carrier/": "2026-12-11",
     BASE + "how-do-i-verify-whether-the-septic-system-supports-the-advertised-guest-count/": "2026-12-11",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow/": "2026-12-11",
-    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach/": "2026-12-11",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach/": "2026-12-12",
     BASE + "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer/": "2026-12-11",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-san-diego/": "2026-12-11",
     BASE + "can-you-airbnb-in-orlando/": "2026-12-11",
