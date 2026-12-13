@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "what-are-typical-vacation-rental-management-fees-in-breckenridge": "breckenridge-management-fee-comparison.fragment",
     "what-are-typical-vacation-rental-management-fees-in-boone": "boone-management-fee-comparison.fragment",
     "what-are-typical-vacation-rental-management-fees-in-orlando": "orlando-management-fee-comparison.fragment",
     "what-are-typical-vacation-rental-management-fees-in-panama-city-beach": "panama-city-beach-management-fee-comparison.fragment",
@@ -165,6 +166,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-are-typical-vacation-rental-management-fees-in-breckenridge/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-boone/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-orlando/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-panama-city-beach/": "2026-12-13",
