@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-pigeon-forge-allows-short-term-rentals/": 'Identify the cabin’s parcel and unit, then check the municipal boundary and zoning layer. Give City Planning or the responsible county office the exact planned occupancy and rental use, and get a written response before counting rental income.',
     BASE + "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement/": 'Confirm the dwelling’s current City or Sevier County rental conditions before setting a minimum stay. Check whether a separate night minimum comes from recorded restrictions, management terms, or the booking calendar, and confirm how the authority treats a 30-night stay.',
     BASE + "how-seasonal-is-vacation-rental-income-in-pigeon-forge/": 'Model Pigeon Forge cabin cash by month using seller statements, comparable stays, and relevant dates such as Dollywood festivals and LeConte Center events. Map payout dates to expenses to see the reserves needed when a busy month is followed by a quiet one.',
     BASE + "is-buying-an-airbnb-in-pigeon-forge-a-good-investment/": 'Before bidding on a Pigeon Forge cabin, verify the buyer’s rental eligibility, the income supported by records, and the cost to open. Calculate an offer ceiling from cash and debt limits, then see if the deal can withstand slower bookings or a lawful fallback.',
@@ -104,6 +105,7 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-pigeon-forge-allows-short-term-rentals": "pigeon-forge-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-pigeon-forge-a-good-investment": "pigeon-forge-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-pigeon-forge": "pigeon-forge-seasonal-income-depth.fragment",
     "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement": "pigeon-forge-minimum-stay-depth.fragment",
@@ -378,6 +380,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/pigeon-forge-tn/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-pigeon-forge-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-pigeon-forge-a-good-investment/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-pigeon-forge/": "2026-12-13",
     BASE + "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement/": "2026-12-13",
@@ -964,6 +968,9 @@ def build(public):
         elif market_path == BASE + "markets/gatlinburg-tn/":
             answer = 'Use the Gatlinburg buyer guides to screen an address, test the rental economics, compare funding, and decide which findings matter before closing.'
             content = (ROOT / "content" / "gatlinburg-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/pigeon-forge-tn/":
+            answer = 'Follow a Pigeon Forge cabin purchase from the first listing screen through rental approvals, seller records, lender quotes, and the handoff to your opening team.'
+            content = (ROOT / "content" / "pigeon-forge-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
