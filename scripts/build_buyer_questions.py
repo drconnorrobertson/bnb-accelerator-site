@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-big-bear-lake-allows-short-term-rentals": "big-bear-lake-address-evidence.fragment",
+    "how-do-i-check-if-a-specific-address-in-san-diego-allows-short-term-rentals": "san-diego-address-evidence.fragment",
     "how-do-i-check-if-a-specific-address-in-joshua-tree-allows-short-term-rentals": "joshua-tree-address-eligibility-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-palm-springs-allows-short-term-rentals": "palm-springs-address-eligibility-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-flagstaff-allows-short-term-rentals": "flagstaff-address-license-depth.fragment",
@@ -205,6 +207,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-big-bear-lake-allows-short-term-rentals/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-san-diego-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-joshua-tree-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-palm-springs-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-flagstaff-allows-short-term-rentals/": "2026-12-13",
@@ -375,9 +379,9 @@ EDITORIAL_REVISIONS = {
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-broken-bow/": "2026-12-11",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-panama-city-beach/": "2026-12-12",
     BASE + "what-happens-if-an-airbnb-appraisal-comes-in-below-my-offer/": "2026-12-11",
-    BASE + "can-i-get-a-new-short-term-rental-permit-in-san-diego/": "2026-12-11",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-san-diego/": "2026-12-13",
     BASE + "can-you-airbnb-in-orlando/": "2026-12-11",
-    BASE + "can-i-get-a-new-short-term-rental-permit-in-big-bear-lake/": "2026-12-11",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-big-bear-lake/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-miami-allows-short-term-rentals/": "2026-12-11",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-savannah/": "2026-12-11",
     BASE + "how-do-i-prorate-deposits-from-future-vacation-rental-bookings-at-closing/": "2026-12-11",
