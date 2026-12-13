@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "what-are-typical-vacation-rental-management-fees-in-broken-bow": "broken-bow-management-fee-comparison.fragment",
     "what-are-typical-vacation-rental-management-fees-in-austin": "austin-management-fee-comparison.fragment",
     "are-vacation-rentals-profitable": "seasonal-vacation-rental-profit.fragment",
     "how-to-calculate-airbnb-profit": "airbnb-profit-monthly-close.fragment",
@@ -152,6 +153,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-are-typical-vacation-rental-management-fees-in-broken-bow/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-austin/": "2026-12-13",
     BASE + "are-vacation-rentals-profitable/": "2026-12-13",
     BASE + "how-to-calculate-airbnb-profit/": "2026-12-13",
