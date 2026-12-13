@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-joshua-tree-allows-short-term-rentals": "joshua-tree-address-eligibility-depth.fragment",
+    "how-do-i-check-if-a-specific-address-in-palm-springs-allows-short-term-rentals": "palm-springs-address-eligibility-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-flagstaff-allows-short-term-rentals": "flagstaff-address-license-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-sedona-allows-short-term-rentals": "sedona-rental-address-evidence.fragment",
     "how-do-i-check-if-a-specific-address-in-scottsdale-allows-short-term-rentals": "scottsdale-address-permit-evidence.fragment",
@@ -203,6 +205,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-joshua-tree-allows-short-term-rentals/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-palm-springs-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-flagstaff-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-sedona-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-scottsdale-allows-short-term-rentals/": "2026-12-13",
