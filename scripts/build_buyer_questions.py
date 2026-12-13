@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-sedona-have-a-minimum-night-requirement/": 'Sedona uses stays under 30 consecutive days to define short-term rentals. To set the shortest stay for a particular property, verify its City or county requirements, check applicable private restrictions, and test the booking rules across your channels.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-sedona/": 'Build a month-by-month Sedona forecast from comparable properties and property-level records. Separate stays from the month when payouts arrive, then test the effect of access disruptions, slower periods and maintenance on the cash reserve.',
+    BASE + "is-buying-an-airbnb-in-sedona-a-good-investment/": 'Evaluate the Sedona property against the permitted rental configuration, cash to open, actual comparable income and year-round costs. Decide which terms justify proceeding, which require a lower offer, and which trigger a pass.',
     BASE + "how-much-does-a-typical-airbnb-make-in-sedona/": 'Estimate Sedona rental earnings using matched properties and the income the buyer can reproduce. Reconcile lodging receipts to payouts and subtract operating costs, debt and reserves to see the cash the property could pay its owner.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sedona/": 'Use Sedona rentals with similar guest capacity, location and permitted unit setup to model monthly demand. Calculate both booked nights as a share of offered nights and as a share of calendar nights, then test a slower season and a later opening.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-sedona/": 'Get written quotes for the same Sedona address, rental configuration and planned use. Confirm which dwelling earns each dollar of rent, which income the lender accepts and what cash is needed at closing and before opening.',
@@ -60,6 +63,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-sedona-a-good-investment": "sedona-airbnb-investment-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-sedona": "sedona-seasonal-income-depth.fragment",
+    "do-short-term-rentals-in-sedona-have-a-minimum-night-requirement": "sedona-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-sedona": "sedona-purchase-financing-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sedona": "sedona-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-sedona": "sedona-airbnb-earnings-depth.fragment",
@@ -290,6 +296,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-sedona-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-sedona/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-sedona-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-sedona/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sedona/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-sedona/": "2026-12-13",
