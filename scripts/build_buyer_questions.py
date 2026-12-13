@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-phoenix-have-a-minimum-night-requirement/": 'Phoenix’s under-30-day threshold defines the rentals covered by its short-term rental permit process. Verify the City requirements for the exact dwelling, then check any enforceable private restrictions and the minimum-stay settings on each booking channel.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-phoenix/": 'Model Phoenix rental income month by month using comparable property records, actual event dates and the seasonal cost of keeping the home guest-ready. Track when revenue is earned and paid so you can see when reserves must cover bills.',
+    BASE + "is-buying-an-airbnb-in-phoenix-a-good-investment/": 'Evaluate the exact Phoenix property using a verified rental configuration, cash needed to close and open, and cash flow through slower months. Give accessory dwelling income separate treatment and set your offer using the downside and any lawful fallback.',
     BASE + "how-much-does-a-typical-airbnb-make-in-phoenix/": 'Estimate Phoenix Airbnb earnings from comparable rentals using the same available dates, property capacity and layout. Reconcile gross lodging to payout and subtract operating costs, debt and reserves to see what the property can pay its owner.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-phoenix/": 'Use Phoenix rentals that match the permitted configuration and guest capacity to estimate occupancy by month. Calculate both booked nights divided by offered nights and booked nights divided by calendar nights, then test closures and a delayed opening.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-phoenix/": 'Ask lenders to quote the same Phoenix address, intended rental use and eligible configuration. For properties with a guesthouse or accessory dwelling, confirm what the City permits, what the appraiser values and what rental income the lender will count.',
@@ -48,6 +51,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-phoenix-a-good-investment": "phoenix-airbnb-investment-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-phoenix": "phoenix-seasonal-income-depth.fragment",
+    "do-short-term-rentals-in-phoenix-have-a-minimum-night-requirement": "phoenix-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-phoenix": "phoenix-purchase-financing-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-phoenix": "phoenix-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-phoenix": "phoenix-airbnb-earnings-depth.fragment",
@@ -266,6 +272,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-phoenix-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-phoenix/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-phoenix-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-phoenix/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-phoenix/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-phoenix/": "2026-12-13",
