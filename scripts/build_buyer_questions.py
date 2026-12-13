@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-much-does-a-typical-airbnb-make-in-gatlinburg/": 'Estimate Gatlinburg rental earnings using matched properties and the income the buyer can reproduce. Reconcile lodging receipts to payouts and subtract operating costs, debt and reserves to see the cash the property could pay its owner.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-gatlinburg/": 'Use Gatlinburg rentals with similar guest capacity, location and permitted unit setup to model monthly demand. Calculate both booked nights as a share of offered nights and as a share of calendar nights, then test a slower season and a later opening.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-gatlinburg/": 'Get written quotes for the same Gatlinburg address, rental configuration and planned use. Confirm which dwelling earns each dollar of rent, which income the lender accepts and what cash is needed at closing and before opening.',
     BASE + "what-are-the-best-areas-in-gatlinburg-to-buy-a-vacation-rental/": 'Compare properties within Gatlinburg city limits and in the surrounding Smoky Mountain communities by permitted rental use, guest drive times, road access, and opening costs. Start with the parcel address and the type of rental you plan to operate.',
     BASE + "how-do-i-identify-neighborhoods-in-gatlinburg-with-too-many-airbnb-listings/": 'Measure competition among Gatlinburg rentals that guests could book instead of yours. Count comparable properties separately from listings and available nights, then test what happens to rates and availability across seasons.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-gatlinburg/": 'Save separate searches for operating Gatlinburg rentals and ordinary homes that could be furnished for guests. Verify the parcel and its jurisdiction before comparing the permit path, association rules, and total cost to open.',
@@ -85,6 +88,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-gatlinburg": "gatlinburg-purchase-financing-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-gatlinburg": "gatlinburg-occupancy-model-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-gatlinburg": "gatlinburg-airbnb-earnings-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-gatlinburg": "gatlinburg-str-sale-search-depth.fragment",
     "how-do-i-identify-neighborhoods-in-gatlinburg-with-too-many-airbnb-listings": "gatlinburg-str-supply-depth.fragment",
     "what-are-the-best-areas-in-gatlinburg-to-buy-a-vacation-rental": "gatlinburg-vacation-rental-areas-depth.fragment",
@@ -340,6 +346,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-gatlinburg/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-gatlinburg/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-gatlinburg/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-gatlinburg/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-gatlinburg-with-too-many-airbnb-listings/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-gatlinburg-to-buy-a-vacation-rental/": "2026-12-13",
