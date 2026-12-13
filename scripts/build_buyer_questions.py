@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-much-does-a-typical-airbnb-make-in-sevierville/": 'Estimate earnings for the specific Sevierville rental using paid stays, night rates, and verified deposits from a similar property or the cabin you are buying. Keep lodging revenue, host payouts, and cash left after expenses and debt separate.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sevierville/": 'Build the occupancy forecast from matched properties near the same Sevierville destinations, such as the convention center or a similar cabin corridor. Count sold nights over nights actually offered and over the full calendar, then price a slower month or delayed opening.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-sevierville/": 'Have each lender quote the same Sevierville parcel, permitted rental setup, and purchase terms. Compare what qualifies as rental income, how much cash is due at closing, and whether you can cover the mortgage and opening costs before bookings start.',
     BASE + "what-are-the-best-areas-in-sevierville-to-buy-a-vacation-rental/": 'Compare downtown, the Winfield Dunn Parkway approach, and more remote cabin or lake settings by the trip your guests will take and the property you can afford. Confirm city or county jurisdiction, road access, and parking for the exact dwelling.',
     BASE + "how-do-i-identify-neighborhoods-in-sevierville-with-too-many-airbnb-listings/": 'A downtown home, a short drive from the convention center, and a secluded cabin draw different guest searches. Count only comparable units, shop the same dates and stay lengths, and use actual price and availability differences to test a purchase.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-sevierville/": 'Have a local broker build one search for cabins with verified operating records and a second for homes you could furnish. Use the parcel map to screen the city or unincorporated county path, and compare the real cash needed to open before shortlisting.',
@@ -111,6 +114,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-sevierville": "sevierville-purchase-financing-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sevierville": "sevierville-occupancy-model-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-sevierville": "sevierville-airbnb-earnings-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-sevierville": "sevierville-str-sale-search-depth.fragment",
     "how-do-i-identify-neighborhoods-in-sevierville-with-too-many-airbnb-listings": "sevierville-str-supply-depth.fragment",
     "what-are-the-best-areas-in-sevierville-to-buy-a-vacation-rental": "sevierville-vacation-rental-areas-depth.fragment",
@@ -392,6 +398,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-sevierville/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sevierville/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-sevierville/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-sevierville/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-sevierville-with-too-many-airbnb-listings/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-sevierville-to-buy-a-vacation-rental/": "2026-12-13",
