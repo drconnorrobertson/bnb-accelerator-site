@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "are-short-term-rentals-profitable": "str-profitability-purchase-test.fragment",
     "what-documents-do-lenders-accept-as-proof-of-vacation-rental-income": "str-lender-income-documentation.fragment",
     "what-exclusions-should-i-look-for-in-a-vacation-rental-insurance-policy": "str-insurance-exclusions-review.fragment",
     "can-i-make-an-offer-contingent-on-confirming-short-term-rental-eligibility": "str-eligibility-offer-contingency.fragment",
@@ -145,6 +146,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "are-short-term-rentals-profitable/": "2026-12-13",
     BASE + "what-documents-do-lenders-accept-as-proof-of-vacation-rental-income/": "2026-12-12",
     BASE + "what-exclusions-should-i-look-for-in-a-vacation-rental-insurance-policy/": "2026-12-12",
     BASE + "can-i-make-an-offer-contingent-on-confirming-short-term-rental-eligibility/": "2026-12-12",
