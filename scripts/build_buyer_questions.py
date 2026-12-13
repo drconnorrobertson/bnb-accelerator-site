@@ -20,8 +20,16 @@ ROOT = Path(__file__).resolve().parent.parent
 HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
+ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-finance-airbnb-furniture-and-renovations/": 'Separate removable furniture from work that stays with the property. Ask each funding source which items it will cover, when money is released, and what cash you must carry before reimbursement. Compare written terms and cash timing before committing to vendors.',
+    BASE + "where-can-i-find-furnished-short-term-rentals-for-sale/": 'Look for furnished rentals through a local agent, saved listing searches, and investment marketplaces. Use the same search filters across sources, verify the exact address and included inventory, and request the seller records before paying a premium for a turnkey listing.',
+    BASE + "how-much-should-i-budget-for-a-short-term-rental-property-manager/": 'Budget management from the exact fee base and written service scope. Add one-time setup, per-stay items, pass-through expenses and any minimums, then check cash timing and reserves against a sample owner statement.',
+}
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-much-should-i-budget-for-a-short-term-rental-property-manager": "first-year-str-manager-budget-depth.fragment",
+    "where-can-i-find-furnished-short-term-rentals-for-sale": "furnished-rental-search-depth.fragment",
+    "can-i-finance-airbnb-furniture-and-renovations": "acquisition-finance-furniture-depth.fragment",
     "how-do-i-value-furniture-included-with-an-airbnb-sale": "airbnb-sale-inventory-value-depth.fragment",
     "how-much-does-it-cost-to-furnish-an-airbnb": "airbnb-furnishing-cost-at-purchase-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park": "estes-park-transfer-due-diligence-depth.fragment",
@@ -216,6 +224,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-much-should-i-budget-for-a-short-term-rental-property-manager/": "2026-12-13",
+    BASE + "where-can-i-find-furnished-short-term-rentals-for-sale/": "2026-12-13",
+    BASE + "can-i-finance-airbnb-furniture-and-renovations/": "2026-12-13",
     BASE + "how-do-i-value-furniture-included-with-an-airbnb-sale/": "2026-12-13",
     BASE + "how-much-does-it-cost-to-furnish-an-airbnb/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/": "2026-12-13",
@@ -736,6 +747,7 @@ def build(public):
                 raise ValueError(f"Missing buyer answer: {question}")
             answer, checks, sources = entry
             candidates = [candidate for candidate in groups[topic] if not candidate["market"]]
+        answer = ACQUISITION_COST_ANSWERS.get(path, answer)
         assert answer.strip() and checks, f"Missing substantive answer for {question}"
         if path == BASE + "how-do-i-value-furniture-included-with-an-airbnb-sale/":
             answer = 'Value the furniture by the cost it saves you on usable, documented items. Compare local sold prices with the installed cost of an equivalent replacement, subtract repair and removal costs, and agree on a written list of included pieces before settling the price.'
