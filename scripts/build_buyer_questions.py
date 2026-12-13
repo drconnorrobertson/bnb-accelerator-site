@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-scottsdale/": 'Scottsdale’s short-term rental license is nontransferable to a new owner or location. Have the City confirm the buyer’s application process, then verify the owner name, state tax license, address and operating requirements before opening the calendar.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-scottsdale/": 'Search Scottsdale listings and local agent inventory for furnished rentals, then verify what the turnkey label means. Ask for monthly gross receipts, payout records, included inventory, and the dates the rental was actually available before treating seller income as a basis for your offer.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-scottsdale/": 'Build monthly Scottsdale occupancy from comparable properties with alike capacity and amenities. Separate sellable nights from calendar nights and booked nights, then model slower months, blocked dates, and a separate opening period.',
     BASE + "can-existing-airbnb-reservations-transfer-to-a-buyer/": 'Airbnb says existing reservations cannot transfer to a new host or account. Before buying, document the seller’s remaining bookings, payouts and cancellations. Confirm which party owns each obligation and model the buyer’s new booking calendar separately.',
     BASE + "can-i-buy-a-short-term-rental-directly-from-its-owner/": 'You can approach a seller directly, but you still need to verify who can sell, what the deal includes, and which obligations survive closing. Compare the seller’s deal terms against independent purchase and operating evidence.',
     BASE + "can-i-close-a-dscr-loan-before-the-property-has-an-active-airbnb-listing/": 'Some lenders consider income evidence without an active listing. Ask which rent method the lender accepts for the exact property and program, how it calculates DSCR, and which conditions must be satisfied before closing.',
@@ -30,6 +33,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-scottsdale": "scottsdale-occupancy-model-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-scottsdale": "scottsdale-turnkey-income-history-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-scottsdale": "scottsdale-permit-transfer-depth.fragment",
     "can-i-close-a-dscr-loan-before-the-property-has-an-active-airbnb-listing": "dscr-before-airbnb-listing-depth.fragment",
     "can-i-buy-a-short-term-rental-directly-from-its-owner": "direct-owner-str-purchase-depth.fragment",
     "can-existing-airbnb-reservations-transfer-to-a-buyer": "airbnb-reservations-at-closing-depth.fragment",
@@ -230,6 +236,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-scottsdale/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-scottsdale/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-scottsdale/": "2026-12-13",
     BASE + "can-i-close-a-dscr-loan-before-the-property-has-an-active-airbnb-listing/": "2026-12-13",
     BASE + "can-i-buy-a-short-term-rental-directly-from-its-owner/": "2026-12-13",
     BASE + "can-existing-airbnb-reservations-transfer-to-a-buyer/": "2026-12-13",
