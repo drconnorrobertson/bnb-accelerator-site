@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-pigeon-forge-to-buy-a-vacation-rental/": 'Compare the Parkway and Old Mill corridor with Dollywood approaches and wooded cabins toward Wears Valley. Match the property to the guest trip, then check the parcel’s rental eligibility, parking, access, and total opening cost.',
+    BASE + "how-do-i-identify-neighborhoods-in-pigeon-forge-with-too-many-airbnb-listings/": 'Start with rentals your intended Pigeon Forge guests would actually book, matching trip, group size, layout, and drive time. Deduplicate ads, shop the same dates and terms, and test whether the resulting price and sold nights would cover costs.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-pigeon-forge/": 'Ask a Smokies broker for one feed of operating rentals and a second feed of properties that could be equipped. Screen each address for city or county approval, then compare what’s included and what it will cost to make the first booking.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-pigeon-forge/": 'A Pigeon Forge special R-1 zoning permit becomes void when an ownership interest transfers. Verify any separate City operating approval with the responsible office. Outside city limits, Sevier County publishes a change-of-owner process for existing county permit accounts.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-pigeon-forge/": 'Verify the parcel and permitted rental use first. For a property within Pigeon Forge city limits, ask City Planning and the Fire Department which zoning and operational approvals apply. For an unincorporated Sevier County property, confirm the County’s operational permit process.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-pigeon-forge/": 'Ask a Pigeon Forge cabin broker or manager for properties with unit-level booking exports, bank deposits, and an itemized inventory. Confirm the address can operate under your ownership, then budget for missing furniture and any gap between closing and the first payout.',
@@ -95,6 +98,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-short-term-rentals-for-sale-in-pigeon-forge": "pigeon-forge-str-sale-search-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-pigeon-forge-with-too-many-airbnb-listings": "pigeon-forge-str-supply-depth.fragment",
+    "what-are-the-best-areas-in-pigeon-forge-to-buy-a-vacation-rental": "pigeon-forge-vacation-rental-areas-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-pigeon-forge": "pigeon-forge-turnkey-income-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-pigeon-forge": "pigeon-forge-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-pigeon-forge": "pigeon-forge-permit-transfer-depth.fragment",
@@ -360,6 +366,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-pigeon-forge/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-pigeon-forge-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-pigeon-forge-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-pigeon-forge/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-pigeon-forge/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-pigeon-forge/": "2026-12-13",
