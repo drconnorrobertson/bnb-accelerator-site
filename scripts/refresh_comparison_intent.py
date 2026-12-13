@@ -218,6 +218,10 @@ def hub(kind):
     body+='<li>'+link(alt,p['name']+' alternatives')+'<br><span class="text-muted">'+esc(focus)+'</span></li>'
    else:
     body+=f'<article class="bc-option"><span class="eyebrow">{esc(focus)}</span><h3>{esc(p["name"])}</h3><p>{esc(q)}</p><div class="bc-card-links">{link(p["direct"],"BNB Accelerator vs "+p["name"])}{link(alt,p["name"]+" alternatives")}</div></article>'
+  if kind!='alternatives' and g=='Education and mentorship':
+   stayyield='/compare/stayyield-str-academy-pricing/'
+   used.add(stayyield)
+   body+='<article class="bc-option" id="stayyield-coaching-hub-link"><span class="eyebrow">Lease-first mentorship</span><h3>StayYield STR Academy</h3><p>Compare tuition and deal review, then estimate how much cash you would still need to launch a leased rental.</p><div class="bc-card-links">'+link(stayyield,'StayYield STR Academy pricing')+'</div></article>'
   body+=('</ul>' if kind=='alternatives' else '</div>')+'</div></section>'
  # Keep discovery of existing contract guides, market pairs and other comparisons.
  workflow_links=re.search(r'<p id="software-operation-buyer-comparisons">.*?</p>',oldmain,re.S)
