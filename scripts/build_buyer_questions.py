@@ -194,6 +194,7 @@ EDITORIAL = {
     "how-do-i-review-a-property-management-contract-before-buying-a-vacation-rental": "buyer-management-contract-review.fragment",
     "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma": "special-assessment-proforma-timing.fragment",
     "is-buying-a-short-term-rental-a-good-investment": "buyer-investment-depth.fragment",
+    "how-much-cash-do-lenders-require-in-reserve-for-an-airbnb-mortgage": "airbnb-mortgage-reserves-buyer-check.fragment",
     "what-are-typical-vacation-rental-management-fees-in-pigeon-forge": "buyer-pigeon-forge-management-fees.fragment",
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -370,6 +371,7 @@ EDITORIAL_REVISIONS = {
     BASE + "how-do-i-prorate-deposits-from-future-vacation-rental-bookings-at-closing/": "2026-12-11",
     BASE + "how-do-i-review-a-property-management-contract-before-buying-a-vacation-rental/": "2026-12-11",
     BASE + "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma/": "2026-12-11",
+    BASE + "how-much-cash-do-lenders-require-in-reserve-for-an-airbnb-mortgage/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-pigeon-forge/": "2026-12-13",
     BASE + "how-much-does-airbnb-insurance-cost/": "2026-11-29",
     BASE + "how-do-i-compare-short-term-rental-insurance-quotes-before-buying/": "2026-11-29",
