@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement/": 'Confirm the dwelling’s current City or Sevier County rental conditions before setting a minimum stay. Check whether a separate night minimum comes from recorded restrictions, management terms, or the booking calendar, and confirm how the authority treats a 30-night stay.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-pigeon-forge/": 'Model Pigeon Forge cabin cash by month using seller statements, comparable stays, and relevant dates such as Dollywood festivals and LeConte Center events. Map payout dates to expenses to see the reserves needed when a busy month is followed by a quiet one.',
+    BASE + "is-buying-an-airbnb-in-pigeon-forge-a-good-investment/": 'Before bidding on a Pigeon Forge cabin, verify the buyer’s rental eligibility, the income supported by records, and the cost to open. Calculate an offer ceiling from cash and debt limits, then see if the deal can withstand slower bookings or a lawful fallback.',
     BASE + "how-much-does-a-typical-airbnb-make-in-pigeon-forge/": 'Build a Pigeon Forge earnings estimate from a cabin with a similar layout, capacity and guest trip, or from verified records for the cabin you’re buying. Separate lodging, payout deposits and retained cash after operating costs, debt and reserves.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-pigeon-forge/": 'Model ordinary weekdays, weekends, and event dates such as LeConte Center shows separately. Count how many nights the cabin can actually offer, then test what fewer booked nights or a closure would do to your costs and cash.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-pigeon-forge/": 'Show lenders the parcel’s approved rental use, exact cabin layout, and seller records if available. Compare conventional investment, DSCR, and portfolio quotes for the same purchase, including accepted income, funds due at closing, and reserves before the first booking.',
@@ -101,6 +104,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-pigeon-forge-a-good-investment": "pigeon-forge-airbnb-investment-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-pigeon-forge": "pigeon-forge-seasonal-income-depth.fragment",
+    "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement": "pigeon-forge-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-pigeon-forge": "pigeon-forge-purchase-financing-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-pigeon-forge": "pigeon-forge-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-pigeon-forge": "pigeon-forge-airbnb-earnings-depth.fragment",
@@ -372,6 +378,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-pigeon-forge-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-pigeon-forge/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-pigeon-forge/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-pigeon-forge/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-pigeon-forge/": "2026-12-13",
