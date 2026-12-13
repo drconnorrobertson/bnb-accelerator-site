@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-sevierville-to-buy-a-vacation-rental/": 'Compare downtown, the Winfield Dunn Parkway approach, and more remote cabin or lake settings by the trip your guests will take and the property you can afford. Confirm city or county jurisdiction, road access, and parking for the exact dwelling.',
+    BASE + "how-do-i-identify-neighborhoods-in-sevierville-with-too-many-airbnb-listings/": 'A downtown home, a short drive from the convention center, and a secluded cabin draw different guest searches. Count only comparable units, shop the same dates and stay lengths, and use actual price and availability differences to test a purchase.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-sevierville/": 'Have a local broker build one search for cabins with verified operating records and a second for homes you could furnish. Use the parcel map to screen the city or unincorporated county path, and compare the real cash needed to open before shortlisting.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sevierville/": 'For a Sevierville city cabin, get a written answer about the buyer’s application, inspection and authority to advertise. The city’s narrow rule for an unrelated owner after revocation is separate from Sevier County’s published permit-account change process outside city limits.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-sevierville/": 'Check the cabin on the Sevierville city-limits map. For a city address, verify that the zoning allows the proposed use, then apply for the City operational permit and schedule the required Fire Department inspection. Outside city limits, contact the applicable authority for the parcel.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sevierville/": 'Ask a Sevierville cabin broker or manager for operating properties with booking exports, payout statements, and a written inventory. Match the income to the exact cabin, confirm what the buyer can operate, and estimate any cash needed during the handoff.',
@@ -108,6 +111,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-short-term-rentals-for-sale-in-sevierville": "sevierville-str-sale-search-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-sevierville-with-too-many-airbnb-listings": "sevierville-str-supply-depth.fragment",
+    "what-are-the-best-areas-in-sevierville-to-buy-a-vacation-rental": "sevierville-vacation-rental-areas-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sevierville": "sevierville-turnkey-income-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-sevierville": "sevierville-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sevierville": "sevierville-permit-transfer-depth.fragment",
@@ -386,6 +392,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-sevierville/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-sevierville-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-sevierville-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sevierville/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-sevierville/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sevierville/": "2026-12-13",
