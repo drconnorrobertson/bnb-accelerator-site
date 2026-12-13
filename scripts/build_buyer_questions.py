@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gatlinburg/": 'Confirm the parcel’s jurisdiction before relying on the seller’s permit. Sevier County publishes a buyer account-transfer process for existing county permits. Inside Gatlinburg city limits, ask City Finance and the applicable inspection office what the buyer must do before hosting.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-gatlinburg/": 'Verify the parcel and permitted rental use first. For a property within Gatlinburg city limits, confirm the City’s overnight rental registration and inspection steps. For an unincorporated Sevier County property, confirm the County’s operational permit process.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-gatlinburg/": 'Look for operating listings through Smoky Mountain agents, then verify the seller’s booking and payout records for the same dwelling. Confirm the buyer can continue the intended use and price the equipment and working capital the deal actually includes.',
     BASE + "how-do-i-check-if-a-specific-address-in-boone-allows-short-term-rentals/": 'Look up the parcel in Boone’s GIS, confirm the jurisdiction and zoning with the responsible office, and request a written determination for the exact dwelling and rental plan.',
     BASE + "do-short-term-rentals-in-boone-have-a-minimum-night-requirement/": 'The Town of Boone uses stays under 30 days in its rental definitions. Verify whether a separate minimum applies to the exact parcel, then check the permit, association terms and booking settings before opening the calendar.',
     BASE + "how-seasonal-is-vacation-rental-income-in-boone/": 'Build a month-by-month Boone forecast from comparable properties and property-level records. Separate stays from the month when payouts arrive, then test the effect of access disruptions, slower periods and maintenance on the cash reserve.',
@@ -79,6 +82,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-gatlinburg": "gatlinburg-turnkey-income-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-gatlinburg": "gatlinburg-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gatlinburg": "gatlinburg-permit-transfer-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-boone-allows-short-term-rentals": "boone-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-boone-a-good-investment": "boone-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-boone": "boone-seasonal-income-depth.fragment",
@@ -328,6 +334,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-gatlinburg/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-gatlinburg/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gatlinburg/": "2026-12-13",
     BASE + "markets/boone-nc/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-boone-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-boone-a-good-investment/": "2026-12-13",
