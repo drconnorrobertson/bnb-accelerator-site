@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-pigeon-forge/": 'A Pigeon Forge special R-1 zoning permit becomes void when an ownership interest transfers. Verify any separate City operating approval with the responsible office. Outside city limits, Sevier County publishes a change-of-owner process for existing county permit accounts.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-pigeon-forge/": 'Verify the parcel and permitted rental use first. For a property within Pigeon Forge city limits, ask City Planning and the Fire Department which zoning and operational approvals apply. For an unincorporated Sevier County property, confirm the County’s operational permit process.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-pigeon-forge/": 'Ask a Pigeon Forge cabin broker or manager for properties with unit-level booking exports, bank deposits, and an itemized inventory. Confirm the address can operate under your ownership, then budget for missing furniture and any gap between closing and the first payout.',
     BASE + "how-do-i-check-if-a-specific-address-in-gatlinburg-allows-short-term-rentals/": 'Find the parcel ID in Tennessee’s property records, then confirm whether the dwelling is inside Gatlinburg city limits. Ask the responsible planning office for a written answer on whether the exact dwelling and intended rental use are allowed.',
     BASE + "do-short-term-rentals-in-gatlinburg-have-a-minimum-night-requirement/": 'Gatlinburg’s tourist residency code includes overnight stays and does not state a universal multi-night minimum. Confirm the rules for your parcel, including permit or association conditions, before setting the booking calendar.',
     BASE + "how-seasonal-is-vacation-rental-income-in-gatlinburg/": 'Build a month-by-month Gatlinburg forecast from comparable properties and property-level records. Separate stays from the month when payouts arrive, then test the effect of access disruptions, slower periods and maintenance on the cash reserve.',
@@ -92,6 +95,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-pigeon-forge": "pigeon-forge-turnkey-income-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-pigeon-forge": "pigeon-forge-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-pigeon-forge": "pigeon-forge-permit-transfer-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-gatlinburg-allows-short-term-rentals": "gatlinburg-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-gatlinburg-a-good-investment": "gatlinburg-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-gatlinburg": "gatlinburg-seasonal-income-depth.fragment",
@@ -354,6 +360,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-pigeon-forge/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-pigeon-forge/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-pigeon-forge/": "2026-12-13",
     BASE + "markets/gatlinburg-tn/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-gatlinburg-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-gatlinburg-a-good-investment/": "2026-12-13",
