@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    '/decision-worksheets/acquisition-support-carriage-house/': ('acquisition-support-carriage-house.fragment', "2026-12-13"),
+    '/decision-worksheets/acquisition-support-courtyard-property/': ('acquisition-support-courtyard-property.fragment', "2026-12-13"),
+    '/decision-worksheets/acquisition-support-desert-home/': ('acquisition-support-desert-home.fragment', "2026-12-13"),
     '/decision-worksheets/acquisition-support-bungalow/': ('acquisition-support-bungalow.fragment', "2026-12-13"),
     '/decision-worksheets/acquisition-support-historic-home/': ('acquisition-support-historic-home.fragment', "2026-12-13"),
     '/decision-worksheets/acquisition-support-manager-operated/': ('acquisition-support-manager-operated.fragment', "2026-12-13"),
