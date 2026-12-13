@@ -20,7 +20,10 @@ ROOT = Path(__file__).resolve().parent.parent
 HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
+LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park": "estes-park-transfer-due-diligence-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge": "breckenridge-transfer-due-diligence-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-estes-park": "estes-park-permit-intake-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-breckenridge": "breckenridge-permit-intake-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-estes-park-allows-short-term-rentals": "estes-park-address-eligibility-depth.fragment",
@@ -211,6 +214,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-estes-park/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-breckenridge/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-estes-park-allows-short-term-rentals/": "2026-12-13",
@@ -718,6 +723,7 @@ def build(public):
             continue
         if market:
             answer, checks, sources = market_answer(question, market, topic, ROOT)
+            answer = LOCAL_TRANSFER_ANSWERS.get(path, answer)
             candidates = markets[market]
         else:
             entry = (closing_answer(question, topic, ROOT) or finance_answer(question, topic, ROOT)
