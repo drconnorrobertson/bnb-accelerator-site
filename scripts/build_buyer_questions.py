@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "can-i-get-a-new-short-term-rental-permit-in-estes-park": "estes-park-permit-intake-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-breckenridge": "breckenridge-permit-intake-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-estes-park-allows-short-term-rentals": "estes-park-address-eligibility-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-breckenridge-allows-short-term-rentals": "breckenridge-address-eligibility-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-big-bear-lake-allows-short-term-rentals": "big-bear-lake-address-evidence.fragment",
@@ -209,6 +211,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-estes-park/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-breckenridge/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-estes-park-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-breckenridge-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-big-bear-lake-allows-short-term-rentals/": "2026-12-13",
