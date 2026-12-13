@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    '/decision-worksheets/acquisition-support-property-with-pool/': ('acquisition-support-property-with-pool.fragment', "2026-12-13"),
+    '/decision-worksheets/acquisition-support-rail-access-condo/': ('acquisition-support-rail-access-condo.fragment', "2026-12-13"),
+    '/decision-worksheets/acquisition-support-rural-farmhouse/': ('acquisition-support-rural-farmhouse.fragment', "2026-12-13"),
     '/decision-worksheets/acquisition-support-modular-home/': ('acquisition-support-modular-home.fragment', "2026-12-13"),
     '/decision-worksheets/acquisition-support-multi-building-compound/': ('acquisition-support-multi-building-compound.fragment', "2026-12-13"),
     '/decision-worksheets/acquisition-support-new-construction/': ('acquisition-support-new-construction.fragment', "2026-12-13"),
