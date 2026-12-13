@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "are-vacation-rentals-profitable": "seasonal-vacation-rental-profit.fragment",
     "how-to-calculate-airbnb-profit": "airbnb-profit-monthly-close.fragment",
     "is-airbnb-more-profitable-than-renting": "rental-path-same-address.fragment",
     "how-do-i-tell-if-an-airbnb-sellers-revenue-includes-cleaning-fees": "seller-cleaning-fee-reconciliation.fragment",
@@ -150,6 +151,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "are-vacation-rentals-profitable/": "2026-12-13",
     BASE + "how-to-calculate-airbnb-profit/": "2026-12-13",
     BASE + "is-airbnb-more-profitable-than-renting/": "2026-12-13",
     BASE + "how-do-i-tell-if-an-airbnb-sellers-revenue-includes-cleaning-fees/": "2026-12-13",
