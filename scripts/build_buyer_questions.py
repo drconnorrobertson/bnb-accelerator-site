@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-phoenix/": 'Confirm the buyer’s permit and tax license requirements for the exact Phoenix property before closing. Ask the seller for ownership and permit records, then verify any accessory dwelling conditions, who handles existing stays, and when the buyer can open a new calendar.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-phoenix/": 'Phoenix accepts short-term rental permit applications through SHAPE PHX. Check the exact property, obtain the Arizona tax license, gather owner and contact documents, and confirm all property-specific requirements before accepting bookings.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-phoenix/": 'Search Phoenix listings and agent inventory for furnished homes with property-level income records. Verify which dwelling was rented, reconcile earnings to actual payouts, and check that the buyer can operate the same setup before paying a turnkey premium.',
     BASE + "how-do-i-identify-neighborhoods-in-scottsdale-with-too-many-airbnb-listings/": 'Measure Scottsdale competition against the properties a guest could actually substitute for yours. Remove duplicate listings, distinguish offered nights from blocked dates, and compare booked demand with the available nights for the same property type and period.',
     BASE + "is-buying-an-airbnb-in-scottsdale-a-good-investment/": 'First verify the proposed short-term use at the address. Compare the purchase price and cash to open with property-level earnings, operating costs, debt and reserves. Set a maximum price and test whether an allowed fallback still covers the downside.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-scottsdale/": 'Start with a Scottsdale map search and a local agent’s listing search, then verify the exact city, parcel, association documents and license path for each address. Keep furnished and empty homes in the same comparison so you can price the cost to open.',
@@ -42,6 +45,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-phoenix": "phoenix-turnkey-history-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-phoenix": "phoenix-new-str-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-phoenix": "phoenix-permit-transfer-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-scottsdale": "scottsdale-str-sale-search-depth.fragment",
     "is-buying-an-airbnb-in-scottsdale-a-good-investment": "scottsdale-airbnb-investment-depth.fragment",
     "how-do-i-identify-neighborhoods-in-scottsdale-with-too-many-airbnb-listings": "scottsdale-rental-supply-depth.fragment",
@@ -254,6 +260,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-phoenix/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-phoenix/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-phoenix/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-scottsdale/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-scottsdale-a-good-investment/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-scottsdale-with-too-many-airbnb-listings/": "2026-12-13",
