@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-sevierville-have-a-minimum-night-requirement/": 'Check the cabin’s location and permit conditions before choosing a minimum stay. Sevierville and unincorporated Sevier County publish separate rental requirements. Review restrictions for the address and then test the minimum set by the owner or manager on each channel.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-sevierville/": 'Build your forecast around the months this Sevierville cabin can attract its guests, using operating records and comparable rentals. Put convention dates and other local demand signals on the calendar, then trace deposits and bills to find the largest cash shortfall.',
+    BASE + "is-buying-an-airbnb-in-sevierville-a-good-investment/": 'Price a Sevierville cabin from cash flow you can support and the cost of getting the property guest-ready. Confirm buyer eligibility first, then calculate the highest offer you could carry through weaker bookings, delayed approval, or a permitted fallback use.',
     BASE + "how-much-does-a-typical-airbnb-make-in-sevierville/": 'Estimate earnings for the specific Sevierville rental using paid stays, night rates, and verified deposits from a similar property or the cabin you are buying. Keep lodging revenue, host payouts, and cash left after expenses and debt separate.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sevierville/": 'Build the occupancy forecast from matched properties near the same Sevierville destinations, such as the convention center or a similar cabin corridor. Count sold nights over nights actually offered and over the full calendar, then price a slower month or delayed opening.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-sevierville/": 'Have each lender quote the same Sevierville parcel, permitted rental setup, and purchase terms. Compare what qualifies as rental income, how much cash is due at closing, and whether you can cover the mortgage and opening costs before bookings start.',
@@ -114,6 +117,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-sevierville-a-good-investment": "sevierville-airbnb-investment-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-sevierville": "sevierville-seasonal-income-depth.fragment",
+    "do-short-term-rentals-in-sevierville-have-a-minimum-night-requirement": "sevierville-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-sevierville": "sevierville-purchase-financing-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sevierville": "sevierville-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-sevierville": "sevierville-airbnb-earnings-depth.fragment",
@@ -398,6 +404,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-sevierville-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-sevierville/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-sevierville-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-sevierville/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-sevierville/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-sevierville/": "2026-12-13",
