@@ -21,12 +21,18 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-existing-airbnb-reservations-transfer-to-a-buyer/": 'Airbnb says existing reservations cannot transfer to a new host or account. Before buying, document the seller’s remaining bookings, payouts and cancellations. Confirm which party owns each obligation and model the buyer’s new booking calendar separately.',
+    BASE + "can-i-buy-a-short-term-rental-directly-from-its-owner/": 'You can approach a seller directly, but you still need to verify who can sell, what the deal includes, and which obligations survive closing. Compare the seller’s deal terms against independent purchase and operating evidence.',
+    BASE + "can-i-close-a-dscr-loan-before-the-property-has-an-active-airbnb-listing/": 'Some lenders consider income evidence without an active listing. Ask which rent method the lender accepts for the exact property and program, how it calculates DSCR, and which conditions must be satisfied before closing.',
     BASE + "can-i-finance-airbnb-furniture-and-renovations/": 'Separate removable furniture from work that stays with the property. Ask each funding source which items it will cover, when money is released, and what cash you must carry before reimbursement. Compare written terms and cash timing before committing to vendors.',
     BASE + "where-can-i-find-furnished-short-term-rentals-for-sale/": 'Look for furnished rentals through a local agent, saved listing searches, and investment marketplaces. Use the same search filters across sources, verify the exact address and included inventory, and request the seller records before paying a premium for a turnkey listing.',
     BASE + "how-much-should-i-budget-for-a-short-term-rental-property-manager/": 'Budget management from the exact fee base and written service scope. Add one-time setup, per-stay items, pass-through expenses and any minimums, then check cash timing and reserves against a sample owner statement.',
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-close-a-dscr-loan-before-the-property-has-an-active-airbnb-listing": "dscr-before-airbnb-listing-depth.fragment",
+    "can-i-buy-a-short-term-rental-directly-from-its-owner": "direct-owner-str-purchase-depth.fragment",
+    "can-existing-airbnb-reservations-transfer-to-a-buyer": "airbnb-reservations-at-closing-depth.fragment",
     "how-much-should-i-budget-for-a-short-term-rental-property-manager": "first-year-str-manager-budget-depth.fragment",
     "where-can-i-find-furnished-short-term-rentals-for-sale": "furnished-rental-search-depth.fragment",
     "can-i-finance-airbnb-furniture-and-renovations": "acquisition-finance-furniture-depth.fragment",
@@ -224,6 +230,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-close-a-dscr-loan-before-the-property-has-an-active-airbnb-listing/": "2026-12-13",
+    BASE + "can-i-buy-a-short-term-rental-directly-from-its-owner/": "2026-12-13",
+    BASE + "can-existing-airbnb-reservations-transfer-to-a-buyer/": "2026-12-13",
     BASE + "how-much-should-i-budget-for-a-short-term-rental-property-manager/": "2026-12-13",
     BASE + "where-can-i-find-furnished-short-term-rentals-for-sale/": "2026-12-13",
     BASE + "can-i-finance-airbnb-furniture-and-renovations/": "2026-12-13",
