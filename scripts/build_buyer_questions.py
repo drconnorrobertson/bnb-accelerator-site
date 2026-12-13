@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-sevierville-allows-short-term-rentals/": 'Enter the address in Sevierville’s city-limits map and match it to the parcel and specific dwelling. Ask the responsible office to verify zoning, rental eligibility and approved capacity for your intended use before relying on rental income.',
     BASE + "do-short-term-rentals-in-sevierville-have-a-minimum-night-requirement/": 'Check the cabin’s location and permit conditions before choosing a minimum stay. Sevierville and unincorporated Sevier County publish separate rental requirements. Review restrictions for the address and then test the minimum set by the owner or manager on each channel.',
     BASE + "how-seasonal-is-vacation-rental-income-in-sevierville/": 'Build your forecast around the months this Sevierville cabin can attract its guests, using operating records and comparable rentals. Put convention dates and other local demand signals on the calendar, then trace deposits and bills to find the largest cash shortfall.',
     BASE + "is-buying-an-airbnb-in-sevierville-a-good-investment/": 'Price a Sevierville cabin from cash flow you can support and the cost of getting the property guest-ready. Confirm buyer eligibility first, then calculate the highest offer you could carry through weaker bookings, delayed approval, or a permitted fallback use.',
@@ -117,6 +118,7 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-sevierville-allows-short-term-rentals": "sevierville-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-sevierville-a-good-investment": "sevierville-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-sevierville": "sevierville-seasonal-income-depth.fragment",
     "do-short-term-rentals-in-sevierville-have-a-minimum-night-requirement": "sevierville-minimum-stay-depth.fragment",
@@ -404,6 +406,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/sevierville-tn/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-sevierville-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-sevierville-a-good-investment/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-sevierville/": "2026-12-13",
     BASE + "do-short-term-rentals-in-sevierville-have-a-minimum-night-requirement/": "2026-12-13",
@@ -1007,6 +1011,9 @@ def build(public):
         elif market_path == BASE + "markets/pigeon-forge-tn/":
             answer = 'Follow a Pigeon Forge cabin purchase from the first listing screen through rental approvals, seller records, lender quotes, and the handoff to your opening team.'
             content = (ROOT / "content" / "pigeon-forge-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/sevierville-tn/":
+            answer = 'Work through a Sevierville cabin purchase in order, from comparing guest routes and screening the address to verifying bookings, pricing an offer, and planning opening day.'
+            content = (ROOT / "content" / "sevierville-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
