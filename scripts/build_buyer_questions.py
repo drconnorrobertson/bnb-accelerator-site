@@ -22,6 +22,7 @@ BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-value-furniture-included-with-an-airbnb-sale": "airbnb-sale-inventory-value-depth.fragment",
     "how-much-does-it-cost-to-furnish-an-airbnb": "airbnb-furnishing-cost-at-purchase-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park": "estes-park-transfer-due-diligence-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge": "breckenridge-transfer-due-diligence-depth.fragment",
@@ -215,6 +216,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-value-furniture-included-with-an-airbnb-sale/": "2026-12-13",
     BASE + "how-much-does-it-cost-to-furnish-an-airbnb/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/": "2026-12-13",
@@ -735,6 +737,8 @@ def build(public):
             answer, checks, sources = entry
             candidates = [candidate for candidate in groups[topic] if not candidate["market"]]
         assert answer.strip() and checks, f"Missing substantive answer for {question}"
+        if path == BASE + "how-do-i-value-furniture-included-with-an-airbnb-sale/":
+            answer = 'Value the furniture by the cost it saves you on usable, documented items. Compare local sold prices with the installed cost of an equivalent replacement, subtract repair and removal costs, and agree on a written list of included pieces before settling the price.'
         if path == BASE + "how-much-does-it-cost-to-furnish-an-airbnb/":
             answer = 'Build the purchase budget from the installed quote, usable seller inventory, deposits due before opening and a protected contingency. Compare those amounts before assigning a value to furnishings in the sale or committing to a launch date.'
         options = sorted(
