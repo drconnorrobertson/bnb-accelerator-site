@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-boone-allows-short-term-rentals/": 'Look up the parcel in Boone’s GIS, confirm the jurisdiction and zoning with the responsible office, and request a written determination for the exact dwelling and rental plan.',
     BASE + "do-short-term-rentals-in-boone-have-a-minimum-night-requirement/": 'The Town of Boone uses stays under 30 days in its rental definitions. Verify whether a separate minimum applies to the exact parcel, then check the permit, association terms and booking settings before opening the calendar.',
     BASE + "how-seasonal-is-vacation-rental-income-in-boone/": 'Build a month-by-month Boone forecast from comparable properties and property-level records. Separate stays from the month when payouts arrive, then test the effect of access disruptions, slower periods and maintenance on the cash reserve.',
     BASE + "is-buying-an-airbnb-in-boone-a-good-investment/": 'Evaluate the Boone property against the permitted rental configuration, cash to open, actual comparable income and year-round costs. Decide which terms justify proceeding, which require a lower offer, and which trigger a pass.',
@@ -78,6 +79,7 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-boone-allows-short-term-rentals": "boone-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-boone-a-good-investment": "boone-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-boone": "boone-seasonal-income-depth.fragment",
     "do-short-term-rentals-in-boone-have-a-minimum-night-requirement": "boone-minimum-stay-depth.fragment",
@@ -326,6 +328,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/boone-nc/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-boone-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-boone-a-good-investment/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-boone/": "2026-12-13",
     BASE + "do-short-term-rentals-in-boone-have-a-minimum-night-requirement/": "2026-12-13",
@@ -876,9 +880,13 @@ def build(public):
                    [home], content, chrome)
     for market, rows in sorted(markets.items()):
         market_path = path_for_market(market)
-        write_page(public, pages, market_path, f"Buying a short-term rental in {market}",
-                   f"Questions to ask before buying in {market}, from checking the address and comparing rentals to estimating costs and financing the purchase.",
-                   [home], section("Buyer questions", links(row_links(rows))), chrome)
+        answer = f"Questions to ask before buying in {market}, from checking the address and comparing rentals to estimating costs and financing the purchase."
+        content = section("Buyer questions", links(row_links(rows)))
+        if market_path == BASE + "markets/boone-nc/":
+            answer = 'Use the Boone buyer guides to screen an address, test the rental economics, compare funding, and decide which findings matter before closing.'
+            content = (ROOT / "content" / "boone-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
+                   [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
         local_route = f"/markets/{MARKET_SLUGS.get(city, slug(city))}/"
         if route_file(public, local_route).is_file():
