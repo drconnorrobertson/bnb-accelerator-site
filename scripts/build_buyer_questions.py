@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-gatlinburg-allows-short-term-rentals/": 'Find the parcel ID in Tennessee’s property records, then confirm whether the dwelling is inside Gatlinburg city limits. Ask the responsible planning office for a written answer on whether the exact dwelling and intended rental use are allowed.',
     BASE + "do-short-term-rentals-in-gatlinburg-have-a-minimum-night-requirement/": 'Gatlinburg’s tourist residency code includes overnight stays and does not state a universal multi-night minimum. Confirm the rules for your parcel, including permit or association conditions, before setting the booking calendar.',
     BASE + "how-seasonal-is-vacation-rental-income-in-gatlinburg/": 'Build a month-by-month Gatlinburg forecast from comparable properties and property-level records. Separate stays from the month when payouts arrive, then test the effect of access disruptions, slower periods and maintenance on the cash reserve.',
     BASE + "is-buying-an-airbnb-in-gatlinburg-a-good-investment/": 'Evaluate the Gatlinburg property against the permitted rental configuration, cash to open, actual comparable income and year-round costs. Decide which terms justify proceeding, which require a lower offer, and which trigger a pass.',
@@ -91,6 +92,7 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-gatlinburg-allows-short-term-rentals": "gatlinburg-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-gatlinburg-a-good-investment": "gatlinburg-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-gatlinburg": "gatlinburg-seasonal-income-depth.fragment",
     "do-short-term-rentals-in-gatlinburg-have-a-minimum-night-requirement": "gatlinburg-minimum-stay-depth.fragment",
@@ -352,6 +354,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/gatlinburg-tn/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-gatlinburg-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-gatlinburg-a-good-investment/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-gatlinburg/": "2026-12-13",
     BASE + "do-short-term-rentals-in-gatlinburg-have-a-minimum-night-requirement/": "2026-12-13",
@@ -921,6 +925,9 @@ def build(public):
         if market_path == BASE + "markets/boone-nc/":
             answer = 'Use the Boone buyer guides to screen an address, test the rental economics, compare funding, and decide which findings matter before closing.'
             content = (ROOT / "content" / "boone-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/gatlinburg-tn/":
+            answer = 'Use the Gatlinburg buyer guides to screen an address, test the rental economics, compare funding, and decide which findings matter before closing.'
+            content = (ROOT / "content" / "gatlinburg-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
