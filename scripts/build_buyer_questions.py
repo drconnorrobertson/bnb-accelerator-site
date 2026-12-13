@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-sedona-allows-short-term-rentals": "sedona-rental-address-evidence.fragment",
     "how-do-i-check-if-a-specific-address-in-scottsdale-allows-short-term-rentals": "scottsdale-address-permit-evidence.fragment",
     "how-do-i-check-if-a-specific-address-in-phoenix-allows-short-term-rentals": "phoenix-address-adu-eligibility.fragment",
     "what-are-typical-vacation-rental-management-fees-in-phoenix": "phoenix-management-fee-comparison.fragment",
@@ -201,6 +202,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-sedona-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-scottsdale-allows-short-term-rentals/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-phoenix-allows-short-term-rentals/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-phoenix/": "2026-12-13",
