@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sedona/": 'City of Sedona short-term rental permits are nontransferable. Confirm the parcel’s jurisdiction, then verify the new owner’s filing process, tax registration and how the seller will handle remaining bookings before possession changes.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-sedona/": 'Start by confirming whether the parcel is inside the City of Sedona or in an unincorporated county. Apply through the authority for that address and complete the required owner, tax and operating documentation before accepting bookings.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sedona/": 'Search local agent listings and furnished rental leads, then verify which property and dwelling generated the seller’s income. Reconcile lodging and payouts, confirm the applicable permit path and price the inventory still needed before paying a turnkey premium.',
     BASE + "what-are-the-best-areas-in-phoenix-to-buy-a-vacation-rental/": 'Compare Phoenix areas by the trips guests are likely to take, the housing you can buy within budget, and what each address can legally support. Build separate comparable sets for each area and include parking, summer readiness and startup costs.',
     BASE + "how-do-i-identify-neighborhoods-in-phoenix-with-too-many-airbnb-listings/": 'Measure competition among Phoenix rentals a guest could actually substitute for yours. Separate licensed addresses, visible listings and available nights, then test demand and rate pressure for the same guest count, unit type and season.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-phoenix/": 'Build separate Phoenix searches for furnished listings and ordinary homes that might work as short-term rentals. Confirm the exact municipality and parcel before assessing the permit path, association terms and cost to open.',
@@ -54,6 +57,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sedona": "sedona-turnkey-income-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-sedona": "sedona-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sedona": "sedona-permit-transfer-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-phoenix": "phoenix-str-sale-search-depth.fragment",
     "how-do-i-identify-neighborhoods-in-phoenix-with-too-many-airbnb-listings": "phoenix-str-supply-depth.fragment",
     "what-are-the-best-areas-in-phoenix-to-buy-a-vacation-rental": "phoenix-vacation-rental-areas-depth.fragment",
@@ -278,6 +284,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sedona/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-sedona/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sedona/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-phoenix/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-phoenix-with-too-many-airbnb-listings/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-phoenix-to-buy-a-vacation-rental/": "2026-12-13",
