@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-phoenix-allows-short-term-rentals": "phoenix-address-adu-eligibility.fragment",
     "what-are-typical-vacation-rental-management-fees-in-phoenix": "phoenix-management-fee-comparison.fragment",
     "what-are-typical-vacation-rental-management-fees-in-san-antonio": "san-antonio-management-fee-comparison.fragment",
     "what-are-typical-vacation-rental-management-fees-in-san-diego": "san-diego-management-fee-comparison.fragment",
@@ -199,6 +200,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-phoenix-allows-short-term-rentals/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-phoenix/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-san-antonio/": "2026-12-13",
     BASE + "what-are-typical-vacation-rental-management-fees-in-san-diego/": "2026-12-13",
