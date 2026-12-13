@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-much-does-a-typical-airbnb-make-in-boone/": 'Estimate Boone rental earnings using matched properties and the income the buyer can reproduce. Reconcile lodging receipts to payouts and subtract operating costs, debt and reserves to see the cash the property could pay its owner.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-boone/": 'Use Boone rentals with similar guest capacity, location and permitted unit setup to model monthly demand. Calculate both booked nights as a share of offered nights and as a share of calendar nights, then test a slower season and a later opening.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-boone/": 'Get written quotes for the same Boone address, rental configuration and planned use. Confirm which dwelling earns each dollar of rent, which income the lender accepts and what cash is needed at closing and before opening.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-boone/": 'Within Boone town limits, the Town says vacation rental permits do not transfer. Ask Planning and Inspections whether the buyer can obtain approval for the exact parcel and rental use. Review existing reservations separately under North Carolina law.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-boone/": 'Check the parcel and zoning first. Inside Boone town limits, the application path depends on whether the proposal qualifies as a homestay or vacation rental and whether that use is allowed for the address.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-boone/": 'Look for operating listings through High Country agents, then verify the seller’s booking and payout records for the same dwelling. Confirm the buyer can continue the intended use and price the equipment and working capital the deal actually includes.',
@@ -72,6 +75,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-boone": "boone-purchase-financing-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-boone": "boone-occupancy-model-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-boone": "boone-airbnb-earnings-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-boone": "boone-turnkey-income-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-boone": "boone-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-boone": "boone-permit-transfer-depth.fragment",
@@ -314,6 +320,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-boone/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-boone/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-boone/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-boone/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-boone/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-boone/": "2026-12-13",
