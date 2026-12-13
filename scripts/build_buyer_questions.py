@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-scottsdale/": 'Scottsdale licenses short-term rentals at the property level. Confirm the address and private restrictions, obtain the applicable Arizona TPT license, apply with the City, and confirm you can meet its insurance, notification and operating requirements.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-scottsdale/": 'Model Scottsdale income month by month using comparable rental records and separate event dates from the surrounding weeks. Then account for payout timing, carrying costs and seasonal maintenance to see how much cash you need in slower months.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-scottsdale/": 'Compare written financing options using the same Scottsdale property, intended use, HOA status, rent evidence and launch budget. Ask each lender how it treats income and determine the cash you need at closing and before the first payout.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-scottsdale/": 'Scottsdale’s short-term rental license is nontransferable to a new owner or location. Have the City confirm the buyer’s application process, then verify the owner name, state tax license, address and operating requirements before opening the calendar.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-scottsdale/": 'Search Scottsdale listings and local agent inventory for furnished rentals, then verify what the turnkey label means. Ask for monthly gross receipts, payout records, included inventory, and the dates the rental was actually available before treating seller income as a basis for your offer.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-scottsdale/": 'Build monthly Scottsdale occupancy from comparable properties with alike capacity and amenities. Separate sellable nights from calendar nights and booked nights, then model slower months, blocked dates, and a separate opening period.',
@@ -33,6 +36,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-scottsdale": "scottsdale-purchase-finance-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-scottsdale": "scottsdale-seasonal-income-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-scottsdale": "scottsdale-new-license-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-scottsdale": "scottsdale-occupancy-model-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-scottsdale": "scottsdale-turnkey-income-history-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-scottsdale": "scottsdale-permit-transfer-depth.fragment",
@@ -236,6 +242,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-scottsdale/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-scottsdale/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-scottsdale/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-scottsdale/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-scottsdale/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-scottsdale/": "2026-12-13",
