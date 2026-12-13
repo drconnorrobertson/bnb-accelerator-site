@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-much-does-a-typical-airbnb-make-in-phoenix/": 'Estimate Phoenix Airbnb earnings from comparable rentals using the same available dates, property capacity and layout. Reconcile gross lodging to payout and subtract operating costs, debt and reserves to see what the property can pay its owner.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-phoenix/": 'Use Phoenix rentals that match the permitted configuration and guest capacity to estimate occupancy by month. Calculate both booked nights divided by offered nights and booked nights divided by calendar nights, then test closures and a delayed opening.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-phoenix/": 'Ask lenders to quote the same Phoenix address, intended rental use and eligible configuration. For properties with a guesthouse or accessory dwelling, confirm what the City permits, what the appraiser values and what rental income the lender will count.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-phoenix/": 'Confirm the buyer’s permit and tax license requirements for the exact Phoenix property before closing. Ask the seller for ownership and permit records, then verify any accessory dwelling conditions, who handles existing stays, and when the buyer can open a new calendar.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-phoenix/": 'Phoenix accepts short-term rental permit applications through SHAPE PHX. Check the exact property, obtain the Arizona tax license, gather owner and contact documents, and confirm all property-specific requirements before accepting bookings.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-phoenix/": 'Search Phoenix listings and agent inventory for furnished homes with property-level income records. Verify which dwelling was rented, reconcile earnings to actual payouts, and check that the buyer can operate the same setup before paying a turnkey premium.',
@@ -45,6 +48,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-phoenix": "phoenix-purchase-financing-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-phoenix": "phoenix-occupancy-model-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-phoenix": "phoenix-airbnb-earnings-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-phoenix": "phoenix-turnkey-history-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-phoenix": "phoenix-new-str-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-phoenix": "phoenix-permit-transfer-depth.fragment",
@@ -260,6 +266,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-phoenix/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-phoenix/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-phoenix/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-phoenix/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-phoenix/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-phoenix/": "2026-12-13",
