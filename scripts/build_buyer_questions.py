@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sevierville/": 'For a Sevierville city cabin, get a written answer about the buyer’s application, inspection and authority to advertise. The city’s narrow rule for an unrelated owner after revocation is separate from Sevier County’s published permit-account change process outside city limits.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-sevierville/": 'Check the cabin on the Sevierville city-limits map. For a city address, verify that the zoning allows the proposed use, then apply for the City operational permit and schedule the required Fire Department inspection. Outside city limits, contact the applicable authority for the parcel.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sevierville/": 'Ask a Sevierville cabin broker or manager for operating properties with booking exports, payout statements, and a written inventory. Match the income to the exact cabin, confirm what the buyer can operate, and estimate any cash needed during the handoff.',
     BASE + "how-do-i-check-if-a-specific-address-in-pigeon-forge-allows-short-term-rentals/": 'Identify the cabin’s parcel and unit, then check the municipal boundary and zoning layer. Give City Planning or the responsible county office the exact planned occupancy and rental use, and get a written response before counting rental income.',
     BASE + "do-short-term-rentals-in-pigeon-forge-have-a-minimum-night-requirement/": 'Confirm the dwelling’s current City or Sevier County rental conditions before setting a minimum stay. Check whether a separate night minimum comes from recorded restrictions, management terms, or the booking calendar, and confirm how the authority treats a 30-night stay.',
     BASE + "how-seasonal-is-vacation-rental-income-in-pigeon-forge/": 'Model Pigeon Forge cabin cash by month using seller statements, comparable stays, and relevant dates such as Dollywood festivals and LeConte Center events. Map payout dates to expenses to see the reserves needed when a busy month is followed by a quiet one.',
@@ -105,6 +108,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sevierville": "sevierville-turnkey-income-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-sevierville": "sevierville-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sevierville": "sevierville-permit-transfer-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-pigeon-forge-allows-short-term-rentals": "pigeon-forge-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-pigeon-forge-a-good-investment": "pigeon-forge-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-pigeon-forge": "pigeon-forge-seasonal-income-depth.fragment",
@@ -380,6 +386,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-sevierville/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-sevierville/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-sevierville/": "2026-12-13",
     BASE + "markets/pigeon-forge-tn/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-pigeon-forge-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-pigeon-forge-a-good-investment/": "2026-12-13",
