@@ -264,7 +264,7 @@ EDITORIAL_REVISIONS = {
     BASE + "how-do-i-prorate-deposits-from-future-vacation-rental-bookings-at-closing/": "2026-12-11",
     BASE + "how-do-i-review-a-property-management-contract-before-buying-a-vacation-rental/": "2026-12-11",
     BASE + "how-do-i-account-for-special-assessments-in-a-vacation-rental-pro-forma/": "2026-12-11",
-    BASE + "what-are-typical-vacation-rental-management-fees-in-pigeon-forge/": "2026-12-11",
+    BASE + "what-are-typical-vacation-rental-management-fees-in-pigeon-forge/": "2026-12-13",
     BASE + "how-much-does-airbnb-insurance-cost/": "2026-11-29",
     BASE + "how-do-i-compare-short-term-rental-insurance-quotes-before-buying/": "2026-11-29",
     BASE + "can-i-get-short-term-rental-insurance-before-closing/": "2026-11-29",
