@@ -220,6 +220,9 @@ def hub(kind):
     body+=f'<article class="bc-option"><span class="eyebrow">{esc(focus)}</span><h3>{esc(p["name"])}</h3><p>{esc(q)}</p><div class="bc-card-links">{link(p["direct"],"BNB Accelerator vs "+p["name"])}{link(alt,p["name"]+" alternatives")}</div></article>'
   body+=('</ul>' if kind=='alternatives' else '</div>')+'</div></section>'
  # Keep discovery of existing contract guides, market pairs and other comparisons.
+ workflow_links=re.search(r'<p id="software-operation-buyer-comparisons">.*?</p>',oldmain,re.S)
+ if workflow_links:
+  oldmain=oldmain.replace(workflow_links[0],'',1)
  remaining=[]
  for href in dict.fromkeys(re.findall(r'href="(/(?:compare|blog|guides)/[^"?#]*/?)"',oldmain)):
   if href in used or href in ['/compare/','/compare/alternatives/']:continue
@@ -228,7 +231,7 @@ def hub(kind):
    name=html.unescape(re.sub('<[^>]+>','',re.search(r'<h1\b[^>]*>(.*?)</h1>',f.read_text(),re.S)[1]))
    remaining.append((href,name))
  if kind!='alternatives':
-  body+=section('More comparisons and proposal worksheets','<details><summary>Browse existing comparisons, contract questions and market guides</summary><ul class="bc-alternative-list">'+''.join('<li>'+link(u,n)+'</li>' for u,n in remaining)+'</ul></details>')
+  body+=section('More comparisons and proposal worksheets',(workflow_links[0] if workflow_links else '')+'<details><summary>Browse existing comparisons, contract questions and market guides</summary><ul class="bc-alternative-list">'+''.join('<li>'+link(u,n)+'</li>' for u,n in remaining)+'</ul></details>')
  body+=section('Compare a complete acquisition proposal','<p>Use the same property, financing assumptions and opening plan in each proposal. Record charges due before closing, work paid separately, retained reserves and the operating agreement. Use '+link('/pricing/','BNB Accelerator pricing and scope')+' alongside '+link('/reviews/','reviews and evidence sources')+' and '+link('/case-studies/','individual property examples')+'.</p><p>'+link('/apply/','Discuss your STR acquisition plan')+'</p>')
  if kind!='alternatives':
   body+=section('Check the service against your purchase','<p>Use the '+link('/buy-a-short-term-rental/','STR purchase roadmap')+' to identify the work you need. Review '+link('/research-bnb-accelerator/','BNB Accelerator company evidence')+' and '+link('/tools/str-downside-calculator/','test a downside purchase scenario')+' before committing to a provider.</p>')
