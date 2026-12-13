@@ -44,7 +44,9 @@ export function expandPreclosingKeywords(source, path) {
   const siblings = profiles.filter(p => p.stage === profile.stage && p.slug !== profile.slug);
   const index = profiles.filter(p => p.stage === profile.stage).findIndex(p => p.slug === profile.slug);
   const sibling = siblings[index % siblings.length];
-  const [link, label] = links[profile.stage];
+  const [link, label] = profile.slug === 'reconcile-airbnb-payout-export'
+    ? ['#seller-payout-batch-evidence', 'Trace seller payout batches']
+    : links[profile.stage];
   const section = `<!-- preclosing-keywords:start -->\n<section aria-labelledby="preclosing-purchase-checks"><h2 id="preclosing-purchase-checks">Questions to resolve before committing to this purchase</h2>\n${profile.tasks.map((t, i) => `<h3 id="purchase-check-${i + 1}">${esc(t.question)}</h3><p>${esc(t.answer)}</p>`).join('\n')}\n<p>Record the evidence, responsible reviewer, cash effect and transaction deadline for any unresolved item. Bring those findings to the <a href="/apply/">STR acquisition call</a> before deciding whether to proceed, revise the offer or exercise available contract protection.</p><p><a href="${link}">${label}</a> · <a href="/blog/${sibling.slug}/#preclosing-purchase-checks">Related ${esc(profile.stage.toLowerCase())} checks</a> · <a href="/tools/first-str-purchase-budget/">Compare the total purchase cash budget</a></p></section>\n<!-- preclosing-keywords:end -->\n`;
   if (!html.includes('<div class="author-box">')) throw new Error(`Missing author insertion point: ${path}`);
   html = html.replace('<div class="author-box">', section + '<div class="author-box">');
