@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-park-city/": 'Confirm the licensing authority for the parcel and ask what it requires when the owner or operator changes. Verify the incoming owner’s approval date before agreeing to honor any bookings taken by the seller.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-park-city/": 'Confirm where the property is governed and whether the applicable zoning and approvals allow nightly rental use. Then verify the new business license, inspection and registration steps that apply to the dwelling.',
+    BASE + "how-do-i-check-if-a-specific-address-in-park-city-allows-short-term-rentals/": 'Match the unit and parcel in the official records before choosing a rental approval path. Confirm the municipal boundary, land use and private condo restrictions for the exact address rather than relying on a Park City mailing address.',
     BASE + "do-short-term-rentals-in-orlando-have-a-minimum-night-requirement/": 'Check the allowable rental duration for the exact address and use. Orlando hosted home shares, whole-property commercial dwelling units, and rentals under other city or county rules can have different stay windows.',
     BASE + "how-do-i-identify-neighborhoods-in-orlando-with-too-many-airbnb-listings/": 'Compare homes that compete for the same park trip, convention, or resort amenities in the same booking window. Use matching guest counts, all-in prices, and actual booking evidence before drawing conclusions from listing counts.',
     BASE + "is-buying-an-airbnb-in-orlando-a-good-investment/": 'Verify that the buyer can lawfully operate the exact dwelling, reconcile the seller’s income, and budget for insurance, association costs and a slower opening before setting an offer.',
@@ -193,6 +196,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-park-city-allows-short-term-rentals": "park-city-address-eligibility-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-park-city": "park-city-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-park-city": "park-city-permit-transfer-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-orlando": "orlando-turnkey-income-depth.fragment",
     "is-buying-an-airbnb-in-orlando-a-good-investment": "orlando-airbnb-investment-depth.fragment",
     "how-do-i-identify-neighborhoods-in-orlando-with-too-many-airbnb-listings": "orlando-str-supply-depth.fragment",
@@ -556,6 +562,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-park-city-allows-short-term-rentals/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-park-city/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-park-city/": "2026-12-13",
     BASE + "markets/orlando-fl/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-orlando/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-orlando-a-good-investment/": "2026-12-13",
