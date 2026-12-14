@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-asheville/": 'Verify whether the parcel is within Asheville city limits before relying on any seller permit. Confirm the approved rental use and ask the governing office what proof the incoming owner needs for that use.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-kissimmee/": 'First verify whether the parcel is within Kissimmee city limits or unincorporated Osceola County. Ask the correct office which approval can remain with the property and which filings the incoming owner must complete.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-poconos/": "Do not assume the seller's permit continues after closing. Identify the parcel's township and any planned-community restrictions, then confirm which application and timing rules apply to the buyer.",
     BASE + "what-are-the-best-areas-in-charleston-to-buy-a-vacation-rental/": 'Compare the Charleston peninsula, West Ashley, and nearby independent jurisdictions based on the legal lodging model, access and actual buyer costs. Confirm each exact parcel.',
     BASE + "how-do-i-identify-neighborhoods-in-charleston-with-too-many-airbnb-listings/": 'Compare Charleston rentals that can legally serve the same guest trip and stay dates. Confirm the type of lodging, approved availability and quoted price rather than relying on raw listing counts.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-charleston/": 'Use eligible dates for approved owner-hosted and commercial Charleston rentals. Test how owner presence, flooding, rates and downtime change the occupancy needed to carry the property.',
@@ -309,6 +312,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-asheville": "permit-transfer-asheville.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-kissimmee": "permit-transfer-kissimmee.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-poconos": "permit-transfer-poconos.fragment",
     "what-are-the-best-areas-in-charleston-to-buy-a-vacation-rental": "charleston-vacation-rental-areas-depth.fragment",
     "how-do-i-identify-neighborhoods-in-charleston-with-too-many-airbnb-listings": "charleston-rental-supply-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-charleston": "charleston-occupancy-depth.fragment",
@@ -788,6 +794,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-asheville/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-kissimmee/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-poconos/": "2026-12-14",
     BASE + "markets/charleston-sc/": "2026-12-14",
     BASE + "what-are-the-best-areas-in-charleston-to-buy-a-vacation-rental/": "2026-12-14",
     BASE + "how-do-i-identify-neighborhoods-in-charleston-with-too-many-airbnb-listings/": "2026-12-14",
