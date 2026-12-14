@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-kissimmee/": 'Find out whether the property is inside the City of Kissimmee or in unincorporated Osceola County. Confirm the specific unit’s zoning approval, then obtain any required local and Florida licenses before opening.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-galveston/": 'Apply through the City of Galveston for a registration number for each rentable unit inside city limits. Check the site’s eligibility, the local contact requirement and any private restrictions before assuming the unit can open.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-flagstaff/": 'Confirm the property is within the City of Flagstaff. Check City license eligibility, obtain the Arizona transaction privilege tax license and complete the required neighbor notifications before applying.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-poconos/": 'Identify the exact municipality. Check that township or borough’s current zoning, association restrictions, permit application and inspection requirements for the proposed rental before relying on bookings.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-key-west/": 'Verify the exact Key West unit’s zoning and transient rental authorization before applying for business licensing. An ordinary business tax receipt alone does not authorize short stays, and the City limits new transient licenses.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-asheville/": 'In Asheville, a host-occupied homestay and a whole-unit vacation rental have different zoning and permit requirements. Confirm the property’s jurisdiction, proposed use and eligibility before relying on short-stay revenue.',
@@ -350,6 +353,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-get-a-new-short-term-rental-permit-in-kissimmee": "new-permit-kissimmee.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-galveston": "new-permit-galveston.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-flagstaff": "new-permit-flagstaff.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-poconos": "new-permit-poconos.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-key-west": "new-permit-key-west.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-asheville": "new-permit-asheville.fragment",
@@ -870,6 +876,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-kissimmee/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-galveston/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-flagstaff/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-poconos/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-key-west/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-asheville/": "2026-12-14",
