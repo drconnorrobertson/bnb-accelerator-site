@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/cash-flow-a-frame/": ("cash-flow-a-frame.fragment", "2026-12-14"),
+    f"/{SECTION}/cash-flow-barn-conversion/": ("cash-flow-barn-conversion.fragment", "2026-12-14"),
+    f"/{SECTION}/cash-flow-basement-suite/": ("cash-flow-basement-suite.fragment", "2026-12-14"),
     f"/{SECTION}/due-diligence-seller-managed/": ("due-diligence-seller-managed.fragment", "2026-12-14"),
     f"/{SECTION}/insurance-quote-beach-house/": ("insurance-quote-beach-house.fragment", "2026-12-14"),
     f"/{SECTION}/insurance-quote-manager-operated/": ("insurance-quote-manager-operated.fragment", "2026-12-14"),
