@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-branson-have-a-minimum-night-requirement/": 'Start with the Branson unit’s permit and association documents to see whether it can accept the stays you plan to sell. Then check any owner or manager minimum on each booking channel and verify separate county rules for a unit outside city limits.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-branson/": 'Put show, convention, and lake-season dates in a month-by-month Branson forecast tied to comparable units. Use the payout schedule and fixed bills to find when the property could run low on cash even if the year appears profitable.',
+    BASE + "is-buying-an-airbnb-in-branson-a-good-investment/": 'A Branson condo or cabin can work if the exact unit can operate legally and the buyer can cover dues, reserves, debt and slower bookings. Use verified income and opening expenses to set a maximum offer, then test it against a lawful fallback.',
     BASE + "how-much-does-a-typical-airbnb-make-in-branson/": 'Use the exact Branson unit’s prior stays and deposits or compare rentals with similar association fees, access and guest capacity. Reconcile room revenue, cleaning and platform charges before subtracting the costs and reserves the new owner will pay.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-branson/": 'Forecast occupied nights from rentals serving the same Branson guest trip and layout, such as a show-weekend condo or a lake stay. Split ordinary and peak dates, count truly offered nights, and estimate the cash effect of weaker bookings.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-branson/": 'Ask lenders to quote the same Branson unit and project with its planned rental use, HOA records, and documented rent. Verify appraisal and condo-project conditions, then compare cash to close and the amount you may need before the first payout.',
@@ -140,6 +143,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-branson-a-good-investment": "branson-airbnb-investment-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-branson": "branson-seasonal-income-depth.fragment",
+    "do-short-term-rentals-in-branson-have-a-minimum-night-requirement": "branson-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-branson": "branson-purchase-financing-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-branson": "branson-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-branson": "branson-airbnb-earnings-depth.fragment",
@@ -450,6 +456,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-branson-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-branson/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-branson-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-branson/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-branson/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-branson/": "2026-12-13",
