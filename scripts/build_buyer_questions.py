@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-south-lake-tahoe/": 'Confirm the City zoning for the exact parcel. South Lake Tahoe currently waitlists new residential vacation home rental applications. Check building and association eligibility and price the property without nightly rental revenue until a permit is active.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-palm-springs/": 'Check the City’s neighborhood cap and the requirements for the rental category you plan to use. Build your purchase budget around the certificate you can actually obtain for that address.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-san-antonio/": 'Verify the exact unit, zoning, occupancy type and blockface density before counting on a new San Antonio short-term rental permit. The City determines eligibility after a buyer submits an application.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hocking-hills/": 'Confirm which jurisdiction governs your Hocking Hills cabin. Check the City of Logan’s license if the property is inside city limits and verify any county, township, or state requirements that apply to the exact parcel.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-finger-lakes/": 'There is no single Finger Lakes permit-transfer rule. Identify the town or city that governs the parcel, then verify whether the seller’s permit can be transferred, updated, or replaced for the buyer’s use.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wisconsin-dells/": 'Confirm the exact municipality and the applicable lodging license issuer. Ask how the sale affects both local land use and the state or agent-issued tourist rooming house license before counting post-closing bookings.',
@@ -338,6 +341,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-get-a-new-short-term-rental-permit-in-south-lake-tahoe": "new-permit-south-lake-tahoe.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-palm-springs": "new-permit-palm-springs.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-san-antonio": "new-permit-san-antonio.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hocking-hills": "permit-transfer-hocking-hills.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-finger-lakes": "permit-transfer-finger-lakes.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wisconsin-dells": "permit-transfer-wisconsin-dells.fragment",
@@ -846,6 +852,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-south-lake-tahoe/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-palm-springs/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-san-antonio/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hocking-hills/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-finger-lakes/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wisconsin-dells/": "2026-12-14",
