@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-south-lake-tahoe/": 'South Lake Tahoe requires an initial application when ownership changes. Check the current permit process, zoning and residential waitlist for the exact parcel before counting vacation rental income.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-palm-springs/": 'Palm Springs says a vacation rental certificate expires upon sale. Check eligibility for a new certificate at the exact address, including the neighborhood cap and which rental category is available.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-antonio/": 'San Antonio short-term rental permits do not transfer to another owner. Verify which permit type, blockface rules, and dwelling unit apply before your offer depends on a new permit.',
     BASE + "do-i-have-to-tell-my-mortgage-lender-if-i-do-airbnb/": 'Disclose your actual plans when applying. If you already have a mortgage, review your signed occupancy and use terms and ask the servicer what the proposed rental requires before accepting bookings.',
     BASE + "do-i-need-landlord-experience-to-qualify-for-an-airbnb-loan/": 'Ask whether the lender requires management history for eligibility or uses it to decide how much rental income you can count. Bring the proposed property and rental plan so the lender can evaluate both questions.',
     BASE + "what-credit-score-do-i-need-for-a-short-term-rental-loan/": 'Ask the lender which score it will use, what that loan program requires for this property, and whether a different score changes eligibility, pricing, or cash needed at closing.',
@@ -324,6 +327,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-south-lake-tahoe": "permit-transfer-south-lake-tahoe.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-palm-springs": "permit-transfer-palm-springs.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-antonio": "permit-transfer-san-antonio.fragment",
     "do-i-have-to-tell-my-mortgage-lender-if-i-do-airbnb": "finance-disclosure.fragment",
     "do-i-need-landlord-experience-to-qualify-for-an-airbnb-loan": "finance-experience.fragment",
     "what-credit-score-do-i-need-for-a-short-term-rental-loan": "finance-credit.fragment",
@@ -818,6 +824,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-south-lake-tahoe/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-palm-springs/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-antonio/": "2026-12-14",
     BASE + "do-i-have-to-tell-my-mortgage-lender-if-i-do-airbnb/": "2026-12-14",
     BASE + "do-i-need-landlord-experience-to-qualify-for-an-airbnb-loan/": "2026-12-14",
     BASE + "what-credit-score-do-i-need-for-a-short-term-rental-loan/": "2026-12-14",
