@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-charleston-to-buy-a-vacation-rental/": 'Compare the Charleston peninsula, West Ashley, and nearby independent jurisdictions based on the legal lodging model, access and actual buyer costs. Confirm each exact parcel.',
+    BASE + "how-do-i-identify-neighborhoods-in-charleston-with-too-many-airbnb-listings/": 'Compare Charleston rentals that can legally serve the same guest trip and stay dates. Confirm the type of lodging, approved availability and quoted price rather than relying on raw listing counts.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-charleston/": 'Use eligible dates for approved owner-hosted and commercial Charleston rentals. Test how owner presence, flooding, rates and downtime change the occupancy needed to carry the property.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-charleston/": 'Model Charleston rental income month by month around festivals, ordinary stays, access disruptions and payout dates, without applying hotel figures to a specific rental.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-charleston/": 'Compare Charleston hosted-room or permitted commercial lodging earnings using paid nights, reconciled payouts and buyer costs through reserves and debt.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-charleston/": 'Confirm whether the Charleston purchase is an owner-occupied home or commercial lodging. Ask the lender how it reviews the unit, booking income, flood coverage and reserves.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-charleston/": 'Search Charleston houses and lodging properties by municipality, residential or commercial use and approval history. Screen exact legal units, flood exposure and buying costs before making an offer.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-charleston/": 'Use credible Charleston listings and verify the exact authorized lodging space and owner or commercial approval. Reconcile seller earnings to unit-level settlements before pricing existing operations.',
@@ -304,6 +309,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-are-the-best-areas-in-charleston-to-buy-a-vacation-rental": "charleston-vacation-rental-areas-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-charleston-with-too-many-airbnb-listings": "charleston-rental-supply-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-charleston": "charleston-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-charleston": "charleston-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-charleston": "charleston-typical-earnings-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-charleston": "charleston-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-charleston": "charleston-property-search-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-charleston": "charleston-turnkey-history-depth.fragment",
@@ -778,6 +788,12 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/charleston-sc/": "2026-12-14",
+    BASE + "what-are-the-best-areas-in-charleston-to-buy-a-vacation-rental/": "2026-12-14",
+    BASE + "how-do-i-identify-neighborhoods-in-charleston-with-too-many-airbnb-listings/": "2026-12-14",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-charleston/": "2026-12-14",
+    BASE + "how-seasonal-is-vacation-rental-income-in-charleston/": "2026-12-14",
+    BASE + "how-much-does-a-typical-airbnb-make-in-charleston/": "2026-12-14",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-charleston/": "2026-12-14",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-charleston/": "2026-12-14",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-charleston/": "2026-12-14",
@@ -1632,6 +1648,9 @@ def build(public):
         elif market_path == BASE + "markets/destin-fl/":
             answer = 'Work through a Destin acquisition from confirming beach access and the correct registration category to verifying earnings, pricing the loan and preparing the first lawful stay.'
             content = (ROOT / "content" / "destin-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/charleston-sc/":
+            answer = 'Follow a Charleston purchase from identifying the municipal authority and permit type to verifying owner use, seller earnings, loan conditions and the first lawful guest stay.'
+            content = (ROOT / "content" / "charleston-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
