@@ -13,6 +13,7 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/due-diligence-ski-condo/": ("ski-condo-due-diligence-depth.fragment", "2026-12-14"),
     f"/{SECTION}/due-diligence-urban-condo/": ("urban-condo-due-diligence-depth.fragment", "2026-12-14"),
     f"/{SECTION}/due-diligence-lake-house/": ("lake-house-due-diligence-depth.fragment", "2026-12-14"),
     '/decision-worksheets/acquisition-support-tiny-home/': ('acquisition-support-tiny-home.fragment', "2026-12-13"),
