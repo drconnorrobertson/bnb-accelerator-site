@@ -21,6 +21,10 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-las-vegas/": 'Compare lenders with the exact property and its intended use. Confirm project eligibility, accepted income and the cash needed to close, start and carry the property.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-las-vegas/": 'Search property listings and local brokers, then screen the parcel, permitted rental model, buyer costs and any association rules before treating the listing as a rental candidate.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-las-vegas/": 'Look for operating properties through listing and broker channels, then reconcile exact-unit earnings and confirm the buyer’s ability to continue the intended use.',
+    BASE + "is-buying-an-airbnb-in-las-vegas-a-good-investment/": 'The investment depends on the exact permitted use, verified earnings and the total cost to buy and open. Test the price against weaker demand, a delayed license and a legal fallback.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-las-vegas/": 'Treat the seller’s license as evidence of the seller’s operation. Confirm the buyer’s approval, any new application and how existing reservations and funds will be handled before closing.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-las-vegas/": 'Apply through the authority serving the property. Check City owner occupancy and planning review or the County’s updated appointment, submission and inspection sequence.',
     BASE + "how-do-i-check-if-a-specific-address-in-las-vegas-allows-short-term-rentals/": 'Find the exact parcel and licensing authority, then verify the unit, ownership model, spacing and association restrictions before relying on rental income.',
@@ -260,6 +264,10 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-las-vegas": "las-vegas-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-las-vegas": "las-vegas-property-search-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-las-vegas": "las-vegas-turnkey-history-depth.fragment",
+    "is-buying-an-airbnb-in-las-vegas-a-good-investment": "las-vegas-investment-decision-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-las-vegas": "las-vegas-license-transfer-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-las-vegas": "las-vegas-new-permit-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-las-vegas-allows-short-term-rentals": "las-vegas-address-eligibility-depth.fragment",
@@ -690,6 +698,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-las-vegas/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-las-vegas/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-las-vegas/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-las-vegas-a-good-investment/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-las-vegas/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-las-vegas/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-las-vegas-allows-short-term-rentals/": "2026-12-13",
