@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-broken-bow-have-a-minimum-night-requirement/": 'Check the rule governing the parcel, the private restrictions and the active booking settings. Then see which nights a guest can actually book under the minimum stay rather than treating every vacant date as sellable.',
+    BASE + "how-do-i-identify-neighborhoods-in-broken-bow-with-too-many-airbnb-listings/": 'Compare the same booking windows across cabins that serve the same guest trip. Track actual competing offers and matched dates, then test whether your cabin can cover costs at the rate necessary to win bookings.',
+    BASE + "is-buying-an-airbnb-in-broken-bow-a-good-investment/": 'A Broken Bow cabin can make sense when the exact property is eligible, the seller’s income holds up, and the buyer can afford the slower case. Use those results to set the offer ceiling and the purchase conditions.',
     BASE + "how-much-does-a-typical-airbnb-make-in-broken-bow/": 'Estimate what a Broken Bow cabin can earn from comparable stays and seller payout records. Separate lodging receipts, operating costs and debt service so you can tell whether the cabin’s income supports your offer.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-broken-bow/": 'Model booked nights separately for peak weekends, ordinary weekdays and quieter dates. Check how many nights the cabin will really be available and calculate the occupancy needed to cover your costs.',
     BASE + "how-seasonal-is-vacation-rental-income-in-broken-bow/": 'Build a monthly cash forecast around the cabin’s specific guest trips and available dates. Match expected payout timing to the loan, utilities and turnover bills to estimate the reserve you need for quieter months.',
@@ -153,6 +156,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-broken-bow-a-good-investment": "broken-bow-airbnb-investment-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-broken-bow-with-too-many-airbnb-listings": "broken-bow-str-supply-depth.fragment",
+    "do-short-term-rentals-in-broken-bow-have-a-minimum-night-requirement": "broken-bow-minimum-stay-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-broken-bow": "broken-bow-seasonal-income-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-broken-bow": "broken-bow-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-broken-bow": "broken-bow-airbnb-earnings-depth.fragment",
@@ -476,6 +482,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/broken-bow-ok/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-broken-bow-a-good-investment/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-broken-bow-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-broken-bow-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-broken-bow/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-broken-bow/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-broken-bow/": "2026-12-13",
@@ -1127,6 +1137,9 @@ def build(public):
         elif market_path == BASE + "markets/branson-mo/":
             answer = 'Compare a Branson resort condo, a lake-oriented cabin and an in-town rental by working through nightly rental eligibility, seller booking evidence, financing and the cost of carrying the property between busy periods.'
             content = (ROOT / "content" / "branson-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/broken-bow-ok/":
+            answer = 'Work through a Broken Bow cabin purchase from choosing a guest trip and confirming the parcel to reconciling income and arranging the financing, furnishing and operating handoff.'
+            content = (ROOT / "content" / "broken-bow-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
