@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-charleston/": 'Confirm whether the Charleston purchase is an owner-occupied home or commercial lodging. Ask the lender how it reviews the unit, booking income, flood coverage and reserves.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-charleston/": 'Search Charleston houses and lodging properties by municipality, residential or commercial use and approval history. Screen exact legal units, flood exposure and buying costs before making an offer.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-charleston/": 'Use credible Charleston listings and verify the exact authorized lodging space and owner or commercial approval. Reconcile seller earnings to unit-level settlements before pricing existing operations.',
+    BASE + "do-short-term-rentals-in-charleston-have-a-minimum-night-requirement/": 'Check the Charleston permit category, booking length and owner-presence conditions, then apply any stricter zoning, lease or association restrictions for the booked space.',
+    BASE + "is-buying-an-airbnb-in-charleston-a-good-investment/": 'Compare how an approved Charleston hosted room contributes to housing costs with a verified stand-alone commercial rental. Run buyer-specific taxes, flood costs and a delayed opening before pricing the offer.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-charleston/": 'Ask the City what approvals the new owner must obtain and whether a zoning approval or recorded condition affects the property. Separate the operator’s permit, business license, reservations and cash at closing.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-charleston/": 'Confirm the zoning and correct Charleston permit path, then document owner residency or commercial eligibility, inspections and licensing before treating the unit as ready.',
     BASE + "how-do-i-check-if-a-specific-address-in-charleston-allows-short-term-rentals/": 'Identify the City jurisdiction, residential category or commercial overlay, owner-residence conditions and parcel approvals. Check the particular dwelling and private restrictions before making your offer.',
@@ -299,6 +304,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-charleston": "charleston-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-charleston": "charleston-property-search-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-charleston": "charleston-turnkey-history-depth.fragment",
+    "do-short-term-rentals-in-charleston-have-a-minimum-night-requirement": "charleston-minimum-stay-depth.fragment",
+    "is-buying-an-airbnb-in-charleston-a-good-investment": "charleston-investment-decision-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-charleston": "charleston-license-transfer-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-charleston": "charleston-new-permit-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-charleston-allows-short-term-rentals": "charleston-address-eligibility-depth.fragment",
@@ -768,6 +778,11 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-charleston/": "2026-12-14",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-charleston/": "2026-12-14",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-charleston/": "2026-12-14",
+    BASE + "do-short-term-rentals-in-charleston-have-a-minimum-night-requirement/": "2026-12-14",
+    BASE + "is-buying-an-airbnb-in-charleston-a-good-investment/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-charleston/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-charleston/": "2026-12-14",
     BASE + "how-do-i-check-if-a-specific-address-in-charleston-allows-short-term-rentals/": "2026-12-14",
