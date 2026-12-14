@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-broken-bow/": 'Hochatown rental licenses do not transfer with a sale. The buyer needs a new license. For a cabin inside the City of Broken Bow, ask the city which approvals apply to the sale before making commitments about existing reservations.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-broken-bow/": 'Identify which authority covers the parcel before starting a short-term rental application. Hochatown offers a first-time license application for properties in town. Ask the applicable office which approvals, records and fees apply to your proposed use.',
+    BASE + "how-do-i-check-if-a-specific-address-in-broken-bow-allows-short-term-rentals/": 'Match the cabin to its parcel number and locate it on the official jurisdiction and zoning maps. Check public land-use rules, recorded restrictions and approval for every dwelling before relying on the listing’s Broken Bow mailing address.',
     BASE + "how-do-i-check-if-a-specific-address-in-branson-allows-short-term-rentals/": 'Look up the Branson parcel and unit in the city’s Nightly Rentals map, then request written confirmation for the proposed use. For a resort condo, verify the declaration and building approvals alongside the city license and permit.',
     BASE + "do-short-term-rentals-in-branson-have-a-minimum-night-requirement/": 'Start with the Branson unit’s permit and association documents to see whether it can accept the stays you plan to sell. Then check any owner or manager minimum on each booking channel and verify separate county rules for a unit outside city limits.',
     BASE + "how-seasonal-is-vacation-rental-income-in-branson/": 'Put show, convention, and lake-season dates in a month-by-month Branson forecast tied to comparable units. Use the payout schedule and fixed bills to find when the property could run low on cash even if the year appears profitable.',
@@ -144,6 +147,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-broken-bow-allows-short-term-rentals": "broken-bow-address-eligibility-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-broken-bow": "broken-bow-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-broken-bow": "broken-bow-permit-transfer-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-branson-allows-short-term-rentals": "branson-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-branson-a-good-investment": "branson-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-branson": "branson-seasonal-income-depth.fragment",
@@ -458,6 +464,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-broken-bow-allows-short-term-rentals/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-broken-bow/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-broken-bow/": "2026-12-13",
     BASE + "markets/branson-mo/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-branson-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-branson-a-good-investment/": "2026-12-13",
