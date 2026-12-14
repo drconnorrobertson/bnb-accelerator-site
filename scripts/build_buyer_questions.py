@@ -21,6 +21,10 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "is-buying-an-airbnb-in-san-diego-a-good-investment/": 'Buy only at a price supported by the intended legal use, comparable net earnings and enough cash for licensing or renovation delay. Test the fallback separately.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-san-diego/": 'Give lenders the exact San Diego unit, license path, condo or house documents and income evidence. Compare financing and cash through a delayed opening.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-san-diego/": 'Ask a local agent for operating San Diego rentals with exact-unit reservation records. Reconcile payments and confirm inventory and buyer licensing before paying for the handoff.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-san-diego/": 'Use a local MLS search to separate existing San Diego rentals, furnished resales and new launches. Verify the exact unit, license path, building rules and opening cost before making an offer.',
     BASE + "do-short-term-rentals-in-san-diego-have-a-minimum-night-requirement/": 'San Diego requires the same guest to stay two consecutive nights under whole-home Tiers 3 and 4. Confirm what property documents and the booked dates allow before setting availability.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-diego/": 'A San Diego STRO license does not transfer to the buyer. Verify the exact tier and current availability, then plan buyer licensing, reservations and cash through closing.',
     BASE + "is-buying-an-airbnb-in-austin-a-good-investment/": 'Decide at a price backed by license eligibility, same-unit earnings, actual debt service and reserve coverage. Compare a launch delay, slower bookings and your fallback before offering.',
@@ -221,6 +225,10 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-san-diego-a-good-investment": "san-diego-investment-decision-depth.fragment",
+    "how-do-i-finance-a-short-term-rental-purchase-in-san-diego": "san-diego-purchase-financing-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-san-diego": "san-diego-turnkey-history-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-san-diego": "san-diego-property-search-depth.fragment",
     "do-short-term-rentals-in-san-diego-have-a-minimum-night-requirement": "san-diego-minimum-stay-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-diego": "san-diego-license-transfer-depth.fragment",
     "is-buying-an-airbnb-in-austin-a-good-investment": "austin-investment-decision-depth.fragment",
@@ -612,6 +620,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-san-diego-a-good-investment/": "2026-12-13",
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-san-diego/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-san-diego/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-san-diego/": "2026-12-13",
     BASE + "do-short-term-rentals-in-san-diego-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-diego/": "2026-12-13",
     BASE + "markets/austin-tx/": "2026-12-13",
