@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-austin/": 'Model the Austin unit’s legally saleable dates and paid nights by trip and season. Report calendar occupancy alongside saleable-night occupancy and stress the opening delay.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-austin/": 'Use verified Austin calendars to model ordinary nights, event dates and payout timing separately. Check what confirmed bookings and expenses do to cash before and after major dates.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-austin/": 'Compare verified earnings for similar Austin units, then reconcile lodging receipts, cash payouts and buyer operating expenses before paying for past performance.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-austin/": 'Compare loan quotes using the real unit configuration, loan purpose and income documentation. Budget for appraisal, association review and licensing downtime.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-austin/": 'Ask a local agent for operating Austin rentals, then reconcile the exact unit’s bookings and payouts before valuing its income, furnishings and operating handoff.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-austin/": 'Use a local agent and Unlock MLS to separate operating rentals, furnished resales and properties you would have to launch. Verify the exact unit, opening costs and buyer license before comparing offers.',
@@ -212,6 +215,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-austin": "austin-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-austin": "austin-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-austin": "austin-typical-earnings-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-austin": "austin-purchase-financing-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-austin": "austin-turnkey-history-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-austin": "austin-property-search-depth.fragment",
@@ -594,6 +600,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-austin/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-austin/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-austin/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-austin/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-austin/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-austin/": "2026-12-13",
