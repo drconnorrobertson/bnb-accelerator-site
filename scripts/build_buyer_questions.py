@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-big-bear-lake-have-a-minimum-night-requirement/": 'Check any stay-length rule for your jurisdiction and property, then reconcile it with the calendar settings guests see. Test which gaps remain bookable and how many turnovers the rule adds before using the seller’s occupancy.',
+    BASE + "how-do-i-identify-neighborhoods-in-big-bear-lake-with-too-many-airbnb-listings/": 'Compare cabins competing for the same trips and dates before judging supply. Track total stay prices, accepted guest counts, parking and proximity, then check whether the remaining bookings can support your fixed costs.',
+    BASE + "is-buying-an-airbnb-in-big-bear-lake-a-good-investment/": 'Buy only if the exact property can operate as intended and the verified income supports the price after snow service, available insurance, license downtime and reserves. Set an offer ceiling from both the base and downside cases.',
     BASE + "how-much-does-a-typical-airbnb-make-in-big-bear-lake/": 'Reconcile a cabin’s lodging and cleaning charges to actual deposits. Subtract insurance, snow service, management and other operating expenses before deciding whether the remaining cash supports your purchase.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-big-bear-lake/": 'Split available nights into ski weekends, summer lake dates and quieter weekdays. Match the cabin’s own rentable calendar and test how many paid nights it needs at realistic rates to cover costs.',
     BASE + "how-seasonal-is-vacation-rental-income-in-big-bear-lake/": 'Model winter resort access, summer lake trips and quieter intervals separately. Use dated booking and payout records to estimate how much cash the cabin needs between busy periods.',
@@ -164,6 +167,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-big-bear-lake-a-good-investment": "big-bear-lake-airbnb-investment-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-big-bear-lake-with-too-many-airbnb-listings": "big-bear-lake-str-supply-depth.fragment",
+    "do-short-term-rentals-in-big-bear-lake-have-a-minimum-night-requirement": "big-bear-lake-minimum-stay-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-big-bear-lake": "big-bear-lake-seasonal-income-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-big-bear-lake": "big-bear-lake-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-big-bear-lake": "big-bear-lake-airbnb-earnings-depth.fragment",
@@ -498,6 +504,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/big-bear-lake-ca/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-big-bear-lake-a-good-investment/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-big-bear-lake-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-big-bear-lake-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-big-bear-lake/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-big-bear-lake/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-big-bear-lake/": "2026-12-13",
@@ -1164,6 +1174,9 @@ def build(public):
         elif market_path == BASE + "markets/broken-bow-ok/":
             answer = 'Work through a Broken Bow cabin purchase from choosing a guest trip and confirming the parcel to reconciling income and arranging the financing, furnishing and operating handoff.'
             content = (ROOT / "content" / "broken-bow-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/big-bear-lake-ca/":
+            answer = 'Work through a Big Bear Lake cabin purchase, from checking the parcel and winter access to comparing income, choosing financing and planning the first legal stay after closing.'
+            content = (ROOT / "content" / "big-bear-lake-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
