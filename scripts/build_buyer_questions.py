@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-park-city-to-buy-a-vacation-rental/": 'Compare Park City properties by their verified nightly rental permissions, the guest’s route to skiing or summer activities, and control of winter access and resort amenities before you price the location.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-park-city/": 'Ask a local agent to separate operating rentals from properties you would have to prepare. Verify the municipality or county, unit rights and actual bookings before comparing the cash needed to open.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-park-city/": 'Request mortgage quotes based on the intended use of the unit and verify the lender’s condo project requirements. Budget for assessments, winter access, insurance and time to license before the first stay.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-park-city/": 'Confirm the licensing authority for the parcel and ask what it requires when the owner or operator changes. Verify the incoming owner’s approval date before agreeing to honor any bookings taken by the seller.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-park-city/": 'Confirm where the property is governed and whether the applicable zoning and approvals allow nightly rental use. Then verify the new business license, inspection and registration steps that apply to the dwelling.',
     BASE + "how-do-i-check-if-a-specific-address-in-park-city-allows-short-term-rentals/": 'Match the unit and parcel in the official records before choosing a rental approval path. Confirm the municipal boundary, land use and private condo restrictions for the exact address rather than relying on a Park City mailing address.',
@@ -196,6 +199,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-park-city": "park-city-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-park-city": "park-city-str-sale-search-depth.fragment",
+    "what-are-the-best-areas-in-park-city-to-buy-a-vacation-rental": "park-city-vacation-rental-areas-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-park-city-allows-short-term-rentals": "park-city-address-eligibility-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-park-city": "park-city-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-park-city": "park-city-permit-transfer-depth.fragment",
@@ -562,6 +568,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-park-city/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-park-city/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-park-city-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-park-city-allows-short-term-rentals/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-park-city/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-park-city/": "2026-12-13",
