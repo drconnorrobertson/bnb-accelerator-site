@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wisconsin-dells/": 'Confirm the exact municipality and the applicable lodging license issuer. Ask how the sale affects both local land use and the state or agent-issued tourist rooming house license before counting post-closing bookings.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-joshua-tree/": 'San Bernardino County short-term rental permits do not transfer to a new owner in unincorporated Joshua Tree. Apply for a new permit and verify whether the parcel meets the County’s limited conditions for operating while the application is pending.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fredericksburg/": 'Fredericksburg can transfer a qualifying city short-term rental permit. The buyer must apply and a transfer inspection is required. Confirm the property’s zoning status and filing deadline before relying on the seller’s bookings.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wilmington/": 'Do not price a seller’s legacy Wilmington short-term rental registration as transferable. Confirm the exact property’s current homestay or whole-house rules and have counsel check any existing vacation rental agreements separately.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-st-augustine/": 'Check whether the exact property is in the City of St. Augustine, St. Augustine Beach, or unincorporated St. Johns County. Ask the governing authority what the buyer must obtain and check the Florida lodging license separately.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-outer-banks/": 'Identify the town or county that governs the address. Confirm what a new owner must do for the exact rental use and have your closing team review any existing written bookings separately.',
@@ -333,6 +336,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wisconsin-dells": "permit-transfer-wisconsin-dells.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-joshua-tree": "permit-transfer-joshua-tree.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fredericksburg": "permit-transfer-fredericksburg.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wilmington": "permit-transfer-wilmington.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-st-augustine": "permit-transfer-st-augustine.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-outer-banks": "permit-transfer-outer-banks.fragment",
@@ -836,6 +842,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wisconsin-dells/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-joshua-tree/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fredericksburg/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-wilmington/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-st-augustine/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-outer-banks/": "2026-12-14",
