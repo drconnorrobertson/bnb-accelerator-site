@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-tampa-to-buy-a-vacation-rental/": 'Compare Tampa neighborhoods by guest itinerary, buyer costs and legal use at the exact address. Test whether the building and access support the stay you intend to sell.',
+    BASE + "how-do-i-identify-neighborhoods-in-tampa-with-too-many-airbnb-listings/": 'Compare properties that compete for the same guest, stay length and dates. Then check whether openings and price changes indicate weak demand before buying into a crowded Tampa segment.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-tampa/": 'Model paid nights against the dates the exact Tampa property can legally and practically sell. Compare break-even results across seasons, rates, minimum stays and downtime.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-tampa/": 'Tampa vacation rental income can vary by month and property. Build a monthly calendar for the exact guest mix and account for stay restrictions, closures and weak-month carrying costs.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-tampa/": 'Estimate Tampa Airbnb earnings from comparable eligible units, monthly rates and booked nights. Then reconcile lodging revenue to owner payouts and subtract operating costs before making an offer.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-tampa/": 'Compare loan options using your actual property, intended rental use and buyer profile. Verify the income the lender will use, the property’s eligibility, and cash required for closing and startup.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-tampa/": 'Search listings and broker inventory, then screen the exact parcel for rental eligibility, private restrictions and its likely operating costs before treating it as an Airbnb candidate.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-tampa/": 'Use listings and local brokers to find operating rentals. Require a verified unit-level rental record, confirm the buyer can continue the intended use, and price the income and handoff independently.',
@@ -251,6 +256,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-are-the-best-areas-in-tampa-to-buy-a-vacation-rental": "tampa-vacation-rental-areas-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-tampa-with-too-many-airbnb-listings": "tampa-rental-supply-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-tampa": "tampa-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-tampa": "tampa-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-tampa": "tampa-typical-earnings-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-tampa": "tampa-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-tampa": "tampa-property-search-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-tampa": "tampa-turnkey-history-depth.fragment",
@@ -672,6 +682,12 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/tampa-fl/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-tampa-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-tampa-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-tampa/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-tampa/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-tampa/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-tampa/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-tampa/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-tampa/": "2026-12-13",
@@ -1457,6 +1473,9 @@ def build(public):
         elif market_path == BASE + "markets/miami-fl/":
             answer = 'Follow a Miami purchase from exact-unit lodging permission and buyer licensing through comparable bookings, financing, furnishing and the first legal stay.'
             content = (ROOT / "content" / "miami-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/tampa-fl/":
+            answer = 'Follow a Tampa short-term rental purchase from choosing the guest trip and checking the exact unit to verifying seller income, pricing the offer, and furnishing for opening day.'
+            content = (ROOT / "content" / "tampa-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
