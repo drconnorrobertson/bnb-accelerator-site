@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-nashville-to-buy-a-vacation-rental/": 'Compare Nashville areas by the guest trips the unit serves, then verify that the exact property and building allow your permit type. Weigh walkability, parking, nighttime noise and carrying costs before paying for a location.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-nashville/": 'Ask a Nashville agent to separate operating rentals from listings with unverified rental potential. Use Metro parcel and permit records, the building’s rules and seller revenue evidence to compare each property’s real cost to open.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-nashville/": 'Get lender quotes based on your intended use. Confirm whether your unit and condo project qualify and model the appraisal, permits, assessments, and cash needed to carry the property before it can host.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-nashville/": 'A Metro Nashville short-term rental permit generally does not convey with a sale. Before valuing bookings, verify the buyer’s eligibility for a new permit or obtain written confirmation that a narrow non-conveyance exception applies.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-nashville/": 'Confirm whether the intended Nashville rental qualifies as owner-occupied or not owner-occupied. Check the unit, zoning and legal ownership with Metro before assembling the application, inspections and supporting records.',
     BASE + "how-do-i-check-if-a-specific-address-in-nashville-allows-short-term-rentals/": 'Verify the parcel and exact dwelling in Metro’s property and zoning records. Confirm any specific plan, recorded restrictions and which permit type applies before assuming the advertised unit can be rented nightly.',
@@ -170,6 +173,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-nashville": "nashville-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-nashville": "nashville-str-sale-search-depth.fragment",
+    "what-are-the-best-areas-in-nashville-to-buy-a-vacation-rental": "nashville-vacation-rental-areas-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-nashville-allows-short-term-rentals": "nashville-address-eligibility-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-nashville": "nashville-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-nashville": "nashville-permit-transfer-depth.fragment",
@@ -510,6 +516,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-nashville/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-nashville/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-nashville-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-nashville-allows-short-term-rentals/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-nashville/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-nashville/": "2026-12-13",
