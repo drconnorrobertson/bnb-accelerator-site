@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement/": 'The city and county define short-term rentals by a maximum stay. To find the shortest stay you can offer, check the exact cabin’s approvals and recorded restrictions, then compare the manager’s policy with what each booking channel actually allows.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-blue-ridge/": 'Forecast when your Blue Ridge cabin can draw downtown, trail, or lake trips and when those bookings become deposits. Use seller records and seasonal access checks to budget for months when bills arrive before guest payouts.',
+    BASE + "is-buying-an-airbnb-in-blue-ridge-a-good-investment/": 'An offer on a Blue Ridge cabin should reflect which rental use the buyer can get approved, what it costs to open, and what a weaker year can support. Calculate an income limit and a separate cash limit, then test a legal backup use.',
     BASE + "how-much-does-a-typical-airbnb-make-in-blue-ridge/": 'Start with the booking records for the Blue Ridge cabin you are buying or with similar units that serve the same trip. Reconcile lodging charges to actual deposits, then deduct buyer-specific costs and debt to see how much cash could remain.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-blue-ridge/": 'Build a month-by-month forecast for the cabin’s specific guest trip, whether that means walking to the railroad, reaching Aska trails, or staying near the lake. Track sold and offered nights separately, and check whether fewer bookings still cover the required expenses.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-blue-ridge/": 'Get lender quotes for the same Blue Ridge address, including its approved rental use, exact layout, and any income the seller can document. Compare qualification rules, appraisal exposure, and the funds you need to close and carry the cabin before hosting.',
@@ -127,6 +130,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-blue-ridge-a-good-investment": "blue-ridge-airbnb-investment-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-blue-ridge": "blue-ridge-seasonal-income-depth.fragment",
+    "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement": "blue-ridge-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-blue-ridge": "blue-ridge-purchase-financing-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-blue-ridge": "blue-ridge-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-blue-ridge": "blue-ridge-airbnb-earnings-depth.fragment",
@@ -424,6 +430,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-blue-ridge-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-blue-ridge/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-blue-ridge/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-blue-ridge/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-blue-ridge/": "2026-12-13",
