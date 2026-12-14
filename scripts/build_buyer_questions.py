@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-tampa/": 'Compare loan options using your actual property, intended rental use and buyer profile. Verify the income the lender will use, the property’s eligibility, and cash required for closing and startup.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-tampa/": 'Search listings and broker inventory, then screen the exact parcel for rental eligibility, private restrictions and its likely operating costs before treating it as an Airbnb candidate.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-tampa/": 'Use listings and local brokers to find operating rentals. Require a verified unit-level rental record, confirm the buyer can continue the intended use, and price the income and handoff independently.',
+    BASE + "do-short-term-rentals-in-tampa-have-a-minimum-night-requirement/": 'Minimum stays depend on the address, permitted use, zoning and private rules. Confirm whether the home is in the City or unincorporated Hillsborough and get the applicable rule in writing.',
+    BASE + "is-buying-an-airbnb-in-tampa-a-good-investment/": 'A Tampa Airbnb can work when the exact address is eligible and supportable net income covers the purchase basis, loan and reserves. Model a delay and confirm buyer-specific bills before making the offer.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-tampa/": 'Verify buyer-side Florida lodging licensing and local registration or business tax obligations. Separately reconcile bookings, guest funds and opening cash before relying on seller operations.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-tampa/": 'Confirm the responsible local authority and the exact rental use before filing. Build the City or County approval packet separately from the Florida lodging license and tax accounts.',
     BASE + "how-do-i-check-if-a-specific-address-in-tampa-allows-short-term-rentals/": 'Verify the exact Tampa-area parcel, jurisdiction, zoning and planned stay length. Check Florida licensing, the local process and private restrictions before underwriting rental income.',
@@ -246,6 +251,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-tampa": "tampa-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-tampa": "tampa-property-search-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-tampa": "tampa-turnkey-history-depth.fragment",
+    "do-short-term-rentals-in-tampa-have-a-minimum-night-requirement": "tampa-minimum-stay-depth.fragment",
+    "is-buying-an-airbnb-in-tampa-a-good-investment": "tampa-investment-decision-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-tampa": "tampa-license-transfer-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-tampa": "tampa-new-permit-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-tampa-allows-short-term-rentals": "tampa-address-eligibility-depth.fragment",
@@ -662,6 +672,11 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-tampa/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-tampa/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-tampa/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-tampa-have-a-minimum-night-requirement/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-tampa-a-good-investment/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-tampa/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-tampa/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-tampa-allows-short-term-rentals/": "2026-12-13",
