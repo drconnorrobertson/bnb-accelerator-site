@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-destin/": 'Compare loan terms for the exact Destin condo or beach house. Confirm building eligibility, coastal coverage, lender-accepted income and cash to carry the home through opening.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-destin/": 'Search for Destin-area condos and houses by parcel and beach access. Check city or county rules and the association’s rental and move policies before submitting an offer.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-destin/": 'Find Destin vacation rentals through local listings and brokers, verify beach rights and buyer registration, and reconcile the seller’s earnings to exact-unit deposits.',
+    BASE + "do-short-term-rentals-in-destin-have-a-minimum-night-requirement/": 'Check the exact Destin jurisdiction and condo or house rules before assuming a one-night or weekly stay. Check any longer private restrictions against the City’s rental classification.',
+    BASE + "is-buying-an-airbnb-in-destin-a-good-investment/": 'Price a Destin Airbnb using approved rental use, documented beach access, association exposure and seasonal cash flow. Test the offer against a delayed launch and weaker revenue.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-destin/": 'Confirm the buyer’s new registration and state license, separate from the seller’s booking and business records. Check whether a responsible-party change triggers re-registration.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-destin/": 'Use the correct Destin application for the specific property type after confirming zoning and required state and tax records. Nearby Walton and Okaloosa addresses can follow different processes.',
     BASE + "how-do-i-check-if-a-specific-address-in-destin-allows-short-term-rentals/": 'Verify the exact parcel, local jurisdiction and zoning. Confirm the dwelling category, current registration and private restrictions before using short-term rental income in a Destin purchase.',
@@ -286,6 +291,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-destin": "destin-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-destin": "destin-property-search-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-destin": "destin-turnkey-history-depth.fragment",
+    "do-short-term-rentals-in-destin-have-a-minimum-night-requirement": "destin-minimum-stay-depth.fragment",
+    "is-buying-an-airbnb-in-destin-a-good-investment": "destin-investment-decision-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-destin": "destin-license-transfer-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-destin": "destin-new-permit-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-destin-allows-short-term-rentals": "destin-address-eligibility-depth.fragment",
@@ -742,6 +752,11 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-destin/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-destin/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-destin/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-destin-have-a-minimum-night-requirement/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-destin-a-good-investment/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-destin/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-destin/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-destin-allows-short-term-rentals/": "2026-12-13",
