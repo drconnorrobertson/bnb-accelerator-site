@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-panama-city-beach/": 'The City of Panama City Beach requires a new short-term rental registration when ownership changes. Confirm the property is inside city limits and plan for the City certificate, inspection and applicable Florida license before relying on post-closing bookings.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orange-beach/": 'Orange Beach vacation rental licenses are specific to the owner and unit and do not transfer to a buyer. Confirm the exact property’s zoning, proposed stay length and buyer licensing requirements before counting on the seller’s bookings.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-myrtle-beach/": 'Myrtle Beach business licenses do not transfer when ownership changes. Verify that the unit is inside the City and qualifies for the proposed rental term, then get the buyer license requirements before counting any seller reservations.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-south-lake-tahoe/": 'South Lake Tahoe requires an initial application when ownership changes. Check the current permit process, zoning and residential waitlist for the exact parcel before counting vacation rental income.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-palm-springs/": 'Palm Springs says a vacation rental certificate expires upon sale. Check eligibility for a new certificate at the exact address, including the neighborhood cap and which rental category is available.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-antonio/": 'San Antonio short-term rental permits do not transfer to another owner. Verify which permit type, blockface rules, and dwelling unit apply before your offer depends on a new permit.',
@@ -327,6 +330,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-panama-city-beach": "permit-transfer-panama-city-beach.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orange-beach": "permit-transfer-orange-beach.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-myrtle-beach": "permit-transfer-myrtle-beach.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-south-lake-tahoe": "permit-transfer-south-lake-tahoe.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-palm-springs": "permit-transfer-palm-springs.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-antonio": "permit-transfer-san-antonio.fragment",
@@ -824,6 +830,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-panama-city-beach/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orange-beach/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-myrtle-beach/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-south-lake-tahoe/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-palm-springs/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-antonio/": "2026-12-14",
