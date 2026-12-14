@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-savannah/": 'Verify the address’s zoning, eligible short-term vacation rental category and whether the City has capacity for that category. Confirm application and related business requirements before underwriting short stays.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-joshua-tree/": 'Confirm the address is governed by San Bernardino County and that its zoning and dwelling are eligible. Submit the first-time application and complete inspection and review before you plan to host.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-fredericksburg/": 'Check the City of Fredericksburg zoning and which short-term rental category fits the exact property. Get the required approval and inspection before opening, and ask which rules apply if the property is outside city limits.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-hilton-head-island/": 'Confirm whether the property is within the Town of Hilton Head Island and whether its use requires the Town’s short-term rental permit. Check the business license, any private rental restrictions, and the current application requirements before counting on bookings.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-gulf-shores/": 'Confirm that Gulf Shores allows vacation rental use at the exact dwelling, then check the City’s rental business license and safety requirements. Ask whether any conditions still have to be met before you can host.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-fort-myers-beach/": 'Confirm that the exact property is in the Town of Fort Myers Beach and can legally be rented for your proposed stay length. Verify the Town registration, any required inspection or repair clearance, and other applicable licenses before opening.',
@@ -356,6 +359,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-get-a-new-short-term-rental-permit-in-savannah": "new-permit-savannah.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-joshua-tree": "new-permit-joshua-tree.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-fredericksburg": "new-permit-fredericksburg.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-hilton-head-island": "new-permit-hilton-head-island.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-gulf-shores": "new-permit-gulf-shores.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-fort-myers-beach": "new-permit-fort-myers-beach.fragment",
@@ -882,6 +888,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-savannah/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-joshua-tree/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-fredericksburg/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-hilton-head-island/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-gulf-shores/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-fort-myers-beach/": "2026-12-14",
