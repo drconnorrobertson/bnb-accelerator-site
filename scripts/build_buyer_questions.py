@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-lauderdale/": 'Confirm what approvals the buyer must obtain under the new owner. Review the City’s registration, state lodging license, reservations and opening schedule separately before closing.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-fort-lauderdale/": 'Apply for Fort Lauderdale vacation rental registration with the required licenses and tax records. Confirm the inspection and certification steps before accepting bookings.',
+    BASE + "how-do-i-check-if-a-specific-address-in-fort-lauderdale-allows-short-term-rentals/": 'Identify the exact parcel, unit and permitting authority, then confirm the proposed stays, property use, public approvals and association rules before buying.',
     BASE + "what-are-the-best-areas-in-las-vegas-to-buy-a-vacation-rental/": 'Compare guest routes, property costs and rental eligibility at the exact address. Test whether the type of property and building support the stays you intend to sell.',
     BASE + "how-do-i-identify-neighborhoods-in-las-vegas-with-too-many-airbnb-listings/": 'Build a cohort of properties that compete for the same types of guests, dates and allowable stays. Confirm listing count and rate pressure are measuring real comparable choices.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-las-vegas/": 'Count available and paid nights using the exact dwelling, legal stay model and service calendar. Compare the occupancy required to carry the property with the nights you can realistically sell.',
@@ -270,6 +273,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-lauderdale": "fort-lauderdale-license-transfer-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-fort-lauderdale": "fort-lauderdale-new-permit-depth.fragment",
+    "how-do-i-check-if-a-specific-address-in-fort-lauderdale-allows-short-term-rentals": "fort-lauderdale-address-eligibility-depth.fragment",
     "what-are-the-best-areas-in-las-vegas-to-buy-a-vacation-rental": "las-vegas-vacation-rental-areas-depth.fragment",
     "how-do-i-identify-neighborhoods-in-las-vegas-with-too-many-airbnb-listings": "las-vegas-rental-supply-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-las-vegas": "las-vegas-occupancy-depth.fragment",
@@ -710,6 +716,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-lauderdale/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-fort-lauderdale/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-fort-lauderdale-allows-short-term-rentals/": "2026-12-13",
     BASE + "markets/las-vegas-nv/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-las-vegas-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-las-vegas-with-too-many-airbnb-listings/": "2026-12-13",
