@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-branson/": 'Inside Branson, the short-term rental permit may transfer, but the buyer needs a separate business license in their own name. Confirm the permit status and transfer process for the exact unit before agreeing to take over future stays.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-branson/": 'Confirm the Branson parcel is in city limits and that the unit qualifies for nightly rental use. The city requires both a business license and a short-term rental permit. Check the inspection sequence for that dwelling, or consult the relevant county for an address outside the city.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-branson/": 'Ask Branson-area agents for operating condos or houses with booking histories and itemized furnishings. Match the seller’s income to the individual unit and confirm what the buyer can operate before valuing reservations, furniture and any management handoff.',
     BASE + "how-do-i-check-if-a-specific-address-in-blue-ridge-allows-short-term-rentals/": 'Find the parcel ID and confirm whether the actual dwelling is inside Blue Ridge city limits. Get the applicable office to verify the zoning, rental use and approved unit before assigning any value to a listing or seller permit.',
     BASE + "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement/": 'The city and county define short-term rentals by a maximum stay. To find the shortest stay you can offer, check the exact cabin’s approvals and recorded restrictions, then compare the manager’s policy with what each booking channel actually allows.',
     BASE + "how-seasonal-is-vacation-rental-income-in-blue-ridge/": 'Forecast when your Blue Ridge cabin can draw downtown, trail, or lake trips and when those bookings become deposits. Use seller records and seasonal access checks to budget for months when bills arrive before guest payouts.',
@@ -131,6 +134,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-branson": "branson-turnkey-income-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-branson": "branson-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-branson": "branson-permit-transfer-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-blue-ridge-allows-short-term-rentals": "blue-ridge-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-blue-ridge-a-good-investment": "blue-ridge-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-blue-ridge": "blue-ridge-seasonal-income-depth.fragment",
@@ -432,6 +438,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-branson/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-branson/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-branson/": "2026-12-13",
     BASE + "markets/blue-ridge-ga/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-blue-ridge-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-blue-ridge-a-good-investment/": "2026-12-13",
