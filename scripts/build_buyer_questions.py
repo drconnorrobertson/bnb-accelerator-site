@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-blue-ridge-to-buy-a-vacation-rental/": 'Compare downtown Blue Ridge, the Aska Road area, and lake or rural cabins by the type of trip your guests will take and the roads they will need to drive. Confirm the parcel’s city or county rules, parking, and opening costs before choosing an area.',
+    BASE + "how-do-i-identify-neighborhoods-in-blue-ridge-with-too-many-airbnb-listings/": 'Separate walkable downtown rentals from Aska trail cabins, lake stays, and rural retreats. Shop properties that can host the same group on the same dates, then see if attainable rates and booked nights could support the cabin’s expenses.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-blue-ridge/": 'Set up separate listing searches for an operating Blue Ridge cabin and a home you could furnish yourself. Match each result to its parcel and rental jurisdiction, then compare access, usable inventory, and cash needed before guests arrive.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-blue-ridge/": 'Inside Blue Ridge city limits, the buyer needs a new application after a sale. In Fannin County’s jurisdiction, an eligible existing certificate can follow the county’s transfer procedure. Verify the exact parcel and any conditions before accepting future stays.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-blue-ridge/": 'Confirm whether the dwelling is inside Blue Ridge city limits. Ask the city whether the zoning permits your proposed rental before filing. For a qualifying property outside the city, follow Fannin County’s certificate process and confirm the documents needed after closing.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-blue-ridge/": 'Ask Blue Ridge cabin brokers for listings with booking exports and deposit records tied to one property. Verify that the buyer can operate that cabin, then compare the inventory and cash needed to reopen before paying for the income history.',
@@ -121,6 +124,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-short-term-rentals-for-sale-in-blue-ridge": "blue-ridge-str-sale-search-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-blue-ridge-with-too-many-airbnb-listings": "blue-ridge-str-supply-depth.fragment",
+    "what-are-the-best-areas-in-blue-ridge-to-buy-a-vacation-rental": "blue-ridge-vacation-rental-areas-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-blue-ridge": "blue-ridge-turnkey-income-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-blue-ridge": "blue-ridge-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-blue-ridge": "blue-ridge-permit-transfer-depth.fragment",
@@ -412,6 +418,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-blue-ridge/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-blue-ridge-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-blue-ridge-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-blue-ridge/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-blue-ridge/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-blue-ridge/": "2026-12-13",
