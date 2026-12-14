@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-tampa/": 'Verify buyer-side Florida lodging licensing and local registration or business tax obligations. Separately reconcile bookings, guest funds and opening cash before relying on seller operations.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-tampa/": 'Confirm the responsible local authority and the exact rental use before filing. Build the City or County approval packet separately from the Florida lodging license and tax accounts.',
+    BASE + "how-do-i-check-if-a-specific-address-in-tampa-allows-short-term-rentals/": 'Verify the exact Tampa-area parcel, jurisdiction, zoning and planned stay length. Check Florida licensing, the local process and private restrictions before underwriting rental income.',
     BASE + "how-do-i-identify-neighborhoods-in-miami-with-too-many-airbnb-listings/": 'Compare Miami competitors using the same guest dates, exact authorized units and observable inventory. Measure booking evidence separately from disappearing listings.',
     BASE + "what-are-the-best-areas-in-miami-to-buy-a-vacation-rental/": 'Compare Brickell, downtown, mainland and Miami Beach candidates by the guest trip they can actually serve, exact-unit authorization and transport and building access.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-miami/": 'Measure sold nights against the exact Miami unit’s lawful availability. Separate unit occupancy from hotel-pool performance, and model the effect of opening or storm disruptions.',
@@ -243,6 +246,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-tampa": "tampa-license-transfer-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-tampa": "tampa-new-permit-depth.fragment",
+    "how-do-i-check-if-a-specific-address-in-tampa-allows-short-term-rentals": "tampa-address-eligibility-depth.fragment",
     "how-do-i-identify-neighborhoods-in-miami-with-too-many-airbnb-listings": "miami-rental-supply-depth.fragment",
     "what-are-the-best-areas-in-miami-to-buy-a-vacation-rental": "miami-vacation-rental-areas-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-miami": "miami-occupancy-depth.fragment",
@@ -656,6 +662,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-tampa/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-tampa/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-tampa-allows-short-term-rentals/": "2026-12-13",
     BASE + "markets/miami-fl/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-miami-with-too-many-airbnb-listings/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-miami-to-buy-a-vacation-rental/": "2026-12-13",
