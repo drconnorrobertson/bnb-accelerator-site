@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-branson-allows-short-term-rentals/": 'Look up the Branson parcel and unit in the city’s Nightly Rentals map, then request written confirmation for the proposed use. For a resort condo, verify the declaration and building approvals alongside the city license and permit.',
     BASE + "do-short-term-rentals-in-branson-have-a-minimum-night-requirement/": 'Start with the Branson unit’s permit and association documents to see whether it can accept the stays you plan to sell. Then check any owner or manager minimum on each booking channel and verify separate county rules for a unit outside city limits.',
     BASE + "how-seasonal-is-vacation-rental-income-in-branson/": 'Put show, convention, and lake-season dates in a month-by-month Branson forecast tied to comparable units. Use the payout schedule and fixed bills to find when the property could run low on cash even if the year appears profitable.',
     BASE + "is-buying-an-airbnb-in-branson-a-good-investment/": 'A Branson condo or cabin can work if the exact unit can operate legally and the buyer can cover dues, reserves, debt and slower bookings. Use verified income and opening expenses to set a maximum offer, then test it against a lawful fallback.',
@@ -143,6 +144,7 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-branson-allows-short-term-rentals": "branson-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-branson-a-good-investment": "branson-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-branson": "branson-seasonal-income-depth.fragment",
     "do-short-term-rentals-in-branson-have-a-minimum-night-requirement": "branson-minimum-stay-depth.fragment",
@@ -456,6 +458,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/branson-mo/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-branson-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-branson-a-good-investment/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-branson/": "2026-12-13",
     BASE + "do-short-term-rentals-in-branson-have-a-minimum-night-requirement/": "2026-12-13",
@@ -1093,6 +1097,9 @@ def build(public):
         elif market_path == BASE + "markets/blue-ridge-ga/":
             answer = 'Follow a Blue Ridge cabin purchase from choosing a downtown, lake or trail-oriented property to confirming the parcel, testing the seller’s income, setting an offer and planning the opening.'
             content = (ROOT / "content" / "blue-ridge-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/branson-mo/":
+            answer = 'Compare a Branson resort condo, a lake-oriented cabin and an in-town rental by working through nightly rental eligibility, seller booking evidence, financing and the cost of carrying the property between busy periods.'
+            content = (ROOT / "content" / "branson-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
