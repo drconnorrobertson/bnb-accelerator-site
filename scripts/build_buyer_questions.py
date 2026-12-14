@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-nashville/": 'A Metro Nashville short-term rental permit generally does not convey with a sale. Before valuing bookings, verify the buyer’s eligibility for a new permit or obtain written confirmation that a narrow non-conveyance exception applies.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-nashville/": 'Confirm whether the intended Nashville rental qualifies as owner-occupied or not owner-occupied. Check the unit, zoning and legal ownership with Metro before assembling the application, inspections and supporting records.',
+    BASE + "how-do-i-check-if-a-specific-address-in-nashville-allows-short-term-rentals/": 'Verify the parcel and exact dwelling in Metro’s property and zoning records. Confirm any specific plan, recorded restrictions and which permit type applies before assuming the advertised unit can be rented nightly.',
     BASE + "do-short-term-rentals-in-big-bear-lake-have-a-minimum-night-requirement/": 'Check any stay-length rule for your jurisdiction and property, then reconcile it with the calendar settings guests see. Test which gaps remain bookable and how many turnovers the rule adds before using the seller’s occupancy.',
     BASE + "how-do-i-identify-neighborhoods-in-big-bear-lake-with-too-many-airbnb-listings/": 'Compare cabins competing for the same trips and dates before judging supply. Track total stay prices, accepted guest counts, parking and proximity, then check whether the remaining bookings can support your fixed costs.',
     BASE + "is-buying-an-airbnb-in-big-bear-lake-a-good-investment/": 'Buy only if the exact property can operate as intended and the verified income supports the price after snow service, available insurance, license downtime and reserves. Set an offer ceiling from both the base and downside cases.',
@@ -167,6 +170,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-nashville-allows-short-term-rentals": "nashville-address-eligibility-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-nashville": "nashville-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-nashville": "nashville-permit-transfer-depth.fragment",
     "is-buying-an-airbnb-in-big-bear-lake-a-good-investment": "big-bear-lake-airbnb-investment-depth.fragment",
     "how-do-i-identify-neighborhoods-in-big-bear-lake-with-too-many-airbnb-listings": "big-bear-lake-str-supply-depth.fragment",
     "do-short-term-rentals-in-big-bear-lake-have-a-minimum-night-requirement": "big-bear-lake-minimum-stay-depth.fragment",
@@ -504,6 +510,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-nashville-allows-short-term-rentals/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-nashville/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-nashville/": "2026-12-13",
     BASE + "markets/big-bear-lake-ca/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-big-bear-lake-a-good-investment/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-big-bear-lake-with-too-many-airbnb-listings/": "2026-12-13",
