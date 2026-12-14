@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-i-have-to-tell-my-mortgage-lender-if-i-do-airbnb/": 'Disclose your actual plans when applying. If you already have a mortgage, review your signed occupancy and use terms and ask the servicer what the proposed rental requires before accepting bookings.',
+    BASE + "do-i-need-landlord-experience-to-qualify-for-an-airbnb-loan/": 'Ask whether the lender requires management history for eligibility or uses it to decide how much rental income you can count. Bring the proposed property and rental plan so the lender can evaluate both questions.',
+    BASE + "what-credit-score-do-i-need-for-a-short-term-rental-loan/": 'Ask the lender which score it will use, what that loan program requires for this property, and whether a different score changes eligibility, pricing, or cash needed at closing.',
     BASE + "can-i-use-fha-financing-if-i-live-in-part-of-the-property-and-rent-out-the-rest/": 'Owner-occupancy and rental use are separate eligibility questions. Give an FHA lender the exact legal unit count, where you intend to live, and the rental terms you want before you use that income to support an offer.',
     BASE + "can-i-qualify-for-a-short-term-rental-mortgage-if-i-am-self-employed/": 'Self-employed buyers can qualify for short-term rental financing. Ask how the lender calculates usable income, which business records it needs, and whether the property and its intended rental use qualify.',
     BASE + "can-i-buy-a-vacation-rental-through-an-llc-with-a-conventional-mortgage/": 'Ask who will sign the loan and who can take title at closing. Fannie Mae generally buys loans made to individuals, so if your LLC must own the property on day one, get a written quote for a program that permits that vesting.',
@@ -321,6 +324,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "do-i-have-to-tell-my-mortgage-lender-if-i-do-airbnb": "finance-disclosure.fragment",
+    "do-i-need-landlord-experience-to-qualify-for-an-airbnb-loan": "finance-experience.fragment",
+    "what-credit-score-do-i-need-for-a-short-term-rental-loan": "finance-credit.fragment",
     "can-i-use-fha-financing-if-i-live-in-part-of-the-property-and-rent-out-the-rest": "finance-fha.fragment",
     "can-i-qualify-for-a-short-term-rental-mortgage-if-i-am-self-employed": "finance-self-employed.fragment",
     "can-i-buy-a-vacation-rental-through-an-llc-with-a-conventional-mortgage": "finance-llc.fragment",
@@ -812,6 +818,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "do-i-have-to-tell-my-mortgage-lender-if-i-do-airbnb/": "2026-12-14",
+    BASE + "do-i-need-landlord-experience-to-qualify-for-an-airbnb-loan/": "2026-12-14",
+    BASE + "what-credit-score-do-i-need-for-a-short-term-rental-loan/": "2026-12-14",
     BASE + "can-i-use-fha-financing-if-i-live-in-part-of-the-property-and-rent-out-the-rest/": "2026-12-14",
     BASE + "can-i-qualify-for-a-short-term-rental-mortgage-if-i-am-self-employed/": "2026-12-14",
     BASE + "can-i-buy-a-vacation-rental-through-an-llc-with-a-conventional-mortgage/": "2026-12-14",
