@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-san-diego-have-a-minimum-night-requirement/": 'San Diego requires the same guest to stay two consecutive nights under whole-home Tiers 3 and 4. Confirm what property documents and the booked dates allow before setting availability.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-diego/": 'A San Diego STRO license does not transfer to the buyer. Verify the exact tier and current availability, then plan buyer licensing, reservations and cash through closing.',
     BASE + "is-buying-an-airbnb-in-austin-a-good-investment/": 'Decide at a price backed by license eligibility, same-unit earnings, actual debt service and reserve coverage. Compare a launch delay, slower bookings and your fallback before offering.',
     BASE + "do-short-term-rentals-in-austin-have-a-minimum-night-requirement/": 'Austin’s short-term rental definition uses a threshold of less than 30 consecutive days. Verify any separate property restrictions, then set and test booking minimums by channel.',
     BASE + "how-do-i-identify-neighborhoods-in-austin-with-too-many-airbnb-listings/": 'Measure Austin competition using a fixed group of truly comparable units, repeat date searches and verified seller figures before concluding that a neighborhood has too much supply.',
@@ -219,6 +221,8 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "do-short-term-rentals-in-san-diego-have-a-minimum-night-requirement": "san-diego-minimum-stay-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-diego": "san-diego-license-transfer-depth.fragment",
     "is-buying-an-airbnb-in-austin-a-good-investment": "austin-investment-decision-depth.fragment",
     "do-short-term-rentals-in-austin-have-a-minimum-night-requirement": "austin-minimum-stay-depth.fragment",
     "how-do-i-identify-neighborhoods-in-austin-with-too-many-airbnb-listings": "austin-rental-supply-depth.fragment",
@@ -608,6 +612,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "do-short-term-rentals-in-san-diego-have-a-minimum-night-requirement/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-san-diego/": "2026-12-13",
     BASE + "markets/austin-tx/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-austin-a-good-investment/": "2026-12-13",
     BASE + "do-short-term-rentals-in-austin-have-a-minimum-night-requirement/": "2026-12-13",
