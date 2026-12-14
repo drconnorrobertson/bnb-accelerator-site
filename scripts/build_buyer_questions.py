@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-fort-lauderdale/": 'Compare lender terms with your exact property, intended use and insurance. Check building eligibility, accepted income and the cash needed to close and open.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-fort-lauderdale/": 'Search for Fort Lauderdale properties through listings and local brokers, then verify the unit, approved use and property-specific costs before making a rental-based offer.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-fort-lauderdale/": 'Identify operating properties through legitimate listing and broker channels, then confirm buyer permissions and reconcile the seller’s exact-unit rental income and expenses.',
+    BASE + "do-short-term-rentals-in-fort-lauderdale-have-a-minimum-night-requirement/": 'The City’s vacation rental rules, approved use and private building rules can affect the allowed calendar. Verify which restrictions apply before using a minimum stay in the purchase model.',
+    BASE + "is-buying-an-airbnb-in-fort-lauderdale-a-good-investment/": 'A Fort Lauderdale rental can work if the exact property qualifies and supportable operating cash covers the total price and reserves. Test a delayed opening, weak income, and any lawful fallback.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-lauderdale/": 'Confirm what approvals the buyer must obtain under the new owner. Review the City’s registration, state lodging license, reservations and opening schedule separately before closing.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-fort-lauderdale/": 'Apply for Fort Lauderdale vacation rental registration with the required licenses and tax records. Confirm the inspection and certification steps before accepting bookings.',
     BASE + "how-do-i-check-if-a-specific-address-in-fort-lauderdale-allows-short-term-rentals/": 'Identify the exact parcel, unit and permitting authority, then confirm the proposed stays, property use, public approvals and association rules before buying.',
@@ -273,6 +278,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-fort-lauderdale": "fort-lauderdale-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-fort-lauderdale": "fort-lauderdale-property-search-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-fort-lauderdale": "fort-lauderdale-turnkey-history-depth.fragment",
+    "do-short-term-rentals-in-fort-lauderdale-have-a-minimum-night-requirement": "fort-lauderdale-minimum-stay-depth.fragment",
+    "is-buying-an-airbnb-in-fort-lauderdale-a-good-investment": "fort-lauderdale-investment-decision-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-lauderdale": "fort-lauderdale-license-transfer-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-fort-lauderdale": "fort-lauderdale-new-permit-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-fort-lauderdale-allows-short-term-rentals": "fort-lauderdale-address-eligibility-depth.fragment",
@@ -716,6 +726,11 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-fort-lauderdale/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-fort-lauderdale/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-fort-lauderdale/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-fort-lauderdale-have-a-minimum-night-requirement/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-fort-lauderdale-a-good-investment/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-lauderdale/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-fort-lauderdale/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-fort-lauderdale-allows-short-term-rentals/": "2026-12-13",
