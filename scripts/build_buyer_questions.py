@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-identify-neighborhoods-in-miami-with-too-many-airbnb-listings/": 'Compare Miami competitors using the same guest dates, exact authorized units and observable inventory. Measure booking evidence separately from disappearing listings.',
+    BASE + "what-are-the-best-areas-in-miami-to-buy-a-vacation-rental/": 'Compare Brickell, downtown, mainland and Miami Beach candidates by the guest trip they can actually serve, exact-unit authorization and transport and building access.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-miami/": 'Measure sold nights against the exact Miami unit’s lawful availability. Separate unit occupancy from hotel-pool performance, and model the effect of opening or storm disruptions.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-miami/": 'Model mainland events, Miami Beach travel and ordinary weeks separately. Test what calendar changes and delayed payouts can do to operating cash.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-miami/": 'Reconcile income for an exact Miami rental. Compare licensed mainland and beach units with like-for-like costs and separate rental-program distributions from room revenue.',
     BASE + "is-buying-an-airbnb-in-miami-a-good-investment/": 'Price a Miami vacation rental only after verifying exact-unit lodging approval, program participation, financing and net income. Compare a delayed opening and a lawful fallback.',
     BASE + "do-short-term-rentals-in-miami-have-a-minimum-night-requirement/": 'Find the municipality, approved lodging use and exact association rules before setting a Miami booking minimum. City thresholds, private limits and pricing rules answer different questions.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-miami/": 'Ask lenders to evaluate the exact project, intended lodging use, borrower and rent documentation. Compare financing and cash through approvals, purchase and opening.',
@@ -238,6 +243,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-identify-neighborhoods-in-miami-with-too-many-airbnb-listings": "miami-rental-supply-depth.fragment",
+    "what-are-the-best-areas-in-miami-to-buy-a-vacation-rental": "miami-vacation-rental-areas-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-miami": "miami-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-miami": "miami-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-miami": "miami-typical-earnings-depth.fragment",
     "is-buying-an-airbnb-in-miami-a-good-investment": "miami-investment-decision-depth.fragment",
     "do-short-term-rentals-in-miami-have-a-minimum-night-requirement": "miami-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-miami": "miami-purchase-financing-depth.fragment",
@@ -646,6 +656,12 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/miami-fl/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-miami-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-miami-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-miami/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-miami/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-miami/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-miami-a-good-investment/": "2026-12-13",
     BASE + "do-short-term-rentals-in-miami-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-miami/": "2026-12-13",
@@ -1414,6 +1430,9 @@ def build(public):
         elif market_path == BASE + "markets/san-diego-ca/":
             answer = 'Use the San Diego buyer guides to verify the unit and license tier, inspect income and financing, and plan the first legal booking after escrow.'
             content = (ROOT / "content" / "san-diego-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/miami-fl/":
+            answer = 'Follow a Miami purchase from exact-unit lodging permission and buyer licensing through comparable bookings, financing, furnishing and the first legal stay.'
+            content = (ROOT / "content" / "miami-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
