@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-fort-lauderdale-to-buy-a-vacation-rental/": 'Compare Fort Lauderdale areas by guest trip, access, property costs and parcel-specific legal eligibility before quoting a purchase price.',
+    BASE + "how-do-i-identify-neighborhoods-in-fort-lauderdale-with-too-many-airbnb-listings/": 'Compare eligible rentals serving the same guests, locations and dates. Verify the rules, size and usable calendar before treating a raw listing count as competition.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-fort-lauderdale/": 'Start with the dates the exact unit can lawfully offer. Compare likely paid nights and contribution with the cost of carrying the property, including closures and private stay rules.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-fort-lauderdale/": 'Forecast seasonal income with a month-by-month calendar for the approved unit. Test event dates, storm closures and cash timing using actual comparable evidence.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-fort-lauderdale/": 'Reconstruct Fort Lauderdale Airbnb earnings from completed stays and verified payouts for the exact unit. Use buyer costs to estimate cash after debt and reserves.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-fort-lauderdale/": 'Compare lender terms with your exact property, intended use and insurance. Check building eligibility, accepted income and the cash needed to close and open.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-fort-lauderdale/": 'Search for Fort Lauderdale properties through listings and local brokers, then verify the unit, approved use and property-specific costs before making a rental-based offer.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-fort-lauderdale/": 'Identify operating properties through legitimate listing and broker channels, then confirm buyer permissions and reconcile the seller’s exact-unit rental income and expenses.',
@@ -278,6 +283,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-are-the-best-areas-in-fort-lauderdale-to-buy-a-vacation-rental": "fort-lauderdale-vacation-rental-areas-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-fort-lauderdale-with-too-many-airbnb-listings": "fort-lauderdale-rental-supply-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-fort-lauderdale": "fort-lauderdale-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-fort-lauderdale": "fort-lauderdale-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-fort-lauderdale": "fort-lauderdale-typical-earnings-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-fort-lauderdale": "fort-lauderdale-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-fort-lauderdale": "fort-lauderdale-property-search-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-fort-lauderdale": "fort-lauderdale-turnkey-history-depth.fragment",
@@ -726,6 +736,12 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/fort-lauderdale-fl/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-fort-lauderdale-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-fort-lauderdale-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-fort-lauderdale/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-fort-lauderdale/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-fort-lauderdale/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-fort-lauderdale/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-fort-lauderdale/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-fort-lauderdale/": "2026-12-13",
@@ -1546,6 +1562,9 @@ def build(public):
         elif market_path == BASE + "markets/las-vegas-nv/":
             answer = 'Follow a Las Vegas purchase from choosing the use and screening the parcel to checking seller income, pricing an offer, and preparing for the first lawful stay.'
             content = (ROOT / "content" / "las-vegas-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/fort-lauderdale-fl/":
+            answer = 'Follow a Fort Lauderdale acquisition from confirming the exact parcel and permitted use to verifying income, pricing the loan and furnishing for the first lawful guest stay.'
+            content = (ROOT / "content" / "fort-lauderdale-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
