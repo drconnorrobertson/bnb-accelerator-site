@@ -21,6 +21,13 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city/": 'Ask a local agent to identify operating Park City units with verifiable stay records. Confirm what income, inventory, manager access, and future reservations the buyer can use.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-park-city/": 'Model Park City occupancy from the dates the unit can sell, then apply distinct booking assumptions by season. Compare both rent-ready and full calendar occupancy.',
+    BASE + "is-buying-an-airbnb-in-park-city-a-good-investment/": 'A Park City Airbnb is worth buying only at a price supported by verified rental rights, a defensible operating forecast, and financing and cash reserves that work in a slower season.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-park-city/": 'Build a month-by-month Park City cash forecast using verified seasonal calendars and seller records. Account for guest trip changes, payout timing and bills that continue in slower months.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-park-city/": 'Start with comparable Park City units and reconcile lodging revenue to actual deposits. Replace seller expenses with your own costs and test cash flow after debt and reserves.',
+    BASE + "how-do-i-identify-neighborhoods-in-park-city-with-too-many-airbnb-listings/": 'Measure competing units and booking pace across the same guest trip, dates and operating rules before you infer that a Park City neighborhood has too much supply.',
+    BASE + "do-short-term-rentals-in-park-city-have-a-minimum-night-requirement/": 'Park City Municipal uses an under-30-day threshold for nightly rental licensing. Check the exact jurisdiction, unit approvals, association rules and booking calendar before using a shorter minimum stay.',
     BASE + "what-are-the-best-areas-in-park-city-to-buy-a-vacation-rental/": 'Compare Park City properties by their verified nightly rental permissions, the guest’s route to skiing or summer activities, and control of winter access and resort amenities before you price the location.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-park-city/": 'Ask a local agent to separate operating rentals from properties you would have to prepare. Verify the municipality or county, unit rights and actual bookings before comparing the cash needed to open.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-park-city/": 'Request mortgage quotes based on the intended use of the unit and verify the lender’s condo project requirements. Budget for assessments, winter access, insurance and time to license before the first stay.',
@@ -199,6 +206,13 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city": "park-city-turnkey-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-park-city": "park-city-occupancy-depth.fragment",
+    "is-buying-an-airbnb-in-park-city-a-good-investment": "park-city-investment-decision-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-park-city": "park-city-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-park-city": "park-city-typical-earnings-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-park-city-with-too-many-airbnb-listings": "park-city-supply-depth.fragment",
+    "do-short-term-rentals-in-park-city-have-a-minimum-night-requirement": "park-city-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-park-city": "park-city-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-park-city": "park-city-str-sale-search-depth.fragment",
     "what-are-the-best-areas-in-park-city-to-buy-a-vacation-rental": "park-city-vacation-rental-areas-depth.fragment",
@@ -568,6 +582,14 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/park-city-ut/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-park-city/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-park-city-a-good-investment/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-park-city/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-park-city/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-park-city-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-park-city-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-park-city/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-park-city/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-park-city-to-buy-a-vacation-rental/": "2026-12-13",
@@ -1281,6 +1303,9 @@ def build(public):
         elif market_path == BASE + "markets/orlando-fl/":
             answer = 'Work through the Orlando-area purchase from selecting the guest itinerary and checking jurisdiction to validating operating income and planning the first legal stay.'
             content = (ROOT / "content" / "orlando-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/park-city-ut/":
+            answer = 'Follow a Park City purchase from choosing the guest itinerary and confirming the unit to verifying income, setting your offer and preparing for the first legal booking.'
+            content = (ROOT / "content" / "park-city-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
