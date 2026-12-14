@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-branson-to-buy-a-vacation-rental/": 'Compare downtown and Branson Landing, the Highway 76 entertainment corridor, and nearby lake-oriented communities by the trip guests will take. Verify the unit’s rental permissions, building access, parking and total opening cost before narrowing the search.',
+    BASE + "how-do-i-identify-neighborhoods-in-branson-with-too-many-airbnb-listings/": 'Measure competition among units a guest could choose instead of yours. Match theater, downtown or lake access as well as occupancy and layout. Compare the same dates and search terms, then test the break-even price and number of booked nights.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-branson/": 'Ask a Branson-area agent to separate operating rentals from ordinary listings with potential. Identify the exact condo or parcel, verify the applicable nightly-rental and association rules, and compare the cash needed to open each unit before an offer.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-branson/": 'Inside Branson, the short-term rental permit may transfer, but the buyer needs a separate business license in their own name. Confirm the permit status and transfer process for the exact unit before agreeing to take over future stays.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-branson/": 'Confirm the Branson parcel is in city limits and that the unit qualifies for nightly rental use. The city requires both a business license and a short-term rental permit. Check the inspection sequence for that dwelling, or consult the relevant county for an address outside the city.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-branson/": 'Ask Branson-area agents for operating condos or houses with booking histories and itemized furnishings. Match the seller’s income to the individual unit and confirm what the buyer can operate before valuing reservations, furniture and any management handoff.',
@@ -134,6 +137,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-short-term-rentals-for-sale-in-branson": "branson-str-sale-search-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-branson-with-too-many-airbnb-listings": "branson-str-supply-depth.fragment",
+    "what-are-the-best-areas-in-branson-to-buy-a-vacation-rental": "branson-vacation-rental-areas-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-branson": "branson-turnkey-income-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-branson": "branson-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-branson": "branson-permit-transfer-depth.fragment",
@@ -438,6 +444,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-branson/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-branson-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-branson-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-branson/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-branson/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-branson/": "2026-12-13",
