@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-use-fha-financing-if-i-live-in-part-of-the-property-and-rent-out-the-rest/": 'Owner-occupancy and rental use are separate eligibility questions. Give an FHA lender the exact legal unit count, where you intend to live, and the rental terms you want before you use that income to support an offer.',
+    BASE + "can-i-qualify-for-a-short-term-rental-mortgage-if-i-am-self-employed/": 'Self-employed buyers can qualify for short-term rental financing. Ask how the lender calculates usable income, which business records it needs, and whether the property and its intended rental use qualify.',
+    BASE + "can-i-buy-a-vacation-rental-through-an-llc-with-a-conventional-mortgage/": 'Ask who will sign the loan and who can take title at closing. Fannie Mae generally buys loans made to individuals, so if your LLC must own the property on day one, get a written quote for a program that permits that vesting.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hilton-head-island/": 'Confirm whether the exact property is governed by the Town of Hilton Head Island and what it requires from an incoming owner. Verify private restrictions and any separate license or registration before committing to take over bookings.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gulf-shores/": 'Check the parcel, zoning and business license with the City of Gulf Shores. Ask what the buyer must file at closing and which conditions must be met before earnings can resume.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-myers-beach/": 'Fort Myers Beach rental registration numbers do not transfer. Ask the Town to confirm any existing weekly rental rights for the exact unit and which buyer registration, repair or inspection requirements set the earliest opening date.',
@@ -318,6 +321,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-use-fha-financing-if-i-live-in-part-of-the-property-and-rent-out-the-rest": "finance-fha.fragment",
+    "can-i-qualify-for-a-short-term-rental-mortgage-if-i-am-self-employed": "finance-self-employed.fragment",
+    "can-i-buy-a-vacation-rental-through-an-llc-with-a-conventional-mortgage": "finance-llc.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hilton-head-island": "permit-transfer-hilton-head-island.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gulf-shores": "permit-transfer-gulf-shores.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-myers-beach": "permit-transfer-fort-myers-beach.fragment",
@@ -806,6 +812,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-use-fha-financing-if-i-live-in-part-of-the-property-and-rent-out-the-rest/": "2026-12-14",
+    BASE + "can-i-qualify-for-a-short-term-rental-mortgage-if-i-am-self-employed/": "2026-12-14",
+    BASE + "can-i-buy-a-vacation-rental-through-an-llc-with-a-conventional-mortgage/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hilton-head-island/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gulf-shores/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-myers-beach/": "2026-12-14",
