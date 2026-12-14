@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/due-diligence-furnished-resale/": ("due-diligence-furnished-resale.fragment", "2026-12-14"),
+    f"/{SECTION}/due-diligence-manager-operated/": ("due-diligence-manager-operated.fragment", "2026-12-14"),
+    f"/{SECTION}/due-diligence-beach-house/": ("due-diligence-beach-house.fragment", "2026-12-14"),
     f"/{SECTION}/due-diligence-ski-condo/": ("ski-condo-due-diligence-depth.fragment", "2026-12-14"),
     f"/{SECTION}/due-diligence-urban-condo/": ("urban-condo-due-diligence-depth.fragment", "2026-12-14"),
     f"/{SECTION}/due-diligence-lake-house/": ("lake-house-due-diligence-depth.fragment", "2026-12-14"),
