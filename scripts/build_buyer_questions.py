@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-destin-to-buy-a-vacation-rental/": 'Compare Destin Harbor, Crystal Beach and nearby Emerald Coast properties by public or deeded beach access, guest trip and property-specific rent eligibility.',
+    BASE + "how-do-i-identify-neighborhoods-in-destin-with-too-many-airbnb-listings/": 'Test Destin rental competition using properties with the same kind of verified beach access, guest capacity, dates and stay length. Compare full quote prices and gaps in availability.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-destin/": 'Model paid nights against the dates the Destin unit can actually sell. Compare a condo and a beach house under private stay rules, closures and changing lodging rates.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-destin/": 'Use a Destin monthly rental calendar that separates ordinary beach weeks, special events, storm downtime and payout delays. Stress the months that carry the largest bills.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-destin/": 'Compare what an eligible Destin condo or beach house earns after platform charges, owner expenses, financing and reserves. Start with verified stay and payout records.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-destin/": 'Compare loan terms for the exact Destin condo or beach house. Confirm building eligibility, coastal coverage, lender-accepted income and cash to carry the home through opening.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-destin/": 'Search for Destin-area condos and houses by parcel and beach access. Check city or county rules and the association’s rental and move policies before submitting an offer.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-destin/": 'Find Destin vacation rentals through local listings and brokers, verify beach rights and buyer registration, and reconcile the seller’s earnings to exact-unit deposits.',
@@ -291,6 +296,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-are-the-best-areas-in-destin-to-buy-a-vacation-rental": "destin-vacation-rental-areas-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-destin-with-too-many-airbnb-listings": "destin-rental-supply-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-destin": "destin-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-destin": "destin-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-destin": "destin-typical-earnings-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-destin": "destin-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-destin": "destin-property-search-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-destin": "destin-turnkey-history-depth.fragment",
@@ -752,6 +762,12 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/destin-fl/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-destin-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-destin-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-destin/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-destin/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-destin/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-destin/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-destin/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-destin/": "2026-12-13",
@@ -1589,6 +1605,9 @@ def build(public):
         elif market_path == BASE + "markets/fort-lauderdale-fl/":
             answer = 'Follow a Fort Lauderdale acquisition from confirming the exact parcel and permitted use to verifying income, pricing the loan and furnishing for the first lawful guest stay.'
             content = (ROOT / "content" / "fort-lauderdale-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/destin-fl/":
+            answer = 'Work through a Destin acquisition from confirming beach access and the correct registration category to verifying earnings, pricing the loan and preparing the first lawful stay.'
+            content = (ROOT / "content" / "destin-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
