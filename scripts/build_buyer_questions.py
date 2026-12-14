@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-panama-city-beach/": 'For a property inside Panama City Beach, obtain the documents required for new registration and complete the City’s inspection process. Check the parcel’s jurisdiction first, since unincorporated Bay County has its own process.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-orange-beach/": 'Verify that the exact Orange Beach unit may legally operate for the proposed stay length. Apply for the owner- and unit-specific vacation rental license required by the current city ordinance before advertising or hosting.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-myrtle-beach/": 'Confirm the address is within the City of Myrtle Beach and the exact unit qualifies for visitor accommodations. Then obtain the city business license and verify any separate tax or operating requirements before opening.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-south-lake-tahoe/": 'Confirm the City zoning for the exact parcel. South Lake Tahoe currently waitlists new residential vacation home rental applications. Check building and association eligibility and price the property without nightly rental revenue until a permit is active.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-palm-springs/": 'Check the City’s neighborhood cap and the requirements for the rental category you plan to use. Build your purchase budget around the certificate you can actually obtain for that address.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-san-antonio/": 'Verify the exact unit, zoning, occupancy type and blockface density before counting on a new San Antonio short-term rental permit. The City determines eligibility after a buyer submits an application.',
@@ -341,6 +344,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-get-a-new-short-term-rental-permit-in-panama-city-beach": "new-permit-panama-city-beach.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-orange-beach": "new-permit-orange-beach.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-myrtle-beach": "new-permit-myrtle-beach.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-south-lake-tahoe": "new-permit-south-lake-tahoe.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-palm-springs": "new-permit-palm-springs.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-san-antonio": "new-permit-san-antonio.fragment",
@@ -852,6 +858,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-panama-city-beach/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-orange-beach/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-myrtle-beach/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-south-lake-tahoe/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-palm-springs/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-san-antonio/": "2026-12-14",
