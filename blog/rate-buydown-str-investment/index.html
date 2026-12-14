@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mortgage Rate Buydown for an STR: Cash Worksheet</title>
+<title>Interest Rate Buydown Spreadsheet for STR Loans</title>
 <meta name="description" content="Before buying an STR, compare mortgage points, closing cash and early payoff. Use a quote register and break-even worksheet without assuming a refinance.">
 <link rel="canonical" href="https://www.bnbaccelerator.com/blog/rate-buydown-str-investment/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -11,12 +11,12 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My BnB Accelerator">
-<meta property="og:title" content="Mortgage Rate Buydown for an STR: Cash Worksheet">
+<meta property="og:title" content="Interest Rate Buydown Spreadsheet for STR Loans">
 <meta property="og:description" content="Before buying an STR, compare mortgage points, closing cash and early payoff. Use a quote register and break-even worksheet without assuming a refinance.">
 <meta property="og:url" content="https://www.bnbaccelerator.com/blog/rate-buydown-str-investment/">
 <meta property="og:image" content="https://www.bnbaccelerator.com/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mortgage Rate Buydown for an STR: Cash Worksheet">
+<meta name="twitter:title" content="Interest Rate Buydown Spreadsheet for STR Loans">
 <meta name="twitter:description" content="Before buying an STR, compare mortgage points, closing cash and early payoff. Use a quote register and break-even worksheet without assuming a refinance.">
 <meta name="twitter:image" content="https://www.bnbaccelerator.com/assets/og-image.svg">
 
@@ -120,7 +120,7 @@
   "headline": "Is a Mortgage Rate Buydown Worth It on an STR?",
   "description": "Before buying an STR, compare mortgage points, closing cash and early payoff. Use a quote register and break-even worksheet without assuming a refinance.",
   "datePublished": "2026-09-23",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-12-14",
   "articleSection": "Financing &amp; Closing",
   "inLanguage": "en-US",
   "mainEntityOfPage": {
@@ -211,7 +211,7 @@
       <div class="hero-inner">
         <span class="eyebrow">Financing & Closing</span>
         <h1>Is a Mortgage Rate Buydown Worth It on an STR?</h1>
-        <p><a href="#buydown-spreadsheet">Download the interest rate buydown spreadsheet</a> to compare two lender quotes with the same loan amount and term. The worksheet shows monthly principal and interest, payment savings and the estimated number of months to break even.</p>
+        <p><a href="#buydown-spreadsheet">Download the interest rate buydown spreadsheet</a> to compare two lender quotes with the same loan amount and term. The worksheet shows payment savings, payment-only break-even and estimated cost at a sale or refinance.</p>
         <div class="article-meta">
           <span>Published September 23, 2026</span><span>&middot;</span><span>Updated November 29, 2026</span><span>&middot;</span><span>11 min read</span>
         </div>
@@ -239,7 +239,7 @@
 </tbody></table></div>
 <p>Reconcile approved concessions and property-value changes before deciding. The <a href="/blog/appraisal-gap-furnished-str/">appraisal-gap worksheet</a> covers revised loan proceeds. Ask for updated complete terms if the lender changes loan size, fees or lock cost. A rate comparison made on a different amount is not a clean points decision.</p>
 <h2 id="buydown-spreadsheet">Interest rate buydown spreadsheet formulas</h2>
-<p><a href="data:text/tab-separated-values;charset=utf-8,Input%09No%20points%09With%20points%0ALoan%20amount%09400000%09400000%0AAnnual%20interest%20rate%097.00%25%096.50%25%0ATerm%20in%20months%09360%09360%0AUpfront%20cost%090%098000%0AMonthly%20principal%20and%20interest%09%3D-PMT(B3%2F12%2CB4%2CB2)%09%3D-PMT(C3%2F12%2CC4%2CC2)%0APayment%20savings%20per%20month%09%09%3DB6-C6%0ASimple%20break-even%20in%20months%09%09%3DIF(C7%3E0%2C(C5-B5)%2FC7%2C%22No%20monthly%20savings%22)%0A" download="interest-rate-buydown.tsv">Download the interest rate buydown worksheet (TSV)</a>. Open it as a tab-separated file in your spreadsheet app.</p>
+<p><a href="data:text/tab-separated-values;charset=utf-8,Input%09No%20points%09With%20points%0ALoan%20amount%09400000%09400000%0AAnnual%20interest%20rate%097.00%25%096.50%25%0ATerm%20in%20months%09360%09360%0AUpfront%20cost%090%098000%0AMonthly%20principal%20and%20interest%09%3D-PMT%28B3%2F12%2CB4%2CB2%29%09%3D-PMT%28C3%2F12%2CC4%2CC2%29%0APayment%20savings%20per%20month%09%09%3DB6-C6%0APayment-only%20break-even%20in%20months%09%09%3DIF%28C7%3E0%2CMAX%280%2C%28C5-B5%29%2FC7%29%2C%22No%20monthly%20savings%22%29%0APayments%20before%20payoff%0960%09%0APayoff%20comparison%20input%20check%09%3DIF%28COUNT%28B2%3AC5%2CB9%29%3C9%2C%22Enter%20both%20quotes%20and%20a%20payoff%20month%22%2CIF%28OR%28B2%3C%3D0%2CB4%3C%3D0%2CB2%3C%3EC2%2CB4%3C%3EC4%2CB3%3C0%2CC3%3C0%2CB9%3C%3EINT%28B9%29%2CB9%3C0%2CB9%3EB4%29%2C%22Use%20matching%20loans%20and%20a%20whole%20month%20within%20the%20term%22%2C%22Ready%22%29%29%09%0APayments%20made%20through%20payoff%09%3DIF%28%24B%2410%3D%22Ready%22%2CB6%2A%24B%249%2C%22%22%29%09%3DIF%28%24B%2410%3D%22Ready%22%2CC6%2A%24B%249%2C%22%22%29%0AEstimated%20balance%20after%20those%20payments%09%3DIF%28%24B%2410%3D%22Ready%22%2CIF%28%24B%249%3DB4%2C0%2C-FV%28B3%2F12%2C%24B%249%2C-B6%2CB2%29%29%2C%22%22%29%09%3DIF%28%24B%2410%3D%22Ready%22%2CIF%28%24B%249%3DC4%2C0%2C-FV%28C3%2F12%2C%24B%249%2C-C6%2CC2%29%29%2C%22%22%29%0AUpfront%20cost%20plus%20payments%20and%20balance%09%3DIF%28%24B%2410%3D%22Ready%22%2CB5%2BB11%2BB12%2C%22%22%29%09%3DIF%28%24B%2410%3D%22Ready%22%2CC5%2BC11%2BC12%2C%22%22%29%0AEstimated%20savings%20with%20points%20at%20payoff%09%09%3DIF%28%24B%2410%3D%22Ready%22%2CB13-C13%2C%22%22%29%0A" download="interest-rate-buydown.tsv">Download the interest rate buydown worksheet (TSV)</a>. Open it as a tab-separated file in your spreadsheet app.</p>
 <p>Open the downloaded TSV in your spreadsheet app, or copy the tab-separated table below into cell A1 of a blank sheet. Enter both quotes for the same loan amount and term. Include only costs that differ between the quotes in the upfront cost row.</p>
 <pre>Input	No points	With points
 Loan amount	400000	400000
@@ -248,8 +248,18 @@ Term in months	360	360
 Upfront cost	0	8000
 Monthly principal and interest	=-PMT(B3/12,B4,B2)	=-PMT(C3/12,C4,C2)
 Payment savings per month		=B6-C6
-Simple break-even in months		=IF(C7&gt;0,(C5-B5)/C7,"No monthly savings")</pre>
+Payment-only break-even in months		=IF(C7&gt;0,MAX(0,(C5-B5)/C7),"No monthly savings")
+Payments before payoff	60	
+Payoff comparison input check	=IF(COUNT(B2:C5,B9)&lt;9,"Enter both quotes and a payoff month",IF(OR(B2&lt;=0,B4&lt;=0,B2&lt;&gt;C2,B4&lt;&gt;C4,B3&lt;0,C3&lt;0,B9&lt;&gt;INT(B9),B9&lt;0,B9&gt;B4),"Use matching loans and a whole month within the term","Ready"))	
+Payments made through payoff	=IF($B$10="Ready",B6*$B$9,"")	=IF($B$10="Ready",C6*$B$9,"")
+Estimated balance after those payments	=IF($B$10="Ready",IF($B$9=B4,0,-FV(B3/12,$B$9,-B6,B2)),"")	=IF($B$10="Ready",IF($B$9=C4,0,-FV(C3/12,$B$9,-C6,C2)),"")
+Upfront cost plus payments and balance	=IF($B$10="Ready",B5+B11+B12,"")	=IF($B$10="Ready",C5+C11+C12,"")
+Estimated savings with points at payoff		=IF($B$10="Ready",B13-C13,"")</pre>
 <p>The simple break-even line screens the payment savings. If you expect to sell or refinance early, also compare the remaining balance at payoff and the cash you need at closing. The example below shows how payoff changes the comparison.</p>
+<h3 id="buydown-payoff-comparison">Compare the estimated cost at sale or refinance</h3>
+<p>Enter the number of monthly payments you expect to make before payoff in B9. For the example loans, paying off immediately leaves the points option $8,000 more expensive. After 24 payments it costs about $3,988 more. After 60 payments it costs about $2,059 less. These examples include the remaining balance at each cutoff and use the same $400,000 starting loan and 360-month term shown in the download.</p>
+<p>The worksheet compares the difference in upfront charges, scheduled payments made, and estimated principal still owed. A positive result in the last row means the points quote costs less at the selected payoff date. A negative result shows the extra estimated cost. Use whole months. Points paid from cash and lender credits should be reflected in the quote's upfront cost.</p>
+<p>Ask your lender for the expected payoff statement and any prepayment charge or accrued interest. Use a separate cash-to-close check for your reserve and opening expenses. This estimate compares fixed-rate loans with scheduled payments and leaves out taxes, reinvestment of cash and payoff charges. For consumer loans that provide a Loan Estimate, see the <a href="https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/">CFPB guide to comparing loan offers</a>.</p>
 <h2>Worked permanent-points screen and early-payoff case</h2>
 <p>Original hypothetical arithmetic, not lender pricing or a client result. Assume two otherwise matched approved fixed-payment quotes differ by $12,000 of buyer-paid upfront points and $250 of monthly principal-and-interest payment. Assume no additional fee or credit difference in this simplified screen. The lower-payment option requires the entire extra $12,000 at closing. It is not a retained reserve or a monthly expense charged again.</p>
 <div class="table-wrap"><table><thead><tr><th>Illustrative loan duration</th><th>Cumulative payment reduction</th><th>Reduction minus upfront points</th></tr></thead><tbody>
