@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/cash-flow-beach-house/": ("cash-flow-beach-house.fragment", "2026-12-14"),
+    f"/{SECTION}/cash-flow-bungalow/": ("cash-flow-bungalow.fragment", "2026-12-14"),
+    f"/{SECTION}/cash-flow-canal-home/": ("cash-flow-canal-home.fragment", "2026-12-14"),
     f"/{SECTION}/cash-flow-a-frame/": ("cash-flow-a-frame.fragment", "2026-12-14"),
     f"/{SECTION}/cash-flow-barn-conversion/": ("cash-flow-barn-conversion.fragment", "2026-12-14"),
     f"/{SECTION}/cash-flow-basement-suite/": ("cash-flow-basement-suite.fragment", "2026-12-14"),
