@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-orlando-to-buy-a-vacation-rental/": 'Compare properties by the Orlando-area trips they serve, from convention visits to theme park stays. Verify the exact parcel and rental approval before comparing commute, HOA charges and winter or summer operating costs.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-orlando/": 'Ask a local agent for separate lists of operating vacation rentals and properties you could prepare. Compare parcel zoning, resort and association restrictions, and actual revenue or cash-to-open evidence before valuing the listing.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-orlando/": 'Request loan quotes based on how you will use the property. Confirm lender approval for the building or resort project, the exact insurance and assessment costs, and the cash necessary before the first legal stay.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orlando/": 'A buyer of a Florida vacation rental that requires a state lodging license must obtain the applicable DBPR license before operating. Separately confirm what the city or county and the building require for the new owner before relying on seller bookings.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-orlando/": 'Identify the exact governing city or county and the kind of rental you plan to offer. Orlando’s home-sharing registration and approvals for a whole-property rental are different, and you may need separate Florida licensing.',
     BASE + "how-do-i-check-if-a-specific-address-in-orlando-allows-short-term-rentals/": 'Match the address and dwelling to the parcel, confirm the city or county boundary, and look up the specific rental use. A listing marketed as Orlando can be subject to a different county or city process.',
@@ -183,6 +186,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-orlando": "orlando-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-orlando": "orlando-str-sale-search-depth.fragment",
+    "what-are-the-best-areas-in-orlando-to-buy-a-vacation-rental": "orlando-vacation-rental-areas-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-orlando-allows-short-term-rentals": "orlando-address-eligibility-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-orlando": "orlando-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orlando": "orlando-permit-transfer-depth.fragment",
@@ -536,6 +542,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-orlando/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-orlando/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-orlando-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-orlando-allows-short-term-rentals/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-orlando/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orlando/": "2026-12-13",
