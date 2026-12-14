@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-broken-bow-to-buy-a-vacation-rental/": 'Compare a cabin near Hochatown businesses, a property on a park approach, and a cabin farther from the highway by the trips guests will take. Rank each parcel by rental eligibility, access and reliable operating costs.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-broken-bow/": 'Ask a local agent for two searches, one for cabins with verifiable bookings and one for properties you can equip for nightly stays. Use parcel boundaries, rental permissions, seller records and cost to open to compare the results.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-broken-bow/": 'Request loan quotes based on your intended use of the cabin. Compare investment-property and lender-specific DSCR terms, then check how the lender handles the appraisal, private road, insurance and cash needed before you can host.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-broken-bow/": 'Hochatown rental licenses do not transfer with a sale. The buyer needs a new license. For a cabin inside the City of Broken Bow, ask the city which approvals apply to the sale before making commitments about existing reservations.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-broken-bow/": 'Identify which authority covers the parcel before starting a short-term rental application. Hochatown offers a first-time license application for properties in town. Ask the applicable office which approvals, records and fees apply to your proposed use.',
     BASE + "how-do-i-check-if-a-specific-address-in-broken-bow-allows-short-term-rentals/": 'Match the cabin to its parcel number and locate it on the official jurisdiction and zoning maps. Check public land-use rules, recorded restrictions and approval for every dwelling before relying on the listing’s Broken Bow mailing address.',
@@ -147,6 +150,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-broken-bow": "broken-bow-purchase-financing-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-broken-bow": "broken-bow-str-sale-search-depth.fragment",
+    "what-are-the-best-areas-in-broken-bow-to-buy-a-vacation-rental": "broken-bow-vacation-rental-areas-depth.fragment",
     "how-do-i-check-if-a-specific-address-in-broken-bow-allows-short-term-rentals": "broken-bow-address-eligibility-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-broken-bow": "broken-bow-new-permit-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-broken-bow": "broken-bow-permit-transfer-depth.fragment",
@@ -464,6 +470,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-broken-bow/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-broken-bow/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-broken-bow-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-check-if-a-specific-address-in-broken-bow-allows-short-term-rentals/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-broken-bow/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-broken-bow/": "2026-12-13",
