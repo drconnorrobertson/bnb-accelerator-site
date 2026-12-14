@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-identify-neighborhoods-in-san-diego-with-too-many-airbnb-listings/": 'Match competing San Diego units to the same guest trip and dates, then compare repeated availability in a fixed group. Check licenses and booking barriers individually.',
+    BASE + "what-are-the-best-areas-in-san-diego-to-buy-a-vacation-rental/": 'Compare San Diego properties by the guest’s real arrival, transit, parking and activity routes, then verify the address and license tier before paying for location.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-san-diego/": 'Model paid nights against the exact unit’s saleable dates and total calendar. Check whole-home minimum-stay rules and annual license utilization separately.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-san-diego/": 'Model coastal trips and downtown event demand on their actual dates. Separate ordinary bookings, event contributions and the payout timing the buyer can fund.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-san-diego/": 'Reconcile San Diego earnings for the exact dwelling. Compare similar coastal or downtown properties, then rebuild operating expenses and cash after debt for the buyer.',
     BASE + "is-buying-an-airbnb-in-san-diego-a-good-investment/": 'Buy only at a price supported by the intended legal use, comparable net earnings and enough cash for licensing or renovation delay. Test the fallback separately.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-san-diego/": 'Give lenders the exact San Diego unit, license path, condo or house documents and income evidence. Compare financing and cash through a delayed opening.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-san-diego/": 'Ask a local agent for operating San Diego rentals with exact-unit reservation records. Reconcile payments and confirm inventory and buyer licensing before paying for the handoff.',
@@ -225,6 +230,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-identify-neighborhoods-in-san-diego-with-too-many-airbnb-listings": "san-diego-rental-supply-depth.fragment",
+    "what-are-the-best-areas-in-san-diego-to-buy-a-vacation-rental": "san-diego-vacation-rental-areas-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-san-diego": "san-diego-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-san-diego": "san-diego-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-san-diego": "san-diego-typical-earnings-depth.fragment",
     "is-buying-an-airbnb-in-san-diego-a-good-investment": "san-diego-investment-decision-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-san-diego": "san-diego-purchase-financing-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-san-diego": "san-diego-turnkey-history-depth.fragment",
@@ -620,6 +630,12 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/san-diego-ca/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-san-diego-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-san-diego-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-san-diego/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-san-diego/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-san-diego/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-san-diego-a-good-investment/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-san-diego/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-san-diego/": "2026-12-13",
@@ -1371,6 +1387,9 @@ def build(public):
         elif market_path == BASE + "markets/austin-tx/":
             answer = 'Follow an Austin purchase from the exact unit and license check through verifiable income, financing, opening costs and the first legal booking.'
             content = (ROOT / "content" / "austin-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/san-diego-ca/":
+            answer = 'Use the San Diego buyer guides to verify the unit and license tier, inspect income and financing, and plan the first legal booking after escrow.'
+            content = (ROOT / "content" / "san-diego-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
