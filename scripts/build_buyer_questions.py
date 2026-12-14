@@ -21,6 +21,7 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-blue-ridge-allows-short-term-rentals/": 'Find the parcel ID and confirm whether the actual dwelling is inside Blue Ridge city limits. Get the applicable office to verify the zoning, rental use and approved unit before assigning any value to a listing or seller permit.',
     BASE + "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement/": 'The city and county define short-term rentals by a maximum stay. To find the shortest stay you can offer, check the exact cabin’s approvals and recorded restrictions, then compare the manager’s policy with what each booking channel actually allows.',
     BASE + "how-seasonal-is-vacation-rental-income-in-blue-ridge/": 'Forecast when your Blue Ridge cabin can draw downtown, trail, or lake trips and when those bookings become deposits. Use seller records and seasonal access checks to budget for months when bills arrive before guest payouts.',
     BASE + "is-buying-an-airbnb-in-blue-ridge-a-good-investment/": 'An offer on a Blue Ridge cabin should reflect which rental use the buyer can get approved, what it costs to open, and what a weaker year can support. Calculate an income limit and a separate cash limit, then test a legal backup use.',
@@ -130,6 +131,7 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-blue-ridge-allows-short-term-rentals": "blue-ridge-address-eligibility-depth.fragment",
     "is-buying-an-airbnb-in-blue-ridge-a-good-investment": "blue-ridge-airbnb-investment-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-blue-ridge": "blue-ridge-seasonal-income-depth.fragment",
     "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement": "blue-ridge-minimum-stay-depth.fragment",
@@ -430,6 +432,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/blue-ridge-ga/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-blue-ridge-allows-short-term-rentals/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-blue-ridge-a-good-investment/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-blue-ridge/": "2026-12-13",
     BASE + "do-short-term-rentals-in-blue-ridge-have-a-minimum-night-requirement/": "2026-12-13",
@@ -1050,6 +1054,9 @@ def build(public):
         elif market_path == BASE + "markets/sevierville-tn/":
             answer = 'Work through a Sevierville cabin purchase in order, from comparing guest routes and screening the address to verifying bookings, pricing an offer, and planning opening day.'
             content = (ROOT / "content" / "sevierville-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/blue-ridge-ga/":
+            answer = 'Follow a Blue Ridge cabin purchase from choosing a downtown, lake or trail-oriented property to confirming the parcel, testing the seller’s income, setting an offer and planning the opening.'
+            content = (ROOT / "content" / "blue-ridge-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
