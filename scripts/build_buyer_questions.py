@@ -21,6 +21,11 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "is-buying-an-airbnb-in-miami-a-good-investment/": 'Price a Miami vacation rental only after verifying exact-unit lodging approval, program participation, financing and net income. Compare a delayed opening and a lawful fallback.',
+    BASE + "do-short-term-rentals-in-miami-have-a-minimum-night-requirement/": 'Find the municipality, approved lodging use and exact association rules before setting a Miami booking minimum. City thresholds, private limits and pricing rules answer different questions.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-miami/": 'Ask lenders to evaluate the exact project, intended lodging use, borrower and rent documentation. Compare financing and cash through approvals, purchase and opening.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-miami/": 'Ask a local agent for active Miami rental resales. Verify the exact unit is authorized and reconcile its actual owner cash before pricing the furnishings or booking handoff.',
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-miami/": 'Search local MLS listings by intended lodging use and separate operating units from possible launches. Verify the exact unit, rental rights and buyer cash before relying on seller claims.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-miami/": 'Verify the buyer’s state and local lodging authorizations before operating a Miami vacation rental. Separately confirm building permissions, reservations and cash obligations at closing.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-miami/": 'A Miami short-term rental approval depends on the exact unit, zoning and jurisdiction. Gather the building and operator records before filing for the applicable state and local approvals.',
     BASE + "can-you-airbnb-in-miami/": 'Check the exact Miami-area address, unit, municipality and approved lodging use before relying on a listing. Verify the applicable public and private approvals independently.',
@@ -233,6 +238,11 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "is-buying-an-airbnb-in-miami-a-good-investment": "miami-investment-decision-depth.fragment",
+    "do-short-term-rentals-in-miami-have-a-minimum-night-requirement": "miami-minimum-stay-depth.fragment",
+    "how-do-i-finance-a-short-term-rental-purchase-in-miami": "miami-purchase-financing-depth.fragment",
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-miami": "miami-turnkey-history-depth.fragment",
+    "where-can-i-find-short-term-rentals-for-sale-in-miami": "miami-property-search-depth.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-miami": "miami-license-transfer-depth.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-miami": "miami-new-permit-depth.fragment",
     "can-you-airbnb-in-miami": "miami-legality-depth.fragment",
@@ -636,6 +646,11 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "is-buying-an-airbnb-in-miami-a-good-investment/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-miami-have-a-minimum-night-requirement/": "2026-12-13",
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-miami/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-miami/": "2026-12-13",
+    BASE + "where-can-i-find-short-term-rentals-for-sale-in-miami/": "2026-12-13",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-miami/": "2026-12-13",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-miami/": "2026-12-13",
     BASE + "can-you-airbnb-in-miami/": "2026-12-13",
