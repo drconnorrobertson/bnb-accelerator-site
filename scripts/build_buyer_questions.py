@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hilton-head-island/": 'Confirm whether the exact property is governed by the Town of Hilton Head Island and what it requires from an incoming owner. Verify private restrictions and any separate license or registration before committing to take over bookings.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gulf-shores/": 'Check the parcel, zoning and business license with the City of Gulf Shores. Ask what the buyer must file at closing and which conditions must be met before earnings can resume.',
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-myers-beach/": 'Fort Myers Beach rental registration numbers do not transfer. Ask the Town to confirm any existing weekly rental rights for the exact unit and which buyer registration, repair or inspection requirements set the earliest opening date.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-key-west/": 'Identify the jurisdiction and the exact transient-use records for the unit. Ask the licensing office which records or approvals apply after closing and when the buyer can lawfully begin taking short stays.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-galveston/": 'Check the exact parcel, existing registration and the city’s requirements when ownership changes. Put the buyer’s registration and start date in the purchase diligence file before relying on short-stay income.',
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-flagstaff/": 'Confirm whether the parcel is in Flagstaff city limits and what documentation the incoming owner needs. Verify the license and approval dates for the buyer before assigning value to bookings made by the seller.',
@@ -315,6 +318,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hilton-head-island": "permit-transfer-hilton-head-island.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gulf-shores": "permit-transfer-gulf-shores.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-myers-beach": "permit-transfer-fort-myers-beach.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-key-west": "permit-transfer-key-west.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-galveston": "permit-transfer-galveston.fragment",
     "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-flagstaff": "permit-transfer-flagstaff.fragment",
@@ -800,6 +806,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-hilton-head-island/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-gulf-shores/": "2026-12-14",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-fort-myers-beach/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-key-west/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-galveston/": "2026-12-14",
     BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-flagstaff/": "2026-12-14",
