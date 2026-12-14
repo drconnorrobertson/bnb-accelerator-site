@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-austin/": 'An Austin short-term rental operating license does not transfer with a sale. Confirm the buyer’s license, guest obligations and opening cash before paying for operating history.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-austin/": 'Apply for an Austin short-term rental operating license through Rentalscape Austin. Confirm the exact unit and applicant are eligible before advertising or accepting guests.',
+    BASE + "how-do-i-check-if-a-specific-address-in-austin-allows-short-term-rentals/": 'Check the parcel, jurisdiction, exact dwelling unit and ownership arrangement before relying on a seller’s rental history. Then confirm Austin licensing and private restrictions in writing.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city/": 'Ask a local agent to identify operating Park City units with verifiable stay records. Confirm what income, inventory, manager access, and future reservations the buyer can use.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-park-city/": 'Model Park City occupancy from the dates the unit can sell, then apply distinct booking assumptions by season. Compare both rent-ready and full calendar occupancy.',
     BASE + "is-buying-an-airbnb-in-park-city-a-good-investment/": 'A Park City Airbnb is worth buying only at a price supported by verified rental rights, a defensible operating forecast, and financing and cash reserves that work in a slower season.',
@@ -206,6 +209,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-austin": "austin-license-transfer-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-austin": "austin-new-license-depth.fragment",
+    "how-do-i-check-if-a-specific-address-in-austin-allows-short-term-rentals": "austin-address-eligibility-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city": "park-city-turnkey-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-park-city": "park-city-occupancy-depth.fragment",
     "is-buying-an-airbnb-in-park-city-a-good-investment": "park-city-investment-decision-depth.fragment",
@@ -582,6 +588,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-austin/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-austin/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-austin-allows-short-term-rentals/": "2026-12-13",
     BASE + "markets/scottsdale-az/": "2026-12-13",
     BASE + "markets/park-city-ut/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city/": "2026-12-13",
