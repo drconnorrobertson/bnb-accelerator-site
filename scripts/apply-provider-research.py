@@ -82,6 +82,15 @@ def apply(target):
   if paragraph not in before:
    section = f'<section class="section-sm"><div class="wrap wrap-narrow">{paragraph}</div></section>'
    page.write_text(before + section + end + after)
+ review_route = '/reviews/kleer-circle-reviews/'
+ review_page = target / review_route.strip('/') / 'index.html'
+ assert review_page.is_file(), review_route
+ pricing_page = target / kleer.strip('/') / 'index.html'
+ html = pricing_page.read_text()
+ if 'id="kleer-circle-review-link"' not in html:
+  assert html.count('</main>') == 1, kleer
+  link = f'<section class="section-sm"><div class="wrap wrap-narrow"><p id="kleer-circle-review-link">Before you sign, use the <a href="{review_route}">Kleer Circle reviews buyer guide</a> to compare public customer accounts with the refund, acquisition and launch terms in your written quote.</p></div></section>'
+  pricing_page.write_text(html.replace('</main>', link + '</main>', 1))
  pricing_example = '/blog/airbnb-dynamic-pricing-tools/#pricing-tool-fees'
  for provider in ('pricelabs', 'beyond', 'wheelhouse'):
   page = target / 'compare' / f'{provider}-pricing' / 'index.html'
