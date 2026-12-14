@@ -21,6 +21,10 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "do-short-term-rentals-in-orlando-have-a-minimum-night-requirement/": 'Check the allowable rental duration for the exact address and use. Orlando hosted home shares, whole-property commercial dwelling units, and rentals under other city or county rules can have different stay windows.',
+    BASE + "how-do-i-identify-neighborhoods-in-orlando-with-too-many-airbnb-listings/": 'Compare homes that compete for the same park trip, convention, or resort amenities in the same booking window. Use matching guest counts, all-in prices, and actual booking evidence before drawing conclusions from listing counts.',
+    BASE + "is-buying-an-airbnb-in-orlando-a-good-investment/": 'Verify that the buyer can lawfully operate the exact dwelling, reconcile the seller’s income, and budget for insurance, association costs and a slower opening before setting an offer.',
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-orlando/": 'Ask for rental-specific payout records, signed furniture inventory and the owner-change approval path. Treat future reservations as a separate handoff decision until rights, guest funds and the new operator’s start date are confirmed.',
     BASE + "how-much-does-a-typical-airbnb-make-in-orlando/": 'Reconcile a vacation rental’s lodging and cleaning charges to actual deposits. Subtract the HOA or building expenses, insurance, management and other operating costs before deciding what the property can support.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-orlando/": 'Separate park-holiday weeks, convention dates and ordinary weekdays when estimating what an Orlando rental can book. Match the rental’s own rentable calendar and test how many paid nights it needs at realistic rates to cover costs.',
     BASE + "how-seasonal-is-vacation-rental-income-in-orlando/": 'Model conventions, park and school-holiday trips, and ordinary weeks separately when estimating Orlando cash flow. Use dated booking and payout records to estimate how much cash the unit needs between busy periods.',
@@ -189,6 +193,10 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-orlando": "orlando-turnkey-income-depth.fragment",
+    "is-buying-an-airbnb-in-orlando-a-good-investment": "orlando-airbnb-investment-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-orlando-with-too-many-airbnb-listings": "orlando-str-supply-depth.fragment",
+    "do-short-term-rentals-in-orlando-have-a-minimum-night-requirement": "orlando-minimum-stay-depth.fragment",
     "how-seasonal-is-vacation-rental-income-in-orlando": "orlando-seasonal-income-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-orlando": "orlando-occupancy-model-depth.fragment",
     "how-much-does-a-typical-airbnb-make-in-orlando": "orlando-airbnb-earnings-depth.fragment",
@@ -548,6 +556,11 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/orlando-fl/": "2026-12-13",
+    BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-orlando/": "2026-12-13",
+    BASE + "is-buying-an-airbnb-in-orlando-a-good-investment/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-orlando-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-orlando-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-seasonal-is-vacation-rental-income-in-orlando/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-orlando/": "2026-12-13",
     BASE + "how-much-does-a-typical-airbnb-make-in-orlando/": "2026-12-13",
@@ -1247,6 +1260,9 @@ def build(public):
         elif market_path == BASE + "markets/nashville-tn/":
             answer = 'Work through a Nashville purchase from choosing the guest itinerary and checking the parcel to verifying income, setting an offer and planning the first legal stay.'
             content = (ROOT / "content" / "nashville-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/orlando-fl/":
+            answer = 'Work through the Orlando-area purchase from selecting the guest itinerary and checking jurisdiction to validating operating income and planning the first legal stay.'
+            content = (ROOT / "content" / "orlando-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
