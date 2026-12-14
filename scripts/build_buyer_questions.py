@@ -582,6 +582,7 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/scottsdale-az/": "2026-12-13",
     BASE + "markets/park-city-ut/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-park-city/": "2026-12-13",
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-park-city/": "2026-12-13",
@@ -1306,6 +1307,9 @@ def build(public):
         elif market_path == BASE + "markets/park-city-ut/":
             answer = 'Follow a Park City purchase from choosing the guest itinerary and confirming the unit to verifying income, setting your offer and preparing for the first legal booking.'
             content = (ROOT / "content" / "park-city-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/scottsdale-az/":
+            answer = 'Follow a Scottsdale purchase from testing the guest trip and checking the parcel through confirming pool safety, reconciling seller income, securing financing and planning the first legal stay.'
+            content = (ROOT / "content" / "scottsdale-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
