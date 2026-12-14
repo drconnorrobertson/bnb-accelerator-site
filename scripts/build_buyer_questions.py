@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orlando/": 'A buyer of a Florida vacation rental that requires a state lodging license must obtain the applicable DBPR license before operating. Separately confirm what the city or county and the building require for the new owner before relying on seller bookings.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-orlando/": 'Identify the exact governing city or county and the kind of rental you plan to offer. Orlando’s home-sharing registration and approvals for a whole-property rental are different, and you may need separate Florida licensing.',
+    BASE + "how-do-i-check-if-a-specific-address-in-orlando-allows-short-term-rentals/": 'Match the address and dwelling to the parcel, confirm the city or county boundary, and look up the specific rental use. A listing marketed as Orlando can be subject to a different county or city process.',
     BASE + "do-short-term-rentals-in-nashville-have-a-minimum-night-requirement/": 'Metro Nashville prohibits paid occupancy of less than 24 hours. Check the actual arrival and departure times, your building’s private rules and the listing’s settings before counting a date as sellable.',
     BASE + "how-do-i-identify-neighborhoods-in-nashville-with-too-many-airbnb-listings/": 'Compare properties that serve the same Nashville itinerary and booking dates. Use matched guest counts, total stay prices and building constraints to test whether the available demand can support your property’s costs.',
     BASE + "is-buying-an-airbnb-in-nashville-a-good-investment/": 'Test Metro permit eligibility, the building’s rules, seller evidence and cash reserve needs before valuing rental income. Set an offer ceiling from the downside you can afford and any lawful fallback use.',
@@ -180,6 +183,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-check-if-a-specific-address-in-orlando-allows-short-term-rentals": "orlando-address-eligibility-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-orlando": "orlando-new-permit-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orlando": "orlando-permit-transfer-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-nashville": "nashville-turnkey-income-depth.fragment",
     "is-buying-an-airbnb-in-nashville-a-good-investment": "nashville-airbnb-investment-depth.fragment",
     "how-do-i-identify-neighborhoods-in-nashville-with-too-many-airbnb-listings": "nashville-str-supply-depth.fragment",
@@ -530,6 +536,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-check-if-a-specific-address-in-orlando-allows-short-term-rentals/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-orlando/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-orlando/": "2026-12-13",
     BASE + "markets/nashville-tn/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-nashville/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-nashville-a-good-investment/": "2026-12-13",
