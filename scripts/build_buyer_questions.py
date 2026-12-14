@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-much-does-a-typical-airbnb-make-in-broken-bow/": 'Estimate what a Broken Bow cabin can earn from comparable stays and seller payout records. Separate lodging receipts, operating costs and debt service so you can tell whether the cabin’s income supports your offer.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-broken-bow/": 'Model booked nights separately for peak weekends, ordinary weekdays and quieter dates. Check how many nights the cabin will really be available and calculate the occupancy needed to cover your costs.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-broken-bow/": 'Build a monthly cash forecast around the cabin’s specific guest trips and available dates. Match expected payout timing to the loan, utilities and turnover bills to estimate the reserve you need for quieter months.',
     BASE + "what-are-the-best-areas-in-broken-bow-to-buy-a-vacation-rental/": 'Compare a cabin near Hochatown businesses, a property on a park approach, and a cabin farther from the highway by the trips guests will take. Rank each parcel by rental eligibility, access and reliable operating costs.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-broken-bow/": 'Ask a local agent for two searches, one for cabins with verifiable bookings and one for properties you can equip for nightly stays. Use parcel boundaries, rental permissions, seller records and cost to open to compare the results.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-broken-bow/": 'Request loan quotes based on your intended use of the cabin. Compare investment-property and lender-specific DSCR terms, then check how the lender handles the appraisal, private road, insurance and cash needed before you can host.',
@@ -150,6 +153,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-seasonal-is-vacation-rental-income-in-broken-bow": "broken-bow-seasonal-income-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-broken-bow": "broken-bow-occupancy-model-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-broken-bow": "broken-bow-airbnb-earnings-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-broken-bow": "broken-bow-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-broken-bow": "broken-bow-str-sale-search-depth.fragment",
     "what-are-the-best-areas-in-broken-bow-to-buy-a-vacation-rental": "broken-bow-vacation-rental-areas-depth.fragment",
@@ -470,6 +476,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-seasonal-is-vacation-rental-income-in-broken-bow/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-broken-bow/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-broken-bow/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-broken-bow/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-broken-bow/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-broken-bow-to-buy-a-vacation-rental/": "2026-12-13",
