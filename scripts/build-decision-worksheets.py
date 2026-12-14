@@ -272,6 +272,39 @@ def link(url, label):
 
 ORIGINAL_SCENARIO_SLUGS = {item.slug for item in records(SCENARIOS, Scenario)}
 
+DUE_DILIGENCE_DOWNLOAD_PROMPTS = {'furnished-resale': (('Included and excluded inventory',
+                       'Signed room schedule with dated photos, quantities, exclusions and removal '
+                       'deadlines'),
+                      ('Ownership and transfer',
+                       'Receipts or releases for leased, financed, rented or disputed items'),
+                      ('Condition and replacements',
+                       'Dated test results and installed replacement quotes for failed or missing '
+                       'items'),
+                      ('Final inventory walkthrough',
+                       'Signed exceptions, replacement delivery dates and the cash-to-open '
+                       'update')),
+ 'manager-operated': (('Management agreement',
+                       'Signed assignment or termination terms, consent, fees and overlap end '
+                       'date'),
+                      ('Account and payout control',
+                       'Access demonstration, platform ownership and verified payout account'),
+                      ('Existing reservations',
+                       'Arrival list, authorized operator, turnover staffing and permitted '
+                       'transition plan'),
+                      ('Final settlement',
+                       'Reservation-level receipts, fees, refunds and reserves reconciled to bank '
+                       'activity')),
+ 'beach-house': (('Recorded access',
+                  'Parcel survey, recorded easements and written road or parking responsibilities'),
+                 ('Flood and coastal exposure',
+                  'Current map, available elevation records and address-specific insurance terms'),
+                 ('Building and utility condition',
+                  'Inspection scopes for exterior assemblies, equipment, well and septic as '
+                  'applicable'),
+                 ('Opening schedule after repairs',
+                  'Written completion dates, missed stays, deposits and cash needed to reopen'))}
+
+
 def worksheet_download(decision, scenario, priorities):
     output = StringIO(newline="")
     writer = csv.writer(output)
@@ -282,6 +315,9 @@ def worksheet_download(decision, scenario, priorities):
         writer.writerow([item.capitalize(), "", "", "", "", ""])
     writer.writerow(["Scenario to test", scenario.complication, "", "", "", ""])
     writer.writerow(["Before committing", decision.deliverable, "", "", "", ""])
+    if decision.slug == "due-diligence":
+        for review_item, evidence in DUE_DILIGENCE_DOWNLOAD_PROMPTS.get(scenario.slug, ()):
+            writer.writerow([review_item, evidence, "", "", "", ""])
     data_url = "data:text/csv;charset=utf-8," + quote(output.getvalue(), safe="")
     filename = f"{decision.slug}-{scenario.slug}.csv"
     return f'<a class="action" href="{data_url}" download="{filename}">Download this worksheet (CSV)</a>'
