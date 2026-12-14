@@ -21,6 +21,12 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "what-are-the-best-areas-in-las-vegas-to-buy-a-vacation-rental/": 'Compare guest routes, property costs and rental eligibility at the exact address. Test whether the type of property and building support the stays you intend to sell.',
+    BASE + "how-do-i-identify-neighborhoods-in-las-vegas-with-too-many-airbnb-listings/": 'Build a cohort of properties that compete for the same types of guests, dates and allowable stays. Confirm listing count and rate pressure are measuring real comparable choices.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-las-vegas/": 'Count available and paid nights using the exact dwelling, legal stay model and service calendar. Compare the occupancy required to carry the property with the nights you can realistically sell.',
+    BASE + "how-seasonal-is-vacation-rental-income-in-las-vegas/": 'Build an income schedule from the eligible unit’s bookings and comparable dates. Test event, ordinary and weak periods without applying hotel occupancy to a short-term rental.',
+    BASE + "how-much-does-a-typical-airbnb-make-in-las-vegas/": 'Estimate Las Vegas Airbnb earnings from verified unit records or comparable eligible properties, then deduct buyer operating costs, loan payments and reserves.',
+    BASE + "do-short-term-rentals-in-las-vegas-have-a-minimum-night-requirement/": 'The applicable stay length depends on the exact jurisdiction, license, occupancy and private restrictions. Confirm how each authority measures the stay, then test the calendar with the strictest applicable rule.',
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-las-vegas/": 'Compare lenders with the exact property and its intended use. Confirm project eligibility, accepted income and the cash needed to close, start and carry the property.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-las-vegas/": 'Search property listings and local brokers, then screen the parcel, permitted rental model, buyer costs and any association rules before treating the listing as a rental candidate.',
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-las-vegas/": 'Look for operating properties through listing and broker channels, then reconcile exact-unit earnings and confirm the buyer’s ability to continue the intended use.',
@@ -264,6 +270,12 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-are-the-best-areas-in-las-vegas-to-buy-a-vacation-rental": "las-vegas-vacation-rental-areas-depth.fragment",
+    "how-do-i-identify-neighborhoods-in-las-vegas-with-too-many-airbnb-listings": "las-vegas-rental-supply-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-las-vegas": "las-vegas-occupancy-depth.fragment",
+    "how-seasonal-is-vacation-rental-income-in-las-vegas": "las-vegas-seasonal-income-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-las-vegas": "las-vegas-typical-earnings-depth.fragment",
+    "do-short-term-rentals-in-las-vegas-have-a-minimum-night-requirement": "las-vegas-minimum-stay-depth.fragment",
     "how-do-i-finance-a-short-term-rental-purchase-in-las-vegas": "las-vegas-purchase-financing-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-las-vegas": "las-vegas-property-search-depth.fragment",
     "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-las-vegas": "las-vegas-turnkey-history-depth.fragment",
@@ -698,6 +710,13 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "markets/las-vegas-nv/": "2026-12-13",
+    BASE + "what-are-the-best-areas-in-las-vegas-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "how-do-i-identify-neighborhoods-in-las-vegas-with-too-many-airbnb-listings/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-las-vegas/": "2026-12-13",
+    BASE + "how-seasonal-is-vacation-rental-income-in-las-vegas/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-las-vegas/": "2026-12-13",
+    BASE + "do-short-term-rentals-in-las-vegas-have-a-minimum-night-requirement/": "2026-12-13",
     BASE + "how-do-i-finance-a-short-term-rental-purchase-in-las-vegas/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-las-vegas/": "2026-12-13",
     BASE + "where-can-i-find-a-turnkey-vacation-rental-with-income-history-in-las-vegas/": "2026-12-13",
@@ -1500,6 +1519,9 @@ def build(public):
         elif market_path == BASE + "markets/tampa-fl/":
             answer = 'Follow a Tampa short-term rental purchase from choosing the guest trip and checking the exact unit to verifying seller income, pricing the offer, and furnishing for opening day.'
             content = (ROOT / "content" / "tampa-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
+        elif market_path == BASE + "markets/las-vegas-nv/":
+            answer = 'Follow a Las Vegas purchase from choosing the use and screening the parcel to checking seller income, pricing an offer, and preparing for the first lawful stay.'
+            content = (ROOT / "content" / "las-vegas-buyer-market-depth.fragment").read_text(encoding="utf-8") + content
         write_page(public, pages, market_path, f"Buying a short-term rental in {market}", answer,
                    [home], content, chrome)
         city = market.rsplit(", ", 1)[0]
