@@ -21,6 +21,8 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-big-bear-lake/": 'In the City of Big Bear Lake, a standard sale ends the seller’s vacation rental license and the buyer needs a new one before operating. In unincorporated San Bernardino County, a prior permit can support conditional operation during a qualifying new application. Confirm the exact address and timing in writing.',
+    BASE + "what-are-the-best-areas-in-big-bear-lake-to-buy-a-vacation-rental/": 'Start with the trip your guests will take, from skiing near the resorts to walking around the Village or driving to a north-shore trail. Verify the parcel’s jurisdiction, winter road and parking access and year-round costs before choosing an area.',
     BASE + "do-short-term-rentals-in-broken-bow-have-a-minimum-night-requirement/": 'Check the rule governing the parcel, the private restrictions and the active booking settings. Then see which nights a guest can actually book under the minimum stay rather than treating every vacant date as sellable.',
     BASE + "how-do-i-identify-neighborhoods-in-broken-bow-with-too-many-airbnb-listings/": 'Compare the same booking windows across cabins that serve the same guest trip. Track actual competing offers and matched dates, then test whether your cabin can cover costs at the rate necessary to win bookings.',
     BASE + "is-buying-an-airbnb-in-broken-bow-a-good-investment/": 'A Broken Bow cabin can make sense when the exact property is eligible, the seller’s income holds up, and the buyer can afford the slower case. Use those results to set the offer ceiling and the purchase conditions.',
@@ -156,6 +158,8 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "what-are-the-best-areas-in-big-bear-lake-to-buy-a-vacation-rental": "big-bear-lake-vacation-rental-areas-depth.fragment",
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-big-bear-lake": "big-bear-lake-permit-transfer-depth.fragment",
     "is-buying-an-airbnb-in-broken-bow-a-good-investment": "broken-bow-airbnb-investment-depth.fragment",
     "how-do-i-identify-neighborhoods-in-broken-bow-with-too-many-airbnb-listings": "broken-bow-str-supply-depth.fragment",
     "do-short-term-rentals-in-broken-bow-have-a-minimum-night-requirement": "broken-bow-minimum-stay-depth.fragment",
@@ -482,6 +486,8 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "what-are-the-best-areas-in-big-bear-lake-to-buy-a-vacation-rental/": "2026-12-13",
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-big-bear-lake/": "2026-12-13",
     BASE + "markets/broken-bow-ok/": "2026-12-13",
     BASE + "is-buying-an-airbnb-in-broken-bow-a-good-investment/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-broken-bow-with-too-many-airbnb-listings/": "2026-12-13",
