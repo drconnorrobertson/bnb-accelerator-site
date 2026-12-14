@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-wisconsin-dells/": 'Start with the legal municipality and exact rental unit. Check local zoning and permit eligibility, then confirm the tourist rooming house licensing and inspection process with the state or its local agent.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-hocking-hills/": 'Confirm whether the parcel is inside the City of Logan or another Hocking Hills jurisdiction. Check the applicable use and licensing rules, then set up county lodging-tax registration separately before operating.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-finger-lakes/": 'Identify the town or city that governs the exact Finger Lakes parcel. Local zoning and permit steps differ, so verify whether your planned rental is eligible and what evidence the municipality needs before you buy.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-savannah/": 'Verify the address’s zoning, eligible short-term vacation rental category and whether the City has capacity for that category. Confirm application and related business requirements before underwriting short stays.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-joshua-tree/": 'Confirm the address is governed by San Bernardino County and that its zoning and dwelling are eligible. Submit the first-time application and complete inspection and review before you plan to host.',
     BASE + "can-i-get-a-new-short-term-rental-permit-in-fredericksburg/": 'Check the City of Fredericksburg zoning and which short-term rental category fits the exact property. Get the required approval and inspection before opening, and ask which rules apply if the property is outside city limits.',
@@ -359,6 +362,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-i-get-a-new-short-term-rental-permit-in-wisconsin-dells": "new-permit-wisconsin-dells.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-hocking-hills": "new-permit-hocking-hills.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-finger-lakes": "new-permit-finger-lakes.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-savannah": "new-permit-savannah.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-joshua-tree": "new-permit-joshua-tree.fragment",
     "can-i-get-a-new-short-term-rental-permit-in-fredericksburg": "new-permit-fredericksburg.fragment",
@@ -888,6 +894,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-wisconsin-dells/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-hocking-hills/": "2026-12-14",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-finger-lakes/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-savannah/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-joshua-tree/": "2026-12-14",
     BASE + "can-i-get-a-new-short-term-rental-permit-in-fredericksburg/": "2026-12-14",
