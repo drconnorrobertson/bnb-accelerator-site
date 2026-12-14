@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "how-much-does-a-typical-airbnb-make-in-blue-ridge/": 'Start with the booking records for the Blue Ridge cabin you are buying or with similar units that serve the same trip. Reconcile lodging charges to actual deposits, then deduct buyer-specific costs and debt to see how much cash could remain.',
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-blue-ridge/": 'Build a month-by-month forecast for the cabin’s specific guest trip, whether that means walking to the railroad, reaching Aska trails, or staying near the lake. Track sold and offered nights separately, and check whether fewer bookings still cover the required expenses.',
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-blue-ridge/": 'Get lender quotes for the same Blue Ridge address, including its approved rental use, exact layout, and any income the seller can document. Compare qualification rules, appraisal exposure, and the funds you need to close and carry the cabin before hosting.',
     BASE + "what-are-the-best-areas-in-blue-ridge-to-buy-a-vacation-rental/": 'Compare downtown Blue Ridge, the Aska Road area, and lake or rural cabins by the type of trip your guests will take and the roads they will need to drive. Confirm the parcel’s city or county rules, parking, and opening costs before choosing an area.',
     BASE + "how-do-i-identify-neighborhoods-in-blue-ridge-with-too-many-airbnb-listings/": 'Separate walkable downtown rentals from Aska trail cabins, lake stays, and rural retreats. Shop properties that can host the same group on the same dates, then see if attainable rates and booked nights could support the cabin’s expenses.',
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-blue-ridge/": 'Set up separate listing searches for an operating Blue Ridge cabin and a home you could furnish yourself. Match each result to its parcel and rental jurisdiction, then compare access, usable inventory, and cash needed before guests arrive.',
@@ -124,6 +127,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "how-do-i-finance-a-short-term-rental-purchase-in-blue-ridge": "blue-ridge-purchase-financing-depth.fragment",
+    "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-blue-ridge": "blue-ridge-occupancy-model-depth.fragment",
+    "how-much-does-a-typical-airbnb-make-in-blue-ridge": "blue-ridge-airbnb-earnings-depth.fragment",
     "where-can-i-find-short-term-rentals-for-sale-in-blue-ridge": "blue-ridge-str-sale-search-depth.fragment",
     "how-do-i-identify-neighborhoods-in-blue-ridge-with-too-many-airbnb-listings": "blue-ridge-str-supply-depth.fragment",
     "what-are-the-best-areas-in-blue-ridge-to-buy-a-vacation-rental": "blue-ridge-vacation-rental-areas-depth.fragment",
@@ -418,6 +424,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "how-do-i-finance-a-short-term-rental-purchase-in-blue-ridge/": "2026-12-13",
+    BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-blue-ridge/": "2026-12-13",
+    BASE + "how-much-does-a-typical-airbnb-make-in-blue-ridge/": "2026-12-13",
     BASE + "where-can-i-find-short-term-rentals-for-sale-in-blue-ridge/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-blue-ridge-with-too-many-airbnb-listings/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-blue-ridge-to-buy-a-vacation-rental/": "2026-12-13",
