@@ -21,6 +21,9 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-destin/": 'Confirm the buyer’s new registration and state license, separate from the seller’s booking and business records. Check whether a responsible-party change triggers re-registration.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-destin/": 'Use the correct Destin application for the specific property type after confirming zoning and required state and tax records. Nearby Walton and Okaloosa addresses can follow different processes.',
+    BASE + "how-do-i-check-if-a-specific-address-in-destin-allows-short-term-rentals/": 'Verify the exact parcel, local jurisdiction and zoning. Confirm the dwelling category, current registration and private restrictions before using short-term rental income in a Destin purchase.',
     BASE + "what-are-the-best-areas-in-fort-lauderdale-to-buy-a-vacation-rental/": 'Compare Fort Lauderdale areas by guest trip, access, property costs and parcel-specific legal eligibility before quoting a purchase price.',
     BASE + "how-do-i-identify-neighborhoods-in-fort-lauderdale-with-too-many-airbnb-listings/": 'Compare eligible rentals serving the same guests, locations and dates. Verify the rules, size and usable calendar before treating a raw listing count as competition.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-fort-lauderdale/": 'Start with the dates the exact unit can lawfully offer. Compare likely paid nights and contribution with the cost of carrying the property, including closures and private stay rules.',
@@ -283,6 +286,9 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-destin": "destin-license-transfer-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-destin": "destin-new-permit-depth.fragment",
+    "how-do-i-check-if-a-specific-address-in-destin-allows-short-term-rentals": "destin-address-eligibility-depth.fragment",
     "what-are-the-best-areas-in-fort-lauderdale-to-buy-a-vacation-rental": "fort-lauderdale-vacation-rental-areas-depth.fragment",
     "how-do-i-identify-neighborhoods-in-fort-lauderdale-with-too-many-airbnb-listings": "fort-lauderdale-rental-supply-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-fort-lauderdale": "fort-lauderdale-occupancy-depth.fragment",
@@ -736,6 +742,9 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-destin/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-destin/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-destin-allows-short-term-rentals/": "2026-12-13",
     BASE + "markets/fort-lauderdale-fl/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-fort-lauderdale-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-fort-lauderdale-with-too-many-airbnb-listings/": "2026-12-13",
