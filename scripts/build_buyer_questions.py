@@ -21,6 +21,10 @@ HOST = "https://www.bnbaccelerator.com"
 BASE = "/short-term-rental-questions/buying/"
 SITEMAP = "sitemap-buyer-questions.xml"
 ACQUISITION_COST_ANSWERS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-las-vegas/": 'Treat the seller’s license as evidence of the seller’s operation. Confirm the buyer’s approval, any new application and how existing reservations and funds will be handled before closing.',
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-las-vegas/": 'Apply through the authority serving the property. Check City owner occupancy and planning review or the County’s updated appointment, submission and inspection sequence.',
+    BASE + "how-do-i-check-if-a-specific-address-in-las-vegas-allows-short-term-rentals/": 'Find the exact parcel and licensing authority, then verify the unit, ownership model, spacing and association restrictions before relying on rental income.',
+    BASE + "can-you-airbnb-in-las-vegas/": 'Yes, where the exact address and rental arrangement qualify for local approval. An owner-hosted City of Las Vegas home and a property in unincorporated Clark County follow different rules.',
     BASE + "what-are-the-best-areas-in-tampa-to-buy-a-vacation-rental/": 'Compare Tampa neighborhoods by guest itinerary, buyer costs and legal use at the exact address. Test whether the building and access support the stay you intend to sell.',
     BASE + "how-do-i-identify-neighborhoods-in-tampa-with-too-many-airbnb-listings/": 'Compare properties that compete for the same guest, stay length and dates. Then check whether openings and price changes indicate weak demand before buying into a crowded Tampa segment.',
     BASE + "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-tampa/": 'Model paid nights against the dates the exact Tampa property can legally and practically sell. Compare break-even results across seasons, rates, minimum stays and downtime.',
@@ -256,6 +260,10 @@ ACQUISITION_COST_ANSWERS = {
 }
 LOCAL_TRANSFER_ANSWERS = {'/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-breckenridge/': 'Breckenridge Town accommodation-unit licenses generally do not transfer when a property sells. The buyer can ask the Town about limited deed exceptions, a separate temporary license for qualifying existing reservations, and the path to a regular license. Ask Summit County directly for properties outside Town boundaries.', '/short-term-rental-questions/buying/can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-estes-park/': 'In Estes Park, transfer depends on zoning and the license history. An active nonresidential license or a continuously licensed operation that predates the October 2021 cutoff can qualify for transfer under Town procedures. Confirm the seller record and the buyer filing with the Town Clerk. Unincorporated Larimer County uses a separate process.'}
 EDITORIAL = {
+    "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-las-vegas": "las-vegas-license-transfer-depth.fragment",
+    "can-i-get-a-new-short-term-rental-permit-in-las-vegas": "las-vegas-new-permit-depth.fragment",
+    "how-do-i-check-if-a-specific-address-in-las-vegas-allows-short-term-rentals": "las-vegas-address-eligibility-depth.fragment",
+    "can-you-airbnb-in-las-vegas": "las-vegas-legality-depth.fragment",
     "what-are-the-best-areas-in-tampa-to-buy-a-vacation-rental": "tampa-vacation-rental-areas-depth.fragment",
     "how-do-i-identify-neighborhoods-in-tampa-with-too-many-airbnb-listings": "tampa-rental-supply-depth.fragment",
     "what-occupancy-rate-should-i-model-for-a-short-term-rental-in-tampa": "tampa-occupancy-depth.fragment",
@@ -682,6 +690,10 @@ EDITORIAL = {
 }
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EDITORIAL_REVISIONS = {
+    BASE + "can-a-vacation-rental-permit-transfer-when-i-buy-a-property-in-las-vegas/": "2026-12-13",
+    BASE + "can-i-get-a-new-short-term-rental-permit-in-las-vegas/": "2026-12-13",
+    BASE + "how-do-i-check-if-a-specific-address-in-las-vegas-allows-short-term-rentals/": "2026-12-13",
+    BASE + "can-you-airbnb-in-las-vegas/": "2026-12-13",
     BASE + "markets/tampa-fl/": "2026-12-13",
     BASE + "what-are-the-best-areas-in-tampa-to-buy-a-vacation-rental/": "2026-12-13",
     BASE + "how-do-i-identify-neighborhoods-in-tampa-with-too-many-airbnb-listings/": "2026-12-13",
