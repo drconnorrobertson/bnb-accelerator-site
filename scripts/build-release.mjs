@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { addBookingDialog } from '../nonhome_design.mjs';
 import { fileURLToPath } from 'node:url';
 const cwd = fileURLToPath(new URL('../', import.meta.url));
 const steps = [
@@ -38,12 +39,19 @@ let trackedPages = 0;
 for (const entry of await readdir(publicDir, { recursive: true, withFileTypes: true })) {
   if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
   const path = join(entry.parentPath, entry.name);
-  const html = await readFile(path, 'utf8');
+  const source = await readFile(path, 'utf8');
+  let html = source;
+  // Pages generated after the shared design pass still need the booking dialog.
+  if (path !== join(publicDir, 'apply', 'index.html') && !html.includes('id="bnb-application"') &&
+      /<a\b[^>]*\bhref=["'](?:https:\/\/www\.bnbaccelerator\.com)?\/apply\/?(?:[?#][^"']*)?["']/i.test(html)) {
+    html = addBookingDialog(html, { includeTheme: true });
+  }
   const head = html.match(/<head\b[^>]*>[\s\S]*?<\/head>/i)?.[0];
   assert.ok(head, `Missing HTML head in ${path}`);
   if (!head.includes(trackingScript)) {
-    await writeFile(path, html.replace(/<\/head>/i, closingTag => `${trackingScript}\n${closingTag}`));
+    html = html.replace(/<\/head>/i, closingTag => `${trackingScript}\n${closingTag}`);
   }
+  if (html !== source) await writeFile(path, html);
   trackedPages++;
 }
 console.log(`GoFunnel tracking included in ${trackedPages} public HTML pages.`);

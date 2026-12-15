@@ -33,9 +33,9 @@
   .booking-intro h1{margin:.35rem 0}
   .booking-intro p{color:var(--text-muted);font-size:1.06rem}
   .booking-shell{max-width:1060px;margin:0 auto;padding:clamp(.6rem,2vw,1.5rem);background:#fff;border:1px solid rgba(27,37,65,.12);border-radius:18px;box-shadow:0 16px 44px rgba(27,37,65,.08)}
-  .booking-calendar{display:block;width:100%;height:850px;min-height:700px;border:0;overflow:hidden}
+  .booking-shell iframe{display:block;width:100%;height:850px;border:0;overflow:hidden}
   .booking-help{text-align:center;margin-top:1rem}
-  @media(max-width:640px){.booking-page{padding-top:calc(var(--header-h) + 18px)}.booking-intro{margin-bottom:18px}.booking-intro p{font-size:.95rem}.booking-shell{padding:.5rem}.booking-calendar{height:950px}}
+  @media(max-width:640px){.booking-page{padding-top:calc(var(--header-h) + 18px)}.booking-intro{margin-bottom:18px}.booking-intro p{font-size:.95rem}.booking-page .wrap{padding-inline:10px}.booking-shell{padding:4px;border-radius:12px}.booking-shell iframe{height:1000px}}
 </style>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.bnbaccelerator.com/"}, {"@type": "ListItem", "position": 2, "name": "Book a Call", "item": "https://www.bnbaccelerator.com/apply/"}]}</script>
@@ -75,9 +75,9 @@
         <p>Coming from My BNB Design about furnishing a rental you own or are buying? Use the calendar below and bring your room list, target setup date and any furniture you plan to keep.</p>
       </div>
       <div class="booking-shell">
-        <iframe class="booking-calendar" id="bnb-booking-calendar" title="Schedule a BNB Accelerator call" src="https://api.leadconnectorhq.com/widget/booking/ZsaZ20WoBCzlaqpmBxQF" loading="eager" scrolling="no" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <iframe src="https://l.mybnbaccelerator.com/widget/booking/ZsaZ20WoBCzlaqpmBxQF" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="NiiuYBgOURTeZx698rWK_1797370300797"></iframe><br><script src="https://l.mybnbaccelerator.com/js/form_embed.js" type="text/javascript"></script>
       </div>
-      <p class="booking-help small">Calendar not loading? <a href="https://mybnbaccelerator.com/schedule-bnb" target="_blank" rel="noopener noreferrer">Open the booking page directly</a>. Scheduling is handled by our booking provider.</p>
+      <p class="booking-help small">Calendar not loading? <a href="https://l.mybnbaccelerator.com/widget/booking/ZsaZ20WoBCzlaqpmBxQF" target="_blank" rel="noopener noreferrer">Open the booking page directly</a>. Scheduling is handled by our booking provider.</p>
     </div>
   </section>
 </main>
@@ -188,6 +188,5 @@
 
 
 <script src="/assets/main.js?v=21a7ac22" defer></script>
-<script src="https://link.msgsndr.com/js/form_embed.js" async></script>
 </body>
 </html>

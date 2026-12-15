@@ -20,7 +20,7 @@ assert.equal(u.searchParams.get('bnb_source_path'),'/markets/florida/');
 r.click(0); assert.equal(r.window.dataLayer[0].event,'bnb_booking_click');
 assert.equal(r.pixel[0][0],'trackCustom'); assert.equal(r.pixel[0][1],'BNBBookingClick');
 assert(!JSON.stringify(r.pixel).includes('Lead'));
-let applied=run(u.href,[],['https://api.leadconnectorhq.com/widget/booking/ZsaZ20WoBCzlaqpmBxQF']);
+let applied=run(u.href,[],['https://l.mybnbaccelerator.com/widget/booking/ZsaZ20WoBCzlaqpmBxQF']);
 let iframe=new URL(applied.iframes[0].src);assert.equal(iframe.searchParams.get('gclid'),'abc123');assert.equal(iframe.searchParams.get('bnb_source_host'),'shorttermrentalforsale.com');
 r=run('https://www.investinshorttermrentals.com/',[booking]);u=new URL(r.anchors[0].href);assert.equal(u.searchParams.get('utm_medium'),'referral');
 r=run('https://www.mybnbdesign.com/contact.html?email=private%40example.com&utm_source=private%40example.com',[booking]);assert(!r.anchors[0].href.includes('private'));assert(!r.anchors[0].href.includes('email'));

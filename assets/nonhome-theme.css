@@ -5,7 +5,12 @@
 @media(prefers-reduced-motion:reduce){.match-button{transition:none}}
 
 
-.bnb-application{width:min(760px,calc(100% - 28px));max-height:92svh;border:8px solid #d0dae5;border-radius:5px;padding:28px 22px;background:#fff;overflow:auto;color:#101828;box-shadow:0 20px 80px #0004}.bnb-application::backdrop{background:#0008}.home .bnb-application h2{font:800 clamp(1.2rem,2.3vw,1.65rem)/1.3 Inter,Arial,sans-serif;text-align:center;margin:4px 35px 12px}.bnb-close{position:absolute;right:8px;top:8px;border:0;border-radius:50%;background:#202936;color:#fff;width:30px;height:30px;cursor:pointer;font-size:22px;line-height:1}.bnb-application iframe{display:block;width:100%;height:600px;border:0;margin:18px auto 0;background:#fff}.bnb-application[data-step="schedule"]{width:min(1000px,calc(100% - 28px))}.bnb-application[data-step="schedule"] iframe{height:850px}.bnb-application .match-note{text-align:center;margin:12px auto 0}.bnb-scheduler-help{font-size:.8rem;text-align:center;color:#546176}.bnb-scheduler-help a{color:#3453bc;text-decoration:underline}@media(max-width:640px){.bnb-application{padding:22px 8px;border-width:5px}.bnb-application iframe{height:670px}.bnb-application[data-step="schedule"] iframe{height:1000px}}
+.bnb-application{box-sizing:border-box;width:min(1000px,calc(100% - 28px));max-height:92svh;border:8px solid #d0dae5;border-radius:12px;padding:18px 22px;background:#fff;overflow:auto;overscroll-behavior:contain;color:#101828;box-shadow:0 20px 80px #0004}.bnb-application::backdrop{background:#0008}
+.bnb-application h2{font:800 clamp(1.2rem,2.3vw,1.65rem)/1.3 Inter,Arial,sans-serif;text-align:center;margin:8px 48px 14px}
+.bnb-close{position:sticky;top:0;float:right;z-index:1;border:0;border-radius:50%;background:#202936;color:#fff;width:44px;height:44px;cursor:pointer;font-size:22px;line-height:1}.bnb-close:focus-visible{outline:3px solid #101828;outline-offset:4px}
+.bnb-application iframe{display:block;clear:both;width:100%;height:850px;border:0;margin:12px auto 0;background:#fff}
+.bnb-scheduler-help{font-size:.8rem;text-align:center;color:#546176}.bnb-scheduler-help a{color:#3453bc;text-decoration:underline}
+@media(max-width:640px){.bnb-application{width:calc(100% - 12px);max-height:96svh;padding:10px 5px;border-width:4px}.bnb-application h2{margin:4px 46px 10px}.bnb-application iframe{height:1000px}}
 
 /* Homepage design tokens applied to the existing editorial and tool layouts. */
 .bnb-theme{--primary:#4267da;--primary-dark:#3453bc;--primary-light:#728de3;--accent:#4267da;--accent-dark:#3453bc;--bg:#f0f4ff;--text:#101828;--text-muted:#546176;--border:#dce4f7;--font-display:Inter,Arial,sans-serif;--ink:#101828;--paper:#fff;--cream:#f0f4ff;--lime:#4267da;--mint:#4267da;--line:#dce4f7;--muted:#546176;--blue:#4267da;--shadow:0 4px 16px #14265c12;font-family:Inter,Arial,sans-serif}
@@ -48,7 +53,7 @@
 
 .bnb-theme .site-footer .footer-bottom{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 .bnb-theme .site-footer address{font-style:normal}
-.bnb-theme .bnb-application h2{font-size:1.55rem;color:#101828}
+
 .bnb-theme .bnb-application .match-note{font-size:.83rem;line-height:1.65;color:#546176;text-align:center}
 .bnb-theme input:focus,.bnb-theme select:focus,.bnb-theme textarea:focus{outline-color:#4267da}
 @media(max-width:1000px){.bnb-theme .nav{gap:14px}.bnb-theme .nav-link{font-size:.8rem}}
@@ -86,8 +91,6 @@ body.bnb-theme .hero .btn.btn-accent,
 body.bnb-theme .hero .btn.btn-primary,
 body.bnb-theme .cta-band .btn.btn-accent,
 body.bnb-theme .cta-band .btn.btn-primary { color: #fff; }
-.bnb-theme .bnb-close { width: 44px; height: 44px; }
 .bnb-theme .btn:focus-visible,
-.bnb-theme .bnb-close:focus-visible { outline: 3px solid #101828; outline-offset: 4px; }
 
 [data-worksheet] fieldset label:has(input[type=checkbox]){display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:8px 0;line-height:1.5}[data-worksheet] fieldset input[type=checkbox]{flex:0 0 19px;margin:3px 0 0}

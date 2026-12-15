@@ -28,9 +28,10 @@
   const attribution = {...campaign, bnb_source_host: sourceHost ? host(sourceHost) : host(location.hostname), bnb_source_path: cleanPath(incoming.get('bnb_source_path') || (!freshCampaign && saved.bnb_source_path) || location.pathname)};
   try { sessionStorage.setItem('bnb-attribution-v1', JSON.stringify(attribution)); } catch {}
   const calendarPath = '/widget/booking/ZsaZ20WoBCzlaqpmBxQF';
+  const isCalendar = u => ['api.leadconnectorhq.com', 'l.mybnbaccelerator.com'].includes(u.hostname) && u.pathname === calendarPath;
   function kind(u) {
     if (u.protocol !== 'https:' && u.protocol !== 'http:') return '';
-    if (u.hostname === 'api.leadconnectorhq.com' && u.pathname === calendarPath) return 'booking';
+    if (isCalendar(u)) return 'booking';
     if (!hosts.has(host(u.hostname))) return '';
     if ((host(u.hostname) === 'bnbaccelerator.com' && /^\/apply\/?$/.test(u.pathname)) || (host(u.hostname) === 'mybnbaccelerator.com' && /^\/schedule-bnb\/?$/.test(u.pathname))) return 'booking';
     return u.origin !== location.origin ? 'network' : '';
@@ -59,7 +60,7 @@
     document.querySelectorAll('iframe[src]').forEach(frame => {
       try {
         const u = new URL(frame.getAttribute('src'),location.href);
-        if (u.hostname !== 'api.leadconnectorhq.com' || u.pathname !== calendarPath || frame.dataset.bnbTracked) return;
+        if (!isCalendar(u) || frame.closest?.('dialog') || frame.dataset.bnbTracked) return;
         frame.dataset.bnbTracked = 'true';
         const next = decorate(u,'booking'); if (frame.src !== next) frame.src = next;
         emit('bnb_calendar_view','BNBCalendarView',u);

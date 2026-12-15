@@ -1,19 +1,30 @@
 // Reuse the approved homepage shell; retain each page's main content and tools.
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const home = readFileSync('index.html', 'utf8');
+const home = readFileSync(new URL('./index.html', import.meta.url), 'utf8');
 const header = home.match(/<header\b[\s\S]*?<\/header>/)[0];
 const footer = home.match(/<footer\b[\s\S]*?<\/footer>/)[0];
 const menuNames = [...header.matchAll(/<a[^>]*href="([^"]*)"[^>]*>([^<]*)<\/a>/g)].map(([,url,name])=>({url:'https://www.bnbaccelerator.com'+url,name}));
 const dialog = home.match(/<dialog\b[\s\S]*?<\/dialog>/)[0];
-const revision = file => createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 12);
+const revision = file => createHash('sha256').update(readFileSync(new URL(file, import.meta.url))).digest('hex').slice(0, 12);
 const style = `/assets/nonhome-theme.css?v=${revision('assets/nonhome-theme.css')}`;
 const application = `/assets/nonhome-application.js?v=${revision('assets/nonhome-application.js')}`;
 const base = `/assets/style.min.css?v=${revision('assets/style.min.css')}`;
 const behavior = `/assets/main.js?v=${revision('assets/main.js')}`;
+export function addBookingDialog(html, { inlineCalendar = false, includeTheme = false } = {}) {
+ if (includeTheme && !html.includes('/assets/nonhome-theme.css')) {
+  html = html.replace('</head>', `<link rel="stylesheet" href="${style}"></head>`);
+ }
+ return html.replace('</body>', `${inlineCalendar ? '' : dialog}<script src="${application}" defer></script></body>`);
+}
 export function normalizeNonhomeDesign(html, path) {
  if (path === 'index.html' || !path.endsWith('.html')) return html;
- if (html.includes('data-bnb-design="homepage"')) return html;
+ if (html.includes('data-bnb-design="homepage"')) {
+  return html
+   .replace(/<dialog\b[^>]*\bid="bnb-application"[^>]*>[\s\S]*?<\/dialog>/i, () => dialog)
+   .replace(/(href=")\/assets\/nonhome-theme\.css(?:\?[^"]*)?"/g, `$1${style}"`)
+   .replace(/(src=")\/assets\/nonhome-application\.js(?:\?[^"]*)?"/g, `$1${application}"`);
+ }
  html = html.replace(/<body([^>]*)>/i, (_, attrs) => {
   const cls=attrs.match(/class="([^"]*)"/);
   return `<body${cls ? attrs.replace(cls[0], `class="${cls[1]} bnb-theme"`) : attrs + ' class="bnb-theme"'} data-bnb-design="homepage">`;
@@ -42,7 +53,7 @@ export function normalizeNonhomeDesign(html, path) {
  }
  // Existing page scripts keep their behavior; supply the shared menu only if absent.
  if (!html.includes('/assets/main.js')) html=html.replace('</body>',`<script src="${behavior}" defer></script></body>`);
- html=html.replace('</body>',`${dialog}<script src="${application}" defer></script></body>`);
+ html=addBookingDialog(html, { inlineCalendar: path === 'apply/index.html' });
  // Navigation schema must describe the visible shared menu.
  html=html.replace(/(<script[^>]*type="application\/ld\+json"[^>]*>)([\s\S]*?)(<\/script>)/g, (_,open,json,close)=>{
   const data=JSON.parse(json);

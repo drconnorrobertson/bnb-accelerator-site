@@ -19,7 +19,7 @@ function walk(dir){for(const e of readdirSync(dir,{withFileTypes:true})){
  const text=html=>html.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
  assert.equal(text(main(themed)),text(main(source)),`Main text changed: ${p}`);
  for(const tag of ['input','iframe','select','textarea']) assert.deepEqual(main(themed).match(new RegExp('<'+tag+'\\b[^>]*>','gi')),main(source).match(new RegExp('<'+tag+'\\b[^>]*>','gi')),`Interactive controls changed: ${p}`);
- assert.equal((themed.match(/id="bnb-application"/g)||[]).length,1,`Duplicate popup ${p}`);
+ assert.equal((themed.match(/id="bnb-application"/g)||[]).length,p === 'apply/index.html' ? 0 : 1,`Incorrect popup count: ${p}`);
  assert.equal((themed.match(/<script[^>]+src="\/assets\/main.js/g)||[]).length,1,`Menu behavior ${p}`);
  assert.equal(normalizeNonhomeDesign(themed,p),themed,`Idempotence ${p}`);
  assert.match(themed,/data-bnb-design="homepage"/);
