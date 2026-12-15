@@ -222,7 +222,23 @@ def hub(kind):
    stayyield='/compare/stayyield-str-academy-pricing/'
    used.add(stayyield)
    body+='<article class="bc-option" id="stayyield-coaching-hub-link"><span class="eyebrow">Lease-first mentorship</span><h3>StayYield STR Academy</h3><p>Compare tuition and deal review, then estimate how much cash you would still need to launch a leased rental.</p><div class="bc-card-links">'+link(stayyield,'StayYield STR Academy pricing')+'</div></article>'
-  body+=('</ul>' if kind=='alternatives' else '</div>')+'</div></section>'
+  body+='</ul>' if kind=='alternatives' else '</div>'
+  if kind!='alternatives' and g=='Data and property research':
+   airdna_pricing='/compare/airdna-pricing/'
+   airbtics_pricing='/compare/airbtics-pricing/'
+   used.update([airdna_pricing,airbtics_pricing])
+   body+=(
+    '<h3 id="market-research-subscription-costs">Compare what you will pay for market research</h3>'
+    '<p>Give each research tool the same candidate address and the same comparison group. '
+    'Check whether the plan lets you filter by bedroom count and amenities, inspect the months you need, '
+    'and save or export the evidence your team will use. Put the amount due at checkout, the renewal date '
+    'and any separately purchased reports on one line for each option.</p>'
+    '<p>Use the '+link(airdna_pricing,'AirDNA pricing guide')+' to check market research billing and the separate '
+    'nightly-rate product. Use the '+link(airbtics_pricing,'Airbtics pricing guide')+' to compare plan tiers, '
+    'listing history and export access. If your purchase review could run beyond one billing period, price '
+    'that longer window before committing to an annual plan.</p>'
+   )
+  body+='</div></section>'
  # Keep discovery of existing contract guides, market pairs and other comparisons.
  workflow_links=re.search(r'<p id="software-operation-buyer-comparisons">.*?</p>',oldmain,re.S)
  if workflow_links:
