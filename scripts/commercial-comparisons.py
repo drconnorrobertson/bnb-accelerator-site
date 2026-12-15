@@ -60,6 +60,24 @@ for p in DATA['providers']:
   update(alt, 'The Short Term Shop Alternatives | Compare Buyer Support', 'Compare The Short Term Shop alternatives for buying a short-term rental. See where local agents, independent underwriting, and acquisition and launch support fit.', altbody)
  elif p['name'] == 'Rent to Retirement':
   altbody = '<h2>Compare turnkey inventory with an independent STR search</h2><p>If you have a specific turnkey listing, ask for an itemized scope, operating assumptions and the management agreement. If you are still choosing a market or property, compare independent search and underwriting support, then price furnishing and launch separately. Use the same accounting rules for both properties and put the actual first rent date and carrying costs on the calendar.</p><h3 id="compare-first-rent-date">Compare cash through the first rent payment</h3><p><a href="https://www.renttoretirement.com/turnkey-properties">Rent to Retirement describes turnkey inventory</a> as renovated or newly built rentals with tenants and management in place. For the address you would buy, request the signed lease, a rent ledger and the management agreement. Ask the manager when the first owner payout is expected and whether initial fees or retained funds reduce it. For an independent STR purchase, ask the launch team for the first bookable date and the expected timing of the first payout.</p><p>In a hypothetical two-month comparison, assume each property has $1,800 a month in carrying and operating costs, excluding separately budgeted setup and reserve allocations. A leased property that pays the owner $2,200 in each month leaves $800 after those costs. An STR with no payouts in its first two months requires $3,600 to cover the same costs. That leaves a $4,400 gap in owner cash before separate setup or reserve allocations. Use your actual payout schedule to compare the two proposals.</p><p>See '+link(direct,brand+' vs '+p['name'])+' for the side-by-side comparison.</p>'+shared+'<p><small>Published by '+e(brand)+', a competing provider.</small></p>'
+  rent_receipt = (
+   '<h3 id="turnkey-first-owner-payout">Reconcile the first owner payout against the signed lease</h3>'
+   '<p>For a tenant-occupied alternative, match the lease and amendments to the current rent ledger. '
+   'Check the due date, any temporary concession, what has cleared, and which unpaid balances belong to which period. '
+   'Ask how prepaid rent and any tenant deposit are handled at closing, then keep their records separate from operating rent. '
+   'Confirm the transfer with the settlement team and get the manager’s written payout cutoff and deductions. '
+   'For transactions that use a Closing Disclosure, ask the settlement agent where the relevant adjustment appears. '
+   '<a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/38/">CFPB Closing Disclosure guidance</a>.</p>'
+   '<p>Suppose the lease says $1,800 and a signed amendment gives a $200 credit for the first full month after closing. '
+   'The manager collects $1,600. Under this fictional agreement, an 8% fee on collections is $128, and a documented '
+   '$100 repair is also deducted. The first projected remittance is $1,372. If the tenant pays after the manager’s '
+   'cutoff, move that remittance to the next cycle. A separate $300 rent adjustment shown at closing belongs in the '
+   'closing cash schedule. Keep any deposit transfer in its own record and confirm the associated obligations.</p>'
+   '<p>Request a one-page reconciliation that names the rent period, gross charge, credits, cash collected, deductions '
+   'and expected transfer date. If the rent ledger or lease amendments cannot be verified, model the first payment '
+   'as unconfirmed and compare the cash you would need to carry the purchase through a later remittance.</p>'
+  )
+  altbody = altbody.replace('<p>See ', rent_receipt + '<p>See ', 1)
   update(alt, 'Rent to Retirement Alternatives | Compare Turnkey and STR Options', 'Compare Rent to Retirement alternatives for buying a rental. See how turnkey inventory, an independent STR search, fees and launch support differ.', altbody)
  else:
   # The intent refresh already supplies provider-specific metadata.
