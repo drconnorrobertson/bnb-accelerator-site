@@ -2435,7 +2435,7 @@
   },
   {
     "slug": "insurance-quote-vs-binder-policy",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-15",
     "title": "Insurance Quote vs Binder vs Issued Policy for an STR",
     "description": "Identify which insurance document supports pricing, temporary coverage and the final contract.",
     "intro": "An insurance quote can help price a purchase without proving that coverage has begun. A binder can document temporary coverage under its terms, while an issued policy contains the insurance contract and associated forms. An STR buyer needs a controlled progression between these documents, with the proposed rental use disclosed and the effective date confirmed by the responsible insurance professional.",
@@ -2452,6 +2452,14 @@
       {
         "title": "Understand the binder’s limited role",
         "text": "California’s insurance consumer guide describes a binder as temporary coverage until the policy is issued or delivered. Use that as a general document distinction, while asking your insurance professional about the applicable terms and jurisdiction. Obtain the actual binder, its effective period and the named insured details rather than relying on an informal assurance."
+      },
+      {
+        "title": "Which coverage does the insurance binder actually start?",
+        "text": "Read the insurance binder for the specific policy and risks it describes. A binder can show that the principal property coverage begins at closing while a separate flood policy has a different start date. If an insurer, lender or association requires separate evidence for flood, wind or another coverage, put each one on its own line. For each, request the named insured, the policy or binder number, effective date and time, and the evidence the lender expects. Ask your insurance professional to confirm any difference before releasing a closing condition or accepting bookings."
+      },
+      {
+        "title": "Confirm the flood policy’s separate effective date",
+        "text": "A new National Flood Insurance Program policy generally has a 30-day waiting period. FEMA describes an exception when qualifying flood insurance is purchased in connection with making, increasing, extending or renewing a loan secured by the property. The exception depends on the application and payment being received within the program’s required time frames. If it applies, the coverage begins at the time of loan closing. Ask the flood insurance provider to confirm the exact timing and required proof independently of the property binder. For example, you are targeting a Friday closing and the property binder lists a Friday start, but the flood quote has no confirmed effective date. Treat the flood line as open until the provider confirms when coverage starts and the lender confirms what it will accept. If closing moves, recheck both documents and ask when the binder will be replaced by the issued policy. Record who will obtain that policy and follow up before the binder expires."
       },
       {
         "title": "Coordinate a closing example",
@@ -2477,6 +2485,14 @@
       {
         "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm",
         "label": "California Department of Insurance residential insurance guide"
+      },
+      {
+        "url": "https://www.floodsmart.gov/get-insured/buy-a-policy",
+        "label": "NFIP policy waiting periods"
+      },
+      {
+        "url": "https://nfipservices.floodsmart.gov/sites/default/files/media/document/2025-09/fema_nfip-FloodInsuranceManual-October2025-508c.pdf#page=50",
+        "label": "FEMA Flood Insurance Manual loan exception"
       }
     ]
   },
