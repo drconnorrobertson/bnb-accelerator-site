@@ -148,13 +148,14 @@ PAGES = {
               ('Can I combine long-term and short-term units?', 'Verify use, leases and lender terms first. Then subtract the leased unit’s contribution from obligations without double-counting expenses, and remove its nights from STR inventory.')],
     ),
     CHANDLER: dict(
-        title='Chandler STR Investment: Buyer Due Diligence | BNB Accelerator',
-        h1='How should a buyer screen a short-term rental investment in Chandler?',
-        description='Screen a Chandler STR address for city licensing, HOA use, matched comparables, full purchase cash and weak-month carrying costs before an offer.',
-        eyebrow='Chandler address-level research', modified='2026-12-10',
+        title='Chandler Airbnb Investment Property: What to Check Before Buying | BNB Accelerator',
+        h1='What should you check before buying a Chandler Airbnb investment property?',
+        description='Check a Chandler Airbnb investment property for city licensing, HOA rules, comparable rentals, cash to close and weak-month costs before making an offer.',
+        eyebrow='Chandler address-level research', modified='2026-12-15',
         lead='Start a Chandler STR purchase with the address, the buyer’s permitted use and the actual guest trip you intend to serve. Then price the full entry budget and a weak operating month. This educational guide does not establish current BNB Accelerator service availability, a citywide return or permission for a particular parcel.',
         sections=[
             ('Make a Chandler use file before a revenue forecast', [
+                f'When comparing {link("/blog/gilbert-chandler-airbnb-investing/", "Chandler and Gilbert investment locations")}, assign each candidate to its actual municipality before requesting documents. For a Chandler property, use the {link("/field-guides/chandler-short-term-rental-address-check/", "Chandler address and license checklist")} to identify the records needed before underwriting nightly income. Save the parcel ID with the dated city response.',
                 f'{link(SOURCES["chandler"], "Chandler’s current short-term rental license guidance")} lists a city license for each location, a state TPT license, county rental registration, neighbor notification, posted emergency/use information and license numbers in advertisements. Verify the buyer’s current application and ownership-change requirements; a seller’s operating listing is not the buyer’s authorization.',
                 ('table', ['Question', 'Document or written confirmation'], [
                     ['Which jurisdiction controls the address?', 'Parcel map and city/county confirmation'],
