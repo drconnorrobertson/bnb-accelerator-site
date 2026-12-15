@@ -11,6 +11,11 @@ from case_studies import records
 DATE='2026-10-08'
 CLIENT_REVIEW_MODIFIED='2026-12-10'
 DUE_DILIGENCE_MODIFIED='2026-12-10'
+BUYER_EVIDENCE_MODIFIED='2026-12-15'
+BUYER_EVIDENCE_PAGES={
+ 'actual-results-vs-projections', 'cash-flow-and-return-evidence', 'cash-to-close-and-furnishing',
+ 'case-study-library', 'pro-forma-library',
+}
 START='<!-- BNB review evidence start -->'; END='<!-- BNB review evidence end -->'
 CASES=records()
 DEALS=json.loads((ROOT/'_gen/deals.json').read_text())['deals']
@@ -68,8 +73,13 @@ def main():
    'client-experience-and-review-sources':CLIENT_REVIEW_MODIFIED,
    'due-diligence-checklist':DUE_DILIGENCE_MODIFIED,
   }.get(slug,DATE)
+  content=build_content(slug)
+  if slug in BUYER_EVIDENCE_PAGES:
+   modified=BUYER_EVIDENCE_MODIFIED
+   fragment=(ROOT/'_gen/review-evidence'/f'{slug}.html').read_text(encoding='utf-8')
+   content+='<div id="buyer-evidence-walkthrough">'+fragment+'</div>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':desc,'datePublished':DATE,'dateModified':modified,'author':{'@type':'Organization','name':'BNB Accelerator'},'mainEntityOfPage':url}
-  body='<main id="main-content"><section class="page-hero"><div class="container narrow"><p class="eyebrow">BNB Accelerator review evidence</p><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p><p>Published October 8, 2026 · Company evidence review</p></div></section>'+build_content(slug)+section('Sources and evidence limits',DISC+links([('/case-studies/','Company-published case studies'),('/deals/','Company-published tracker'),('/reviews/','Dated public-review source directory')]))+section('Explore the review evidence library',NAV)+section('Review your own purchase',paragraph('Bring your budget, candidate property and questions about the work you need delivered. Ask for the current scope and supporting records before deciding.')+links([('/apply/','Discuss your STR purchase')]))+'</main>'
+  body='<main id="main-content"><section class="page-hero"><div class="container narrow"><p class="eyebrow">BNB Accelerator review evidence</p><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p><p>Published October 8, 2026 · Company evidence review</p></div></section>'+content+section('Sources and evidence limits',DISC+links([('/case-studies/','Company-published case studies'),('/deals/','Company-published tracker'),('/reviews/','Dated public-review source directory')]))+section('Explore the review evidence library',NAV)+section('Review your own purchase',paragraph('Bring your budget, candidate property and questions about the work you need delivered. Ask for the current scope and supporting records before deciding.')+links([('/apply/','Discuss your STR purchase')]))+'</main>'
   if slug=='due-diligence-checklist':
    body=body.removeprefix('<main id="main-content">').removesuffix('</main>')
    body=body.replace('Published October 8, 2026 · Company evidence review','Published October 8, 2026 · Updated December 10, 2026 · Company evidence review',1)
@@ -99,10 +109,11 @@ def main():
   last=node.find('{'+ns+'}lastmod')
   if last is None:last=ET.SubElement(node,'{'+ns+'}lastmod')
   last.text={
-   '/reviews/acquisition-and-launch-evidence/':'2026-12-10',   '/reviews/actual-results-vs-projections/':'2026-11-28',
+   '/reviews/acquisition-and-launch-evidence/':'2026-12-10',
    '/reviews/client-experience-and-review-sources/':CLIENT_REVIEW_MODIFIED,
    '/reviews/due-diligence-checklist/':DUE_DILIGENCE_MODIFIED,
    '/testimonials/':'2026-12-10',
+   **{f'/reviews/{slug}/':BUYER_EVIDENCE_MODIFIED for slug in BUYER_EVIDENCE_PAGES},
   }.get(path,DATE)
  for node in list(root):
   if node.find('{'+ns+'}loc').text == tpl.SITE+'/deals/': root.remove(node)
