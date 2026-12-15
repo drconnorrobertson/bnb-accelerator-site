@@ -13,7 +13,7 @@ RECENT_GUIDE_REVISIONS = {
     '/blog/airbnb-pricing-tool-test/': '2026-11-29',
     '/blog/airbnb-pricing-tool-rollback-plan/': '2026-11-29',
     '/design/': '2026-11-29',
-    '/buy-a-short-term-rental/': '2026-11-29',
+    '/buy-a-short-term-rental/': '2026-12-15',
     '/buy-a-short-term-rental/vendor-quote-comparison/': '2026-11-29',
     '/blog/furnishing-budget-by-bedroom-count/': '2026-11-29',
 }
