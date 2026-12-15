@@ -1,4 +1,7 @@
 import { execFileSync } from 'node:child_process';
+import assert from 'node:assert/strict';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const cwd = fileURLToPath(new URL('../', import.meta.url));
 const steps = [
@@ -27,3 +30,20 @@ const steps = [
 for (const [command, args] of steps) {
   execFileSync(command, args, { cwd, stdio: 'inherit' });
 }
+
+// Add tracking after the release steps have generated all public pages.
+const trackingScript = '<script async src="https://app.gofunnel.ai/api/tracking/script/3c81cada-af81-4c8e-baa9-ced599fde7f0"></script>';
+const publicDir = join(cwd, 'public');
+let trackedPages = 0;
+for (const entry of await readdir(publicDir, { recursive: true, withFileTypes: true })) {
+  if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
+  const path = join(entry.parentPath, entry.name);
+  const html = await readFile(path, 'utf8');
+  const head = html.match(/<head\b[^>]*>[\s\S]*?<\/head>/i)?.[0];
+  assert.ok(head, `Missing HTML head in ${path}`);
+  if (!head.includes(trackingScript)) {
+    await writeFile(path, html.replace(/<\/head>/i, closingTag => `${trackingScript}\n${closingTag}`));
+  }
+  trackedPages++;
+}
+console.log(`GoFunnel tracking included in ${trackedPages} public HTML pages.`);
