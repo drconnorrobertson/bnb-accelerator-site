@@ -1337,7 +1337,7 @@ EDITORIAL_REVISIONS = {
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-sedona/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-sedona/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-savannah/": "2026-12-12",
-    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-savannah/": "2026-12-12",
+    BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-savannah/": "2026-12-15",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-san-antonio/": "2026-12-12",
     BASE + "how-much-should-i-budget-for-short-term-rental-insurance-in-san-antonio/": "2026-12-12",
     BASE + "how-do-i-find-comparable-airbnb-listings-before-buying-in-poconos/": "2026-12-12",
