@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.bnbaccelerator.com'
-DATE = '2026-12-10'
+DATE = '2026-12-15'
 
 
 def esc(value):
