@@ -1218,7 +1218,7 @@ def render_index(recs):
     <div class="wrap">
       <div class="stats-bar">
         <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Homes closed</span></div>
-        <div class="stat"><span class="stat-num">260+</span><span class="stat-label">Clients served</span></div>
+        <div class="stat"><span class="stat-num">300+</span><span class="stat-label">Clients served (company-reported)</span></div>
         <div class="stat"><span class="stat-num">80%</span><span class="stat-label">Repeat buyer rate</span></div>
         <div class="stat"><span class="stat-num">{n}</span><span class="stat-label">Deals published here</span></div>
       </div>
