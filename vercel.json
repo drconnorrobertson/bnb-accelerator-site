@@ -4,6 +4,21 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/underwriting/",
+      "destination": "/revenue-projections/",
+      "permanent": true
+    },
+    {
+      "source": "/underwriting/:path*",
+      "destination": "/revenue-projections/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-we-eliminate-98-percent-of-deals/",
+      "destination": "/how-it-works/",
+      "permanent": true
+    },
+    {
       "source": "/blog/pet-fence-repair-replace-short-term-rental/",
       "destination": "/blog/pet-fence-roi-short-term-rental/",
       "permanent": true
