@@ -68,6 +68,8 @@ def scan():
             continue
         d = os.path.dirname(rel).replace(os.sep, "/")
         path = "/" if d == "" else f"/{d}/"
+        if path.startswith("/underwriting/"):
+            continue
         s = open(f, encoding="utf-8").read()
         m = re.search(r"<h1>(.*?)</h1>", s, re.S)
         h1 = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else path
