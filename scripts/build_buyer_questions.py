@@ -1696,6 +1696,10 @@ def sitemap(public, pages):
 def build(public):
     inventory_path = ROOT / "content/buyer-question-inventory.json"
     inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    inventory = [
+        row for row in inventory
+        if not str(row.get("existing") or "").startswith("/underwriting/")
+    ]
     parent = "/short-term-rental-questions/"
     template = route_file(public, parent).read_text(encoding="utf-8")
     chrome = tuple(re.search(fr"<{tag}\b.*?</{tag}>", template, re.S).group() for tag in ("header", "footer"))
@@ -1820,7 +1824,7 @@ def build(public):
     for row in inventory:
         question, topic, market, path = (row[key] for key in ("question", "topic", "market", "path"))
         location = (path_for_market(market), market) if market else (path_for_topic(topic), topic)
-        if path in existing or path.startswith(BASE + "underwriting/"):
+        if path in existing:
             continue
         if market:
             answer, checks, sources = market_answer(question, market, topic, ROOT)
