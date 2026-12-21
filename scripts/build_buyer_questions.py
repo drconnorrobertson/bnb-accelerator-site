@@ -1820,7 +1820,7 @@ def build(public):
     for row in inventory:
         question, topic, market, path = (row[key] for key in ("question", "topic", "market", "path"))
         location = (path_for_market(market), market) if market else (path_for_topic(topic), topic)
-        if path in existing:
+        if path in existing or path.startswith(BASE + "underwriting/"):
             continue
         if market:
             answer, checks, sources = market_answer(question, market, topic, ROOT)
