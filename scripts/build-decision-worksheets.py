@@ -480,7 +480,7 @@ def financing_quote_links(decision):
 
 
 def add_reference_links(output, decision, scenarios, reference):
-    if reference == HUB:
+    if reference == HUB or reference.startswith('/underwriting/'):
         return
     target = output / reference.lstrip("/")
     if target.is_dir():
