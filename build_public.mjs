@@ -41,7 +41,6 @@ async function walk(directory) {
  for (const entry of await readdir(directory, { withFileTypes: true })) {
   if (entry.name.startsWith('.') || entry.name.startsWith('_') || ['public', 'node_modules', 'docs'].includes(entry.name)) continue;
   const source = join(directory, entry.name);
-  if (relative(root, source).split(/[\\/]/)[0] === 'underwriting') continue;
   if (entry.isDirectory()) { await walk(source); continue; }
   if (!entry.isFile()) continue;
   const path = relative(root, source);
