@@ -1740,60 +1740,15 @@
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.6</ns0:priority>
   </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/</ns0:loc>
-    <ns0:lastmod>2026-12-15</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/break-even-occupancy/</ns0:loc>
-    <ns0:lastmod>2026-12-12</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/cash-needed-to-buy/</ns0:loc>
-    <ns0:lastmod>2026-11-29</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/downside-scenario/</ns0:loc>
-    <ns0:lastmod>2026-12-12</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/expense-ratio/</ns0:loc>
-    <ns0:lastmod>2026-12-12</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/hoa-restrictions/</ns0:loc>
-    <ns0:lastmod>2026-10-01</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/insurance-quote/</ns0:loc>
-    <ns0:lastmod>2026-10-04</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/permit-transfer/</ns0:loc>
-    <ns0:lastmod>2026-10-01</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://www.bnbaccelerator.com/underwriting/seller-financials/</ns0:loc>
-    <ns0:lastmod>2026-10-01</ns0:lastmod>
-    <ns0:changefreq>monthly</ns0:changefreq>
-    <ns0:priority>0.6</ns0:priority>
-  </ns0:url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <ns0:url>
     <ns0:loc>https://www.bnbaccelerator.com/sitemap/</ns0:loc>
     <ns0:lastmod>2026-10-06</ns0:lastmod>
