@@ -26,6 +26,7 @@ const steps = [
   [process.execPath, ['scripts/brand-check.mjs', 'public']],
   ['python3', ['scripts/check-social-library.py', 'public']],
   ['python3', ['scripts/apply-verified-sitemap-dates.py', 'public']],
+  ['python3', ['scripts/auto-internal-links.py', 'public', 'www.bnbaccelerator.com']],
   ['python3', ['scripts/check-production-seo.py', 'public']],
   ['python3', ['scripts/check-comparison-intent.py', 'public']],
 ];
