@@ -4,6 +4,11 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/blog/short-term-rental-investing-for-attorneys/",
+      "destination": "/blog/str-investing-for-attorneys/",
+      "permanent": true
+    },
+    {
       "source": "/underwriting/",
       "destination": "/revenue-projections/",
       "permanent": true
