@@ -331,11 +331,12 @@ PAGES = {
               ('Can I treat an unavailable competitor calendar as bookings?', 'No. It can contain owner use, maintenance, minimum-stay effects or other closures. Request reliable records and disclose what cannot be verified.')],
     ),
     PRICING: dict(
+        modified='2026-12-23',
         title='BNB Accelerator Cost: Service Quote and Buyer Fit',
         h1='What does BNB Accelerator cost, and does the scope fit your purchase?',
         description='Request the actual BNB Accelerator fee and deliverables in writing. Separate service cost, property cash and reserves before choosing acquisition support.',
         eyebrow='Service quote and purchase readiness',
-        lead='Get the current BNB Accelerator service fee, payment schedule and scope in writing before committing. A property budget is not a service quote. Keep the acquisition fee, cash invested in the property and retained operating reserve distinct, then decide which work the agreement performs and which decisions remain yours.',
+        lead='BNB Accelerator does not list a fixed service fee on this page. Ask for the current fee, payment schedule and scope in writing. Compare the service fee separately from the cash needed to buy and prepare the property, and keep your operating reserve out of both totals.',
         sections=[
             ('Worked hypothetical: $10,000 of quote and extra-cost headroom', [
                 'Assume $200,000 is available for one buyer’s purchase plan. The property commitment is $165,000, consisting of $120,000 down payment, $15,000 closing/prepaids and $30,000 repairs/setup. Preserve a separate $25,000 operating reserve. The remaining amount is $200,000 − $165,000 − $25,000 = $10,000.',
@@ -424,7 +425,8 @@ def curated_payload(path):
   </article></div></section>
 {tpl.cta_band('Review the purchase before committing capital',
              'Bring the property, available cash and unresolved diligence questions to a buyer strategy call.',
-             ('/apply/', 'Discuss My STR Purchase'), ('/underwriting/', 'Review the Purchase File'))}'''
+             ('/apply/', 'Discuss My STR Purchase'),
+             ('/buy-a-short-term-rental/', 'Open the STR Buyer Roadmap'))}'''
     authored = Path(__file__).resolve().parent
     if path == COST:
         budget = (authored / 'beach-house-purchase-budget.html').read_text()
