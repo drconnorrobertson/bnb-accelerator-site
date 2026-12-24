@@ -83,19 +83,24 @@ PAGES=[
  ('Separate evidence quality from investment approval',[
  'A complete historical record can support an unattractive deal; an attractive forecast can rest on weak evidence. Keep these questions separate. Ask whether the record verifies the claim, then whether the purchase still meets your cash, risk and operating criteria.',
  'For a forecast, write the assumption and sensitivity. If annual accommodation revenue falls from an illustrative $100,000 to $80,000 and variable costs equal 20% of that revenue, cash contribution falls by $16,000 before changes in fixed costs. Use your actual fee bases and expense structure, not this simplified percentage.']),
+ ('Record what would reopen a verified item',[
+ 'A document can be correct for the date it was issued and still be wrong for the deal you are about to close. Add a recheck trigger next to each consequential item: a revised address or ownership structure, a new version of a vendor quote, an expired insurer response, or a change in guest capacity. Keep the prior row and document reference so your team can see what changed.',
+ 'For example, a seller export supports January through September, but the listing uses a full-year number. Mark the nine-month reconciliation as checked for that period only; leave the remaining months unresolved. Ask for the same-period booking and payout records before comparing the result with another property. Use the <a href="/blog/reconcile-airbnb-payout-export/">Airbnb booking-to-payout reconciliation guide</a> to record the difference between the booking period and the payout date.']),
  ('Close out the register at each milestone',[
  'Before an offer, identify assumptions that need verification. Before the relevant contractual deadlines, have your retained advisers explain unresolved risks and options. Before launch, replace estimates with final invoices, access checks and approved operating agreements where available.',
- 'Preserve an unresolved item with a decision, owner and follow-up date. Do not change provisional to verified simply because the transaction closed. Use the <a href="/airbnb-investment-property/">property evaluation guide</a>, <a href="/underwriting/">underwriting library</a> and <a href="/guides/str-service-responsibility-matrix/">responsibility matrix</a> to connect evidence to the purchase workflow.'])])]
+ 'Preserve an unresolved item with a decision, owner and follow-up date. Do not change provisional to verified simply because the transaction closed. Use the <a href="/airbnb-investment-property/">property evaluation guide</a>, <a href="/buy-a-short-term-rental/">STR buyer roadmap</a> and <a href="/guides/str-service-responsibility-matrix/">responsibility matrix</a> to connect evidence to the purchase workflow.'])])]
 for path,title,description,h1,lead,sections in PAGES:
  trail=[('Home','/'),('Guides','/guides/'),(h1,path)] if path.startswith('/guides/') else [('Home','/'),(h1,path)]
+ modified = '2026-12-23' if path == '/guides/str-deal-evidence-register/' else DATE
+ updated = ' · Updated December 23, 2026' if modified != DATE else ''
  body='<section class="hero hero-page"><div class="wrap">'+tpl.breadcrumb_html(trail)+'<span class="eyebrow">Purchase planning</span><h1>'+h1+'</h1></div></section>'
- body+='<section><div class="wrap wrap-narrow"><article class="article"><p class="lead">'+lead+'</p><p>Published October 1, 2026 · BNB Accelerator editorial team</p>'+sections_html(sections)+'</article></div></section>'
+ body+='<section><div class="wrap wrap-narrow"><article class="article"><p class="lead">'+lead+'</p><p>Published October 1, 2026'+updated+' · BNB Accelerator editorial team</p>'+sections_html(sections)+'</article></div></section>'
  body+=tpl.cta_band('Discuss your short-term rental purchase','Bring your budget, timeline and open questions to a purchase planning call.')
- schema=tpl.graph(tpl.ORG_SCHEMA,tpl.breadcrumb_schema(trail))+tpl.article_schema(h1,description,tpl.SITE+path,DATE)
+ schema=tpl.graph(tpl.ORG_SCHEMA,tpl.breadcrumb_schema(trail))+tpl.article_schema(h1,description,tpl.SITE+path,DATE,modified=modified)
  p=ROOT/path.strip('/')/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
  p.write_text(tpl.page(title=title,description=description,path=path,body=body,extra_schema=schema),encoding='utf-8')
 links='<h2>Connect the proposal to the purchase evidence</h2><p>Review the <a href="/short-term-rental-investment-service/">short-term rental investment service</a>, assign outputs with the <a href="/guides/str-service-responsibility-matrix/">service responsibility matrix</a>, and verify assumptions with the <a href="/guides/str-deal-evidence-register/">STR deal evidence register</a>.</p>'
 block='<!-- purchase-evidence:start --><section><div class="wrap wrap-narrow">'+links+'</div></section><!-- purchase-evidence:end -->'
-for file in ['guides/index.html','done-for-you-airbnb/index.html','airbnb-investment-company/index.html','airbnb-investment-property/index.html','pricing/index.html','underwriting/index.html','short-term-rental-investment/index.html']:
+for file in ['guides/index.html','done-for-you-airbnb/index.html','airbnb-investment-company/index.html','airbnb-investment-property/index.html','pricing/index.html','short-term-rental-investment/index.html']:
  p=ROOT/file;s=p.read_text();s=re.sub(r'<!-- purchase-evidence:start -->.*?<!-- purchase-evidence:end -->','',s,flags=re.S);s=s.replace('</main>',block+'\n</main>',1);p.write_text(s)
-print('Generated three buyer resources and linked seven relevant hubs.')
+print('Generated three buyer resources and linked six relevant hubs.')
