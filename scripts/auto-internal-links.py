@@ -15,12 +15,43 @@ WORDS = re.compile(r'[a-z0-9]{2,}')
 STOP = set('the and for from with your you how what when why where which that this into about can are does should will best guide page html index www com'.split())
 LIMIT = 8
 
+# Vercel sends every retired underwriting article to the same revenue page.
+# Recover the intended topic in both generated buyer answers and legacy articles.
+REPLACEMENTS = {
+    '/underwriting/': '/revenue-projections/',
+    '/underwriting/downside-scenario/': '/tools/str-downside-calculator/',
+    '/underwriting/break-even-occupancy/': '/tools/str-downside-calculator/',
+    '/underwriting/cash-needed-to-buy/': '/tools/first-str-purchase-budget/',
+    '/underwriting/permit-transfer/': '/blog/permits-that-do-not-transfer/',
+    '/underwriting/hoa-restrictions/': '/blog/reading-an-hoa-declaration/',
+    '/underwriting/insurance-quote/': '/blog/airbnb-insurance-guide/',
+    '/underwriting/seller-financials/': '/blog/reconcile-airbnb-payout-export/',
+    '/underwriting/expense-ratio/': '/str-cash-flow-analysis/',
+    '/blog/how-we-eliminate-98-percent-of-deals/': '/how-it-works/',
+}
+
+
+def repair_links(html, url):
+    if '/underwriting/' not in html and '/blog/how-we-eliminate-98-percent-of-deals/' not in html:
+        return html
+
+    def replace(match):
+        path = match['path']
+        target = REPLACEMENTS.get(path)
+        if not target or target == urlsplit(url).path:
+            return match.group()
+        return match['prefix'] + target
+
+    return re.sub(r"""(?P<prefix><a\s+[^>]*?\bhref=["'](?:https://www\.bnbaccelerator\.com)?)(?P<path>/[^"'?#]+)(?=["'?#])""",
+                  replace, html, flags=re.I)
+
+
 class Page(HTMLParser):
     def __init__(self, url, file):
         super().__init__(convert_charrefs=True)
         self.url, self.file = url, file
         self.source = file.read_text(encoding='utf-8')
-        self.html = BLOCK.sub('', self.source)
+        self.html = repair_links(BLOCK.sub('', self.source), url)
         self.canonical = None
         self.noindex = False
         self.links = set()
