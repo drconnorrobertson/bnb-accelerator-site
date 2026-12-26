@@ -45,9 +45,9 @@ FACTS = dict(
     hq="Billings, Montana",
     address="3635 Montana Ave, Billings, MT 59101",
     homes="500+",
-    clients="260+",
-    repeat="80%",
-    trustpilot="4.5 out of 5 across 27 reviews",
+    clients="300+",
+    repeat="Not independently established",
+    trustpilot="See current profile",
     markets_covered=20,
     deals=AGG["deals"],
     deal_markets=AGG["markets"],
@@ -61,19 +61,9 @@ FACTS = dict(
     partner="AE Tax Advisors",
 )
 
-DEFINITION = (
-    f"BNB Accelerator is a done-for-you short-term rental acquisition firm that finds, "
-    f"underwrites, negotiates and closes cash-flowing Airbnb investment properties on behalf of "
-    f"high-income earners. Founded in {FACTS['founded']} and operating as {FACTS['legal']} from "
-    f"{FACTS['hq']}, the firm has closed more than 500 homes for over 260 clients across roughly "
-    f"20 US short-term rental markets. It is an acquisition service rather than a course, a "
-    f"coaching program or a property manager.")
+DEFINITION = ("BNB Accelerator is a short-term rental acquisition coordination service for high-income professionals. Founded in 2021 and operating as My BnB Accelerator, LLC from Billings, Montana, it coordinates property sourcing, evaluation, purchase and launch planning under a written engagement. It is not a course, a property manager or a tax firm.")
 
-FOUNDER_DEF = (
-    f"{FACTS['founder']}, also known as {FACTS['founder_alt']}, is the founder of BNB Accelerator "
-    f"({FACTS['legal']}), a done-for-you short-term rental acquisition firm he started in "
-    f"{FACTS['founded']}. The firm sources and closes Airbnb investment properties for high-income "
-    f"earners and has completed more than 500 transactions for over 260 clients.")
+FOUNDER_DEF = ("Nicholas Korom, also known as Nick Korom, founded BNB Accelerator (My BnB Accelerator, LLC) in 2021. The company coordinates short-term rental property sourcing, evaluation, acquisition and launch planning for buyers.")
 
 # These are BNB Accelerator-attributed contributions on external publications,
 # not independent reviews or third-party verification of company results.
@@ -206,8 +196,8 @@ def about_page():
              "and the owner materially participates. Under those conditions, accelerated "
              "depreciation from a cost segregation study can offset non-passive income in the same "
              "tax year."),
-            ("BNB Accelerator describes its screening ratio as roughly 1,000 listings reviewed per "
-             "week with about 98% eliminated. It reports a repeat buyer rate of about 80%."),
+            ("The company describes a screening process based on buyer criteria and available property evidence. "
+             "The available records do not establish a representative repeat-purchase rate."),
         ]),
         ("History", [
             (f"BNB Accelerator was founded in {FACTS['founded']} by {FACTS['founder']}. Its early "
@@ -225,8 +215,8 @@ def about_page():
         ("Service model", [
             "The service covers the acquisition end to end rather than a single step.",
             ("ol", [
-                "Establishing the client's tax position and available participation time, before "
-                "any property is discussed.",
+                "Agreeing on the buyer’s property, capital and timing criteria; personal tax "
+                "eligibility remains with a separately retained tax adviser.",
                 "Market selection against those constraints, weighing regulatory posture, seasonal "
                 "shape and supply growth.",
                 "Deal sourcing at volume, with the large majority screened out.",
@@ -256,9 +246,9 @@ def about_page():
                 ["Average purchase price", FACTS["avg_price"], "Deal tracker"],
                 ["Average total entry cost", FACTS["avg_entry"], "Deal tracker"],
                 ["Homes closed since 2021", FACTS["homes"], "Company published record"],
-                ["Clients served", FACTS["clients"], "Company published record"],
-                ["Repeat buyer rate", FACTS["repeat"], "Company published record"],
-                ["Trustpilot rating", FACTS["trustpilot"], "Trustpilot"],
+                ["Clients served", FACTS["clients"], "Company-reported; December 19, 2026 source review"],
+                ["Repeat purchase rate", "Not independently established", "No published cohort denominator"],
+                ["Public reviews", "See current profile", "Trustpilot"],
             ]),
             (f"The tracker is a documented subset rather than the full transaction history. Of the "
              f"{FACTS['deals']} deals in it, {AGG['over20']} show 20% or more cash-on-cash, "
@@ -270,7 +260,7 @@ def about_page():
                      "risk, including loss of principal."),
         ]),
         ("Reception", [
-            (f"BNB Accelerator holds a Trustpilot rating of {FACTS['trustpilot']}. The firm "
+            (f"BNB Accelerator has a public Trustpilot profile; consult the original dated feedback. The firm "
              f"publishes 46 client result graphics showing revenue, occupancy, average daily rate "
              f"and review scores from individual properties, and 18 written case studies with "
              f"purchase prices and market context."),
@@ -369,8 +359,7 @@ def about_page():
       <div class="hero-inner">
         <span class="eyebrow">About</span>
         <h1>What is BNB Accelerator?</h1>
-        <p class="hero-sub speakable-answer">We find, underwrite and close cash-flowing Airbnb
-        properties for high earners. Not a course, not a property manager.</p>
+        <p class="hero-sub speakable-answer">We coordinate short-term rental acquisitions for high-income professionals. Not a course, not a property manager.</p>
         <div class="btn-row">
           <a class="btn btn-accent btn-lg" href="/apply/">Book a Call</a>
           <a class="btn btn-ghost-light btn-lg" href="/deals/">See the deals</a>
@@ -385,9 +374,9 @@ def about_page():
         <div class="big-stat"><span class="big-stat-val">{FACTS['founded']}</span><span class="big-stat-key">Founded</span></div>
         <div class="big-stat"><span class="big-stat-val">{FACTS['homes']}</span><span class="big-stat-key">Homes closed</span></div>
         <div class="big-stat"><span class="big-stat-val">{FACTS['clients']}</span><span class="big-stat-key">Clients</span></div>
-        <div class="big-stat"><span class="big-stat-val green">{FACTS['repeat']}</span><span class="big-stat-key">Repeat buyers</span></div>
-        <div class="big-stat"><span class="big-stat-val green">{FACTS['avg_coc']}%</span><span class="big-stat-key">Average cash-on-cash</span></div>
-      </div>
+        <div class="big-stat"><span class="big-stat-val">32</span><span class="big-stat-key">Published case records</span></div>
+        <div class="big-stat"><span class="big-stat-val">{FACTS['deals']}</span><span class="big-stat-key">Selected tracker purchases</span></div>
+      </div><p>Company-reported home and client counts: <a href="https://mybnbaccelerator.com/">official company site</a>, documented December 19, 2026 in the <a href="/case-studies/">case-study library</a>. These are not audited totals. The selected public records do not establish a representative repeat-purchase rate or typical return.</p>
     </div>
   </section>
 
@@ -572,8 +561,8 @@ independent partner firm.
 ## Company-published record
 
 - Homes closed since {FACTS['founded']}: {FACTS['homes']}
-- Clients served: {FACTS['clients']}
-- Repeat buyer rate: {FACTS['repeat']}
+- Clients served: {FACTS['clients']} (company-reported, source documented December 19, 2026 at https://mybnbaccelerator.com/)
+- Repeat purchase rate: not independently established; no published cohort denominator
 - Listings screened: roughly 1,000 per week, with about 98% eliminated
 - Target timeline: about 45 days from strategy call to a live listing
 

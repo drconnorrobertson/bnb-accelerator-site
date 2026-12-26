@@ -1204,7 +1204,7 @@ def render_index(recs):
       <div class="hero-inner">
         <span class="eyebrow">Client Results</span>
         <h1>Published acquisition and operating stories.</h1>
-        <p class="hero-sub">{n} selected company-published records. Check each page for what
+        <p class="hero-sub">{n} selected company-published records. The 500+ homes and 300+ clients are company-reported counts from the <a href="https://mybnbaccelerator.com/">official company site</a> as documented December 19, 2026. Check each page for what
         the source establishes and which costs, periods or return definitions remain unresolved.</p>
         <div class="btn-row">
           <a class="btn btn-accent btn-lg" href="/apply/">Book a Call</a>
@@ -1217,9 +1217,9 @@ def render_index(recs):
   <section class="section-sm">
     <div class="wrap">
       <div class="stats-bar">
-        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Homes closed</span></div>
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Homes closed (company-reported)</span></div>
         <div class="stat"><span class="stat-num">300+</span><span class="stat-label">Clients served (company-reported)</span></div>
-        <div class="stat"><span class="stat-num">80%</span><span class="stat-label">Repeat buyer rate</span></div>
+        <div class="stat"><span class="stat-num">25</span><span class="stat-label">Selected tracker purchases</span></div>
         <div class="stat"><span class="stat-num">{n}</span><span class="stat-label">Deals published here</span></div>
       </div>
     </div>
@@ -1230,7 +1230,7 @@ def render_index(recs):
       <div class="section-head" data-reveal data-hub-heading>
         <span class="eyebrow">Client results</span>
         <h2>Every deal, by market</h2>
-        <p>Clients appear as a first name and an initial. We publish the numbers, not the address.</p>
+        <p>Clients appear as a first name and an initial. We publish the numbers, not the address. See the <a href="/guides/reading-str-case-study-results/">case-study evidence guide</a> and <a href="/about/">company-count source notes</a>.</p>
       </div>
       <div class="chip-row">{jump}</div>
 
