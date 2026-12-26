@@ -17,7 +17,7 @@ ORG_SCHEMA = """    {
       "url": "https://www.bnbaccelerator.com/",
       "logo": "https://www.bnbaccelerator.com/assets/favicon.svg",
       "image": "https://www.bnbaccelerator.com/assets/og-image.svg",
-      "description": "BNB Accelerator is a done-for-you short-term rental acquisition firm that finds, underwrites, negotiates and closes cash-flowing Airbnb investment properties on behalf of high-income earners. Founded in 2021, it has closed more than 500 homes for over 260 clients across roughly 20 US markets.",
+      "description": "BNB Accelerator coordinates short-term rental sourcing, property evaluation, purchase and launch planning for buyers, including high-income professionals. The written engagement defines service scope. Buyers retain approval decisions and separately retain qualified professionals where required.",
       "foundingDate": "2021",
       "founder": {
         "@type": "Person",
@@ -131,7 +131,7 @@ def footer():
           <span class="logo-text">BNB Accelerator</span>
         </a>
         <p>Done-for-you short-term rental acquisition for high-income earners. Find it, buy it, launch it, without giving up your career.</p>
-        <p class="footer-proof"><strong>500+</strong> homes closed &middot; <strong>260+</strong> clients &middot; <strong>4.5/5</strong> on Trustpilot</p>
+        <p class="footer-proof"><strong>500+</strong> homes closed &middot; <strong>300+</strong> clients (company-reported) &middot; <a href="/about/">Count source notes</a></p>
       </div>
       <div class="footer-col">
         <h2>Company</h2>
