@@ -1150,7 +1150,7 @@ def render_index(recs):
             <li><span class="k">{head[0]}</span><span class="v{" green" if head[2] else ""}">{head[1]}</span></li>
             <li><span class="k">{second[0]}</span><span class="v{" green" if second[2] else ""}">{second[1]}</span></li>
           </ul>
-          <p><a class="btn btn-outline btn-sm" href="/case-studies/{r["slug"]}/">See the deal</a></p>
+          <p><a class="btn btn-outline btn-sm" href="/case-studies/{r["slug"]}/" aria-label="View case study: {tpl.esc(r["name"])}, {tpl.esc(r["city"])}">View case study</a></p>
         </article>""")
         sections.append(f"""      <h2 class="market-group-head" id="{ms}">{tpl.esc(heading)}
         <span class="market-group-count">{len(rs)} {"deal" if len(rs) == 1 else "deals"}</span></h2>
@@ -1184,6 +1184,7 @@ def render_index(recs):
       "name": "BNB Accelerator Case Studies",
       "description": "Company-published acquisition and operating stories, with source and reporting limits.",
       "url": "https://www.bnbaccelerator.com/case-studies/",
+      "dateModified": "2026-12-27",
       "isPartOf": { "@id": "https://www.bnbaccelerator.com/#website" }
     }""",
         tpl.ORG_SCHEMA,
@@ -1230,7 +1231,7 @@ def render_index(recs):
       <div class="section-head" data-reveal data-hub-heading>
         <span class="eyebrow">Client results</span>
         <h2>Every deal, by market</h2>
-        <p>Clients appear as a first name and an initial. We publish the numbers, not the address. See the <a href="/guides/reading-str-case-study-results/">case-study evidence guide</a> and <a href="/about/">company-count source notes</a>.</p>
+        <p>Clients appear as a first name and an initial. We publish the numbers, not the address. Use the <a href="/guides/reading-str-case-study-results/">case-study evidence guide</a> and <a href="/about/">company-count source notes</a> to interpret the selected records. When you have a candidate property, use the <a href="/guides/str-deal-evidence-register/">deal evidence register</a> to document which facts support your own decision.</p>
       </div>
       <div class="chip-row">{jump}</div>
 
@@ -1247,12 +1248,12 @@ def render_index(recs):
   </section>
 {tpl.cta_band(
     "Book a call and run your own numbers",
-    "We screen roughly a thousand deals a week and eliminate about 98%. Tell us your situation and we will tell you whether the strategy fits.",
+    "Discuss your purchase criteria, available capital and outstanding evidence questions. We can explain the acquisition support available under a written proposal; the selected records are not a forecast for your purchase.",
     ("/apply/", "Book a Call"),
     ("/deals/", "See the deal tracker"))}"""
 
     return tpl.page(
-        title=f"Case Studies (2026): {n} Real BNB Accelerator Client Deals",
+        title=f"BNB Accelerator Case Studies | {n} Published Client Records",
         description=(f"{n} documented BNB Accelerator client deals, each with its own page: "
                      f"acquisition facts, reported operating milestones and evidence limits, "
                      f"by market."),
