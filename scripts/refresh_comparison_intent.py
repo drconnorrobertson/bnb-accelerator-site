@@ -5,6 +5,7 @@ Runs before the public build. This is buyer decision support, not a ranked revie
 or a promise of search placement. Provider re-checks are dated individually.
 """
 from pathlib import Path
+from datetime import date, datetime
 import html
 import json
 import re
@@ -99,7 +100,17 @@ def replace_block(text, marker, body, position='after-hero'):
  return text.replace('</main>',block+'</main>',1)
 
 def metadata(text,title,description):
- text=re.sub(r'Updated [A-Za-z]+ \d{1,2}, \d{4}', 'Updated November 15, 2026', text)
+ # Preserve a later documented editorial revision; this generator's review date
+ # is a floor, not a replacement for newer visible article dates.
+ def preserve_updated(match):
+  try:
+   existing = datetime.strptime(match.group(1), '%B %d, %Y').date()
+  except ValueError:
+   return match.group(0)
+  if existing >= date.fromisoformat(DATE):
+   return match.group(0)
+  return 'Updated November 15, 2026'
+ text=re.sub(r'Updated ([A-Za-z]+ \d{1,2}, \d{4})', preserve_updated, text)
  text=re.sub(r'<title>.*?</title>','<title>'+esc(title)+'</title>',text,count=1,flags=re.S)
  for key,value in [('description',description),('og:title',title),('og:description',description),('twitter:title',title),('twitter:description',description)]:
   pattern=r'<meta\s+(?:name|property)="'+key+r'"\s+content="[^"]*"\s*/?>'
