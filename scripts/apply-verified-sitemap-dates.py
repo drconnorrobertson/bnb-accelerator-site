@@ -12,7 +12,7 @@ VERIFIED_REVISIONS = {
     "https://www.bnbaccelerator.com/short-term-rental-acquisition-for-physicians/": "2026-12-26",
     "https://www.bnbaccelerator.com/": "2026-12-25",
     "https://www.bnbaccelerator.com/about/": "2026-12-25",
-    "https://www.bnbaccelerator.com/case-studies/": "2026-12-25",
+    "https://www.bnbaccelerator.com/case-studies/": "2026-12-27",
     "https://www.bnbaccelerator.com/research-bnb-accelerator/": "2026-12-25",
     "https://www.bnbaccelerator.com/tools/first-str-purchase-budget/": "2026-12-24",
     "https://www.bnbaccelerator.com/compare/keep-seller-cleaner-vs-hire-new-str/": "2026-12-24",
