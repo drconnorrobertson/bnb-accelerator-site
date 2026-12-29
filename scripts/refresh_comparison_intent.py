@@ -231,6 +231,9 @@ def hub(kind):
     body+=f'<article class="bc-option"><span class="eyebrow">{esc(focus)}</span><h3>{esc(p["name"])}</h3><p>{esc(q)}</p><div class="bc-card-links">{link(p["direct"],"BNB Accelerator vs "+p["name"])}{link(alt,p["name"]+" alternatives")}</div></article>'
   if kind!='alternatives' and g=='Education and mentorship':
    stayyield='/compare/stayyield-str-academy-pricing/'
+   dreamlife='/compare/bnb-accelerator-vs-dream-life-academy/'
+   used.add(dreamlife)
+   body+='<article class="bc-option" id="dream-life-purchase-hub-link"><span class="eyebrow">Education or execution?</span><h3>Dream Life Academy</h3><p>Separate education, acquisition execution and operating relationships. Use the '+link(dreamlife+'#dream-life-purchase-ready','worked purchase-readiness budget')+' to compare the cost of the service and the work left for your own team.</p><div class="bc-card-links">'+link(dreamlife,'BNB Accelerator vs Dream Life Academy')+'</div></article>'
    used.add(stayyield)
    body+='<article class="bc-option" id="stayyield-coaching-hub-link"><span class="eyebrow">Lease-first mentorship</span><h3>StayYield STR Academy</h3><p>Compare tuition and deal review, then estimate how much cash you would still need to launch a leased rental.</p><div class="bc-card-links">'+link(stayyield,'StayYield STR Academy pricing')+'</div></article>'
   body+='</ul>' if kind=='alternatives' else '</div>'
