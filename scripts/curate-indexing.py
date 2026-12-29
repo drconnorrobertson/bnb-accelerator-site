@@ -47,7 +47,29 @@ for file in (OUT / 'proformas').rglob('index.html'):
 file = OUT / 'proformas/index.html'
 text = file.read_text()
 text = re.sub(r'<!-- curated-evidence:start -->.*?<!-- curated-evidence:end -->', '', text, flags=re.S)
-panel = '<!-- curated-evidence:start --><section class="pf-panel"><h2>Compare selected acquisition candidates</h2>'
+overview_revision = '2026-12-29'
+panel = '<!-- curated-evidence:start --><section class="pf-panel">'
+panel += '<h2>Which income estimate belongs in your STR pro forma?</h2>'
+panel += '<p>Use the estimate you can support with booking records or comparable rentals. Open a property card to check the reviewer’s notes. If the two projections differ, keep them in separate columns until you can explain the gap.</p>'
+
+# Only show the calculation while the cited snapshot still supports both figures.
+example = next((d for d in selected if d['slug'] == '48-keats-ln-albrightsville-pa-18210'), None)
+if (example and example['income'] == '$88,600' and example['reviewer_income'] == '$135k'
+        and example['beds'] == '4 SEPTIC BUILT FOR 3 BEDROOMS'):
+    panel += (
+        '<p>The <a href="/proformas/48-keats-ln-albrightsville-pa-18210/">48 Keats Lane screening record</a> '
+        'shows $88,600 in projected annual income. The reviewer assumed $135,000. '
+        'What would have to change to earn the extra $46,400?</p>'
+        '<ol>'
+        '<li><strong>Check guest capacity.</strong> The record lists four bedrooms but says the septic system was built for three. '
+        'Ask for the approved occupancy and the guest count behind each estimate. The bedroom count alone cannot settle that question.</li>'
+        '<li><strong>Compare the same nights.</strong> At 200 booked nights, the two estimates imply $443 and $675 per night. '
+        'That example assumes room revenue alone. Separate cleaning fees and compare monthly rates for homes with the same guest capacity.</li>'
+        '<li><strong>Decide whether to keep looking.</strong> If the purchase only works at $675 a night, ask for booking statements '
+        'that support that rate across the full season mix. If the evidence falls short, revisit the offer before committing cash.</li>'
+        '</ol>'
+    )
+panel += '<h2>Compare selected acquisition candidates</h2>'
 panel += '<p>This reading list selects ' + str(len(selected)) + ' advanced screening records with property details and additional financial reviewer fields. Source snapshot: October 8, 2026. Confirm availability, expenses and financing before making a purchase decision.</p>'
 panel += '<p>Compare the recorded price with the revenue assumption, then list missing operating expenses, debt payments, cash required and downside evidence. A higher projected income is not necessarily a better purchase. Begin with <a href="/tools/first-str-purchase-budget/">your purchase budget</a> and the <a href="/field-guides/acquisition-assumption-register/">assumption register</a>.</p>'
 panel += '<div class="pf-items">' + ''.join('<article class="pf-item"><h3><a href="/proformas/' + d['slug'] + '/">' + escape(d['address']) + '</a></h3><p>' + escape(d['market']) + '</p><p>Recorded price: ' + escape(d['price']) + '<br>Projected annual income: ' + escape(d['income']) + '</p></article>' for d in sorted(selected, key=lambda d: (d['market'], d['address']))[:6]) + '</div>'
@@ -62,7 +84,7 @@ archive = text[archive_start:archive_end]
 # Keep all existing source links and pagination available under an archive control.
 archive = '<details class="pf-panel"><summary>Browse the full screening archive and its directory pages</summary>' + archive + '</details>'
 text = text[:archive_start] + panel + '<!-- screening-archive:start -->' + archive + '<!-- screening-archive:end -->' + text[archive_end:]
-text = re.sub(r'("dateModified"\s*:\s*")[^"]+', r'\g<1>2026-10-19', text)
+text = re.sub(r'("dateModified"\s*:\s*")[^"]+', r'\g<1>' + overview_revision, text)
 file.write_text(text)
 
 # Remove utility-only URLs from every submitted sitemap, not just the child map.
@@ -119,7 +141,7 @@ for file in OUT.glob('sitemap*.xml'):
                 lastmod = row.find('{*}lastmod')
                 if lastmod is None:
                     lastmod = ET.SubElement(row, '{'+NS+'}lastmod')
-                lastmod.text = '2026-10-19'
+                lastmod.text = overview_revision
                 changed = True
             if loc.text[len(SITE):] not in allowed:
                 tree.getroot().remove(row)
