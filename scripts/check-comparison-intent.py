@@ -79,4 +79,9 @@ for hub in ['/compare/', '/compare/alternatives/']:
     for route in alternatives: assert f'href="{route}"' in main, (hub, route)
     assert 'ItemListUnordered' in (ROOT / hub.strip('/') / 'index.html').read_text()
 
+# The editorial comparison link must survive hub regeneration.
+comparison_hub = (ROOT / 'compare/index.html').read_text()
+dream_life = (ROOT / 'compare/bnb-accelerator-vs-dream-life-academy/index.html').read_text()
+assert 'href="/compare/bnb-accelerator-vs-dream-life-academy/#dream-life-purchase-ready"' in comparison_hub
+assert 'id="dream-life-purchase-ready"' in dream_life
 print('Comparison checks passed: 50 owners, unique metadata, 24 alternatives discoverable, valid internal links, unchanged publication dates.')
