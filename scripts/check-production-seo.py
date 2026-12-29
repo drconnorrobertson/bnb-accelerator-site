@@ -5,6 +5,38 @@ from urllib.parse import urlsplit,unquote
 ROOT=Path(sys.argv[1] if len(sys.argv)>1 else 'public')
 HOST='www.bnbaccelerator.com'
 errors=[];seen=set();count=0
+# Validate the delivered index, not only the files present on disk.
+# A well-formed child sitemap that is missing from the index is not discoverable there.
+child_files = {
+    file.name for file in ROOT.glob('sitemap-*.xml')
+    if ET.parse(file).getroot().tag.rsplit('}', 1)[-1] == 'urlset'
+}
+index = ROOT / 'sitemap.xml'
+listed = set()
+if not index.is_file():
+    errors.append('Missing sitemap index: sitemap.xml')
+else:
+    index_root = ET.parse(index).getroot()
+    if index_root.tag.rsplit('}', 1)[-1] != 'sitemapindex':
+        errors.append('sitemap.xml must be a sitemap index')
+    for node in index_root:
+        loc = next((n.text for n in node if n.tag.rsplit('}', 1)[-1] == 'loc'), None)
+        if node.tag.rsplit('}', 1)[-1] != 'sitemap' or not loc:
+            errors.append('Invalid sitemap index entry')
+            continue
+        url = urlsplit(loc)
+        name = url.path.removeprefix('/')
+        if (url.scheme != 'https' or url.netloc != HOST or url.query or
+                url.fragment or '/' in name or not name.startswith('sitemap-') or not name.endswith('.xml')):
+            errors.append(f'Invalid child sitemap URL: {loc}')
+            continue
+        if name in listed:
+            errors.append(f'Duplicate sitemap index entry: {loc}')
+        listed.add(name)
+    for name in sorted(child_files - listed):
+        errors.append(f'Unlisted child sitemap: {name}')
+    for name in sorted(listed - child_files):
+        errors.append(f'Index references missing or non-urlset child sitemap: {name}')
 for sitemap in sorted(ROOT.glob('sitemap-*.xml')):
     doc=ET.fromstring(sitemap.read_text())
     if doc.tag.rsplit('}',1)[-1]!='urlset':continue
@@ -32,4 +64,4 @@ for file in [ROOT/'blog/str-investing-for-business-owners/index.html',ROOT/'blog
         target=ROOT/unquote(p).lstrip('/')
         if not (target.is_file() or (target/'index.html').is_file()):errors.append(f'{file}: broken internal link {href}')
 if errors:print('\n'.join(errors[:60]));raise SystemExit(f'{len(errors)} production SEO errors')
-print(f'Production SEO passed: {count} sitemap owners; two business-owner pages and their internal links valid.')
+print(f'Production SEO passed: {len(listed)} indexed child sitemaps, {count} sitemap owners; two business-owner pages and their internal links valid.')

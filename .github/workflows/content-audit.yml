@@ -12,6 +12,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: node --check assets/main.js
+      - run: python3 scripts/test-production-seo.py
       - run: node scripts/build-release.mjs
       - run: node test_nonhome_seo.mjs
       - run: node test_nonhome_design.mjs
