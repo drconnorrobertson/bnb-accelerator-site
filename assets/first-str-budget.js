@@ -26,6 +26,7 @@
       ['price', 'down', 'closing', 'furnishing', 'repairs', 'fees', 'carry', 'reserve', 'available'].forEach(function (name) {
         var input = document.getElementById('budget-' + name);
         if (input.value.trim() === '') throw new Error('Complete every amount; use zero only when you have deliberately excluded that cost.');
+        if (input.validity && !input.validity.valid) throw new Error('Enter an amount within the permitted range, using no more than two decimal places.');
         values[name] = Number(input.value);
       });
       var r = calculate(values);
@@ -47,5 +48,8 @@
     } catch (error) { results.textContent = error.message; }
   }
   form.addEventListener('submit', function (event) { event.preventDefault(); render(); });
+  // Keep the decision visible only for the amounts currently entered.
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
   render();
 })();

@@ -1,0 +1,26 @@
+// Exercise the checked-in cash planner with a minimal DOM; no network or browser dependencies.
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+const root = process.argv[2] || '.';
+const inputs = {price:400000,down:20,closing:12000,furnishing:25000,repairs:10000,fees:0,carry:0,reserve:20000,available:150000};
+const elements = Object.fromEntries(Object.entries(inputs).map(([key, value]) => ['budget-'+key, {value:String(value), validity:{valid:true}}]));
+const handlers = {};
+elements['first-str-budget-form'] = {addEventListener(name, callback) { handlers[name] = callback; }};
+const result = elements['first-str-budget-results'] = {parts:[], replaceChildren(){this.parts=[];this.textContent='';}, appendChild(e){this.parts.push(e.textContent);}, set textContent(s){this.parts=[s]}, get textContent(){return this.parts.join(' ')}};
+const sandbox = {window:{}, document:{getElementById:id=>elements[id],createElement:()=>({textContent:''})}};
+vm.runInNewContext(readFileSync(root+'/assets/first-str-budget.js','utf8'),sandbox);
+assert.match(result.textContent,/Total allocated cash needed: \$147,000/);
+assert.match(result.textContent,/Cash remaining after this plan: \$3,000/);
+elements['budget-fees'].value = '10000'; handlers.input();
+assert.match(result.textContent,/Cash gap to resolve: \$7,000/);
+elements['budget-carry'].value = '3800'; handlers.change();
+assert.match(result.textContent,/Cash gap to resolve: \$10,800/);
+elements['budget-reserve'].value = ''; handlers.input();
+assert.match(result.textContent,/Complete every amount/);
+assert.doesNotMatch(result.textContent,/Cash gap/);
+elements['budget-reserve'].value = '20000'; elements['budget-reserve'].validity.valid = false; handlers.input();
+assert.match(result.textContent,/permitted range/);
+elements['budget-reserve'].validity.valid = true; handlers.input();
+assert.match(result.textContent,/Cash gap to resolve: \$10,800/);
+console.log('First STR budget: initial result, live edits, blank/invalid input, recovery passed.');
