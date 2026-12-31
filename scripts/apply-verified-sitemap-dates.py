@@ -6,6 +6,7 @@ from pathlib import Path
 
 SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 VERIFIED_REVISIONS = {
+    "https://www.bnbaccelerator.com/resources/first-90-days-str-cash-reserve/": "2026-12-31",
     "https://www.bnbaccelerator.com/compare/the-short-term-shop-pricing/": "2026-12-30",
     "https://www.bnbaccelerator.com/compare/avery-carl-short-term-shop/": "2026-12-30",
     "https://www.bnbaccelerator.com/blog/case-study-breakdown-80-nights-21-days/": "2026-12-30",
