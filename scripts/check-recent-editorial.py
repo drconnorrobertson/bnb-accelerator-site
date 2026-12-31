@@ -172,9 +172,31 @@ PAIRS += [
     "/resources/first-90-days-str-cash-reserve/#launch-cash-example"
   ]
 ]
+PAIRS += [
+  [
+    "/guides/str-service-responsibility-matrix/",
+    "/guides/str-deal-evidence-register/"
+  ],
+  [
+    "/guides/str-service-responsibility-matrix/",
+    "/pricing/"
+  ],
+  [
+    "/guides/str-service-responsibility-matrix/",
+    "/tools/first-str-purchase-budget/"
+  ],
+  [
+    "/guides/str-service-responsibility-matrix/",
+    "/apply/"
+  ],
+  [
+    "/short-term-rental-investment-service/",
+    "/guides/str-service-responsibility-matrix/#failed-purchase-cash-handoff"
+  ]
+]
 for source, target in PAIRS:
     check_link(source, target)
 
 check_faq("/compare/the-short-term-shop-pricing/", 4)
 
-print("Recent editorial release checks passed: 14 contextual links, 4 FAQ answers and 0 main landmarks.")
+print("Recent editorial release checks passed: 19 contextual links, 4 FAQ answers and 0 main landmarks.")
