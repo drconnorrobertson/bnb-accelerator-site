@@ -150,9 +150,31 @@ PAIRS = [
     "/blog/case-study-breakdown-80-nights-21-days/"
   ]
 ]
+PAIRS += [
+  [
+    "/resources/first-90-days-str-cash-reserve/",
+    "/tools/first-str-purchase-budget/"
+  ],
+  [
+    "/resources/first-90-days-str-cash-reserve/",
+    "/blog/first-90-days-airbnb-launch/"
+  ],
+  [
+    "/resources/first-90-days-str-cash-reserve/",
+    "/blog/str-cash-reserves-seasonality/"
+  ],
+  [
+    "/resources/first-90-days-str-cash-reserve/",
+    "/short-term-rental-investment-service/"
+  ],
+  [
+    "/blog/str-cash-reserves-seasonality/",
+    "/resources/first-90-days-str-cash-reserve/#launch-cash-example"
+  ]
+]
 for source, target in PAIRS:
     check_link(source, target)
 
 check_faq("/compare/the-short-term-shop-pricing/", 4)
 
-print("Recent editorial release checks passed: 9 contextual links, 4 FAQ answers and 0 main landmarks.")
+print("Recent editorial release checks passed: 14 contextual links, 4 FAQ answers and 0 main landmarks.")
