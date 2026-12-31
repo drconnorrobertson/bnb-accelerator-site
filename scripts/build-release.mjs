@@ -29,6 +29,7 @@ const steps = [
   ['python3', ['scripts/auto-internal-links.py', 'public', 'www.bnbaccelerator.com']],
   ['python3', ['scripts/check-production-seo.py', 'public']],
   ['python3', ['scripts/check-comparison-intent.py', 'public']],
+  ['python3', ['scripts/check-recent-editorial.py', 'public']],
 ];
 for (const [command, args] of steps) {
   execFileSync(command, args, { cwd, stdio: 'inherit' });
