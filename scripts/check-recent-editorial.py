@@ -195,6 +195,7 @@ PAIRS += [
   ]
 ]
 PAIRS.append(["/pricing/","/guides/str-service-responsibility-matrix/#failed-purchase-cash-handoff"])
+PAIRS += [["/blog/how-to-choose-str-market/","/blog/str-market-research-tools/"],["/blog/how-to-choose-str-market/","/tools/first-str-purchase-budget/"],["/blog/how-to-choose-str-market/","/tools/str-downside-calculator/"],["/blog/how-to-choose-str-market/","/guides/str-deal-evidence-register/"],["/blog/how-to-choose-str-market/","/short-term-rental-investment-service/"],["/blog/str-market-research-tools/","/blog/how-to-choose-str-market/#market-cash-comparison"]]
 for source, target in PAIRS:
     check_link(source, target)
 
@@ -207,4 +208,4 @@ for route, main_id in [["/resources/first-90-days-str-cash-reserve/","main"],["/
     assert page.main_count == 1 and page.main == 0, (route, "main landmark")
     assert page.main_ids == [(main_id, "-1")], (route, page.main_ids)
     assert page.ids.count(main_id) == 1 and page.first_link == "#" + main_id, (route, "skip link")
-print("Recent editorial release checks passed: 20 contextual links, 4 FAQ answers and 4 main landmarks.")
+print("Recent editorial release checks passed: 26 contextual links, 4 FAQ answers and 4 main landmarks.")
