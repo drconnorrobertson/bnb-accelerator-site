@@ -351,7 +351,7 @@ def page(*, title, description, path, body, extra_schema="", body_class="",
 <body{' class="' + body_class + '"' if body_class else ''}>
 {header(active=active, transparent=transparent)}
 
-<main id="main">
+<main id="main"{' tabindex="-1"' if path == '/pricing/' else ''}>
 {body}
 </main>
 

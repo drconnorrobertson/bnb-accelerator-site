@@ -51,6 +51,12 @@ export function normalizeNonhomeDesign(html, path) {
   html=html.replace('</header>','</header>'+nav);
   html=html.replace('<footer','<aside class="library-note"><div class="wrap">Scenario research is educational and does not represent BNB Accelerator’s active acquisition footprint. Models are illustrative: verify current local rules, insurance, financing and property-level evidence before acting.</div></aside><footer');
  }
+ // Apply the reviewed skip destination after the shared research shell.
+ if (path === 'resources/first-90-days-str-cash-reserve/index.html') {
+  html = html.replace('<main id="main">', '<main id="main" tabindex="-1">');
+  html = html.replace(/<body[^>]*>/i, opening => opening + '<a class="skip-link" href="#main">Skip to content</a>');
+ }
+
  // Existing page scripts keep their behavior; supply the shared menu only if absent.
  if (!html.includes('/assets/main.js')) html=html.replace('</body>',`<script src="${behavior}" defer></script></body>`);
  html=addBookingDialog(html, { inlineCalendar: path === 'apply/index.html' });

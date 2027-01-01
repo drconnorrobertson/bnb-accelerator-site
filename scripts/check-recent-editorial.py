@@ -194,9 +194,17 @@ PAIRS += [
     "/guides/str-service-responsibility-matrix/#failed-purchase-cash-handoff"
   ]
 ]
+PAIRS.append(["/pricing/","/guides/str-service-responsibility-matrix/#failed-purchase-cash-handoff"])
 for source, target in PAIRS:
     check_link(source, target)
 
 check_faq("/compare/the-short-term-shop-pricing/", 4)
 
-print("Recent editorial release checks passed: 19 contextual links, 4 FAQ answers and 0 main landmarks.")
+
+# Confirm the primary reader journeys still have a focusable skip destination.
+for route, main_id in [["/resources/first-90-days-str-cash-reserve/","main"],["/pricing/","main"],["/short-term-rental-investment-service/","main"],["/guides/str-service-responsibility-matrix/","main"]]:
+    _, page = read(route)
+    assert page.main_count == 1 and page.main == 0, (route, "main landmark")
+    assert page.main_ids == [(main_id, "-1")], (route, page.main_ids)
+    assert page.ids.count(main_id) == 1 and page.first_link == "#" + main_id, (route, "skip link")
+print("Recent editorial release checks passed: 20 contextual links, 4 FAQ answers and 4 main landmarks.")
