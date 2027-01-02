@@ -91,6 +91,62 @@ body.bnb-theme .hero .btn.btn-accent,
 body.bnb-theme .hero .btn.btn-primary,
 body.bnb-theme .cta-band .btn.btn-accent,
 body.bnb-theme .cta-band .btn.btn-primary { color: #fff; }
-.bnb-theme .btn:focus-visible,
+.bnb-theme .btn:focus-visible{outline:3px solid #122e87;outline-offset:4px}
 
 [data-worksheet] fieldset label:has(input[type=checkbox]){display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:8px 0;line-height:1.5}[data-worksheet] fieldset input[type=checkbox]{flex:0 0 19px;margin:3px 0 0}
+
+/* Editorial spacing and readable plain tables. Keep specialized tools and card tables intact. */
+.bnb-theme .research-content > section:not([class]) {
+  padding: 0;
+  margin: 2.25rem 0;
+}
+.bnb-theme .research-content > section:not([class]) > h2:first-child {
+  margin: 0 0 .8rem;
+  font-size: clamp(1.5rem, 2.9vw, 1.95rem);
+  line-height: 1.25;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-size: .94rem;
+  line-height: 1.55;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]):has(thead tr > :last-child:nth-child(2)) {
+  min-width: 0;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) :is(th, td) {
+  padding: .85rem 1rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) thead th {
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 700;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) caption {
+  text-align: left;
+  padding: .85rem 1rem;
+  font-weight: 650;
+}
+.bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.bnb-theme .table-scroll:focus-visible { outline: 3px solid #122e87; outline-offset: 3px; }
+@media (max-width: 620px) {
+  .bnb-theme .research-content { padding: 32px 20px; }
+  .bnb-theme .research-content > section:not([class]) { margin-block: 1.75rem; }
+  .bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) :is(th, td) { padding: .65rem .7rem; }
+}
+@media print {
+  .bnb-theme :is(.article, .research-content) .table-scroll { overflow: visible; }
+  .bnb-theme :is(.article, .research-content) .table-scroll > table:not([class]) { min-width: 0; }
+}
