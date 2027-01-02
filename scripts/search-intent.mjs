@@ -14,6 +14,18 @@ export function optimizeSearchIntent(html,path){
   html=re.test(html)?html.replace(re,()=>tag):html.replace('</head>',()=>tag+'\n</head>');
  }
  if(c.h1)html=html.replace(/(<h1\b[^>]*>)[\s\S]*?(<\/h1>)/i,(_,a,b)=>a+esc(c.h1)+b);
+ if(c.lead){
+  const lead=/(<h1\b[^>]*>[\s\S]*?<\/h1>\s*<p class="lead">)[\s\S]*?<\/p>/i;
+  if(!lead.test(html))throw new Error('Missing comparison lead: '+path);
+  html=html.replace(lead,(_,start)=>start+esc(c.lead)+'</p>');
+ }
+ if(c.buyerGuide){
+  const heading=c.headingId ? '<h2 id="'+esc(c.headingId)+'">' : '<h2>'+esc(c.beforeHeading)+'</h2>';
+  if(!html.includes(heading))throw new Error('Missing buyer guide heading: '+path);
+  const guide='<!-- buyer-guide:start -->'+c.buyerGuide+'<!-- buyer-guide:end -->';
+  const marker=/<!-- buyer-guide:start -->[\s\S]*?<!-- buyer-guide:end -->/;
+  html=marker.test(html)?html.replace(marker,()=>guide):html.replace(heading,()=>guide+heading);
+ }
  if(c.body){
   const marker=/<!-- search-intent:start -->[\s\S]*?<!-- search-intent:end -->/;
   const block='<!-- search-intent:start --><section class="content-section section"><div class="container narrow wrap"><h2>'+esc(c.heading)+'</h2>'+c.body+'</div></section><!-- search-intent:end -->';
