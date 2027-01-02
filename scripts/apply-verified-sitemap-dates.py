@@ -6,6 +6,7 @@ from pathlib import Path
 
 SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 VERIFIED_REVISIONS = {
+    "https://www.bnbaccelerator.com/buy-a-short-term-rental/listing-screening-scorecard/": "2027-01-01",
     "https://www.bnbaccelerator.com/buy-a-short-term-rental/vendor-quote-comparison/": "2027-01-01",
     "https://www.bnbaccelerator.com/blog/how-to-choose-str-market/": "2027-01-01",
     "https://www.bnbaccelerator.com/guides/str-service-responsibility-matrix/": "2026-12-31",
@@ -29,7 +30,7 @@ VERIFIED_REVISIONS = {
     "https://www.bnbaccelerator.com/short-term-rental-acquisition-for-physicians/": "2026-12-26",
     "https://www.bnbaccelerator.com/": "2026-12-25",
     "https://www.bnbaccelerator.com/about/": "2026-12-25",
-    "https://www.bnbaccelerator.com/case-studies/": "2026-12-27",
+    "https://www.bnbaccelerator.com/case-studies/": "2027-01-01",
     "https://www.bnbaccelerator.com/research-bnb-accelerator/": "2026-12-25",
     "https://www.bnbaccelerator.com/tools/first-str-purchase-budget/": "2026-12-24",
     "https://www.bnbaccelerator.com/compare/keep-seller-cleaner-vs-hire-new-str/": "2026-12-24",
