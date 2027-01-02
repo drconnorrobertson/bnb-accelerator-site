@@ -1184,7 +1184,7 @@ def render_index(recs):
       "name": "BNB Accelerator Case Studies",
       "description": "Company-published acquisition and operating stories, with source and reporting limits.",
       "url": "https://www.bnbaccelerator.com/case-studies/",
-      "dateModified": "2026-12-27",
+      "dateModified": "2027-01-01",
       "isPartOf": { "@id": "https://www.bnbaccelerator.com/#website" }
     }""",
         tpl.ORG_SCHEMA,
@@ -1231,6 +1231,7 @@ def render_index(recs):
       <div class="section-head" data-reveal data-hub-heading>
         <span class="eyebrow">Client results</span>
         <h2>Every deal, by market</h2>
+        <p>What would make an acquisition team tell you to walk away? Before reading the completed purchases, <a href="/buy-a-short-term-rental/listing-screening-scorecard/#three-listings">screen three hypothetical Airbnb listings and see why two fall short</a>. Then ask which documents you would need to verify the property you’re considering.</p>
         <p>Clients appear as a first name and an initial. We publish the numbers, not the address. Use the <a href="/guides/reading-str-case-study-results/">case-study evidence guide</a> and <a href="/about/">company-count source notes</a> to interpret the selected records. When you have a candidate property, use the <a href="/guides/str-deal-evidence-register/">deal evidence register</a> to document which facts support your own decision.</p>
       </div>
       <div class="chip-row">{jump}</div>

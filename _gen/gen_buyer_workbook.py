@@ -54,7 +54,7 @@ PAGES = [
 },
 {
 'slug':'listing-screening-scorecard','title':'Short-Term Rental Listing Screening Scorecard',
-'desc':'Screen vacation rental listings with evidence gates for intended use, all-in cost, guest fit and operating feasibility before spending money on full diligence.',
+'desc':'Compare three hypothetical Airbnb listings, see why two fail the buyer’s screen and learn what to ask a short-term rental acquisition team before you hire one.',
 'lead':'A listing scorecard should help you reject unsuitable properties quickly and identify what still needs proof. Use hard gates before a weighted score. A beautiful home with an unresolved rental restriction should not beat a feasible property because its photos earn more points. The result of this first screen is a shortlist for investigation, not permission to waive inspections or offer protections.',
 'sections':[
 ('Write the gates before browsing listings',[
@@ -256,13 +256,18 @@ def render(title, desc, path, lead, sections, related, hub=False):
     }
     modified = '2026-12-10' if path in updated_workbooks else None
     updated = '<span> · Updated December 10, 2026</span>' if modified else ''
-    if path in {BASE + 'listing-screening-scorecard/', BASE + 'investment-readiness/'}:
+    if path == BASE + 'investment-readiness/':
         modified = '2026-12-11'
         updated = '<span> · Updated December 11, 2026</span>'
+    shortlist = ''
+    if path == BASE + 'listing-screening-scorecard/':
+        modified = '2027-01-01'
+        updated = '<span> · Updated January 1, 2027</span>'
+        shortlist = (Path(__file__).resolve().parents[1] / 'content/three-listings.fragment').read_text(encoding='utf-8')
     body = f'''<section class="hero hero-page"><div class="wrap">{tpl.breadcrumb_html(trail)}<div class="hero-inner"><span class="eyebrow">STR buyer workbook</span><h1>{title}</h1><div class="article-meta">Published September 26, 2026{updated}</div></div></div></section>
 <section><div class="wrap"><article class="article"><p class="lead">{lead}</p>
 <div class="callout"><p>Have a property or purchase budget in mind? <a href="/apply/">Book a call</a> to discuss your acquisition plan.</p></div>
-{sections_html(sections)}
+{shortlist}{sections_html(sections)}
 {detail}<h2>Continue your purchase research</h2><ul>{links}</ul>
 <p>Prepared by BNB Accelerator. These worksheets support a purchase discussion and do not replace property-specific legal, lending, insurance, tax or inspection advice. Examples are hypothetical and do not promise investment results.</p>
 </article></div></section>
